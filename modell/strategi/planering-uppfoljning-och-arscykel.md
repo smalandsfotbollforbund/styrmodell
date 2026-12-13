@@ -119,5 +119,5 @@ Ordningen i året följer av stadgarna. Årsmötet hålls före SvFF:s årsmöte
 | **I takt med prioriteringarna** | Strategin ses över när [prioriteringarnas](prioriteringar.md) period löper ut. Kommittéernas uppdrag prövas vid behov. |
 
 {% hint style="info" %}
-Tidsgränserna står i [stadgarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund) och är samlade i [Bilaga 1 till stadgarna: Återkommande tidpunkter](https://styrning.smaland.football/dokument/bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel). Datum för årsmöte, representantskap och sammanträden beslutar distriktsstyrelsen inför varje år.
+Tidsgränserna står i [stadgarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund) och är samlade i [Bilaga 1 till stadgarna: Återkommande tidpunkter](https://styrning.smaland.football/dokument/bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel). Hur verksamhetsplan och budget tas fram steg för steg står i [Process för verksamhetsplan och budget](https://styrning.smaland.football/dokument/processbeskrivningar/process-for-verksamhetsplan-och-budget). Datum för årsmöte, representantskap och sammanträden beslutar distriktsstyrelsen inför varje år.
 {% endhint %}

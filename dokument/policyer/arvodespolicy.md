@@ -47,8 +47,7 @@ Denna policy gäller ekonomisk ersättning till:
 - Styrelseledamöter (grundarvode och mötesarvode)
 - Presidiet (eventuellt fördjupat arvode för utökad arbetsinsats)
 - Kommittéledamöter (mötesersättning)
-- Valberedningen (mötesersättning)
-- Revisorer (arvode för uppdraget)
+- Valberedningen och revisorerna, om årsmötet beslutar om ersättning till dem
 
 Anställd personal (distriktschef och kanslipersonal) regleras av anställningsavtal och kollektivavtal — inte av denna policy.
 
@@ -62,4 +61,4 @@ Utbetalda arvoden och ersättningar till förtroendevalda redovisas i årsredovi
 
 ## Fastställd av
 
-Grundprinciperna i denna policy fastställs av distriktsstyrelsen. Arvodena till styrelsens och disciplinnämndens ledamöter beslutas av valberedningen enligt de principer som årsmötet beslutat.
+Grundprinciperna i denna policy fastställs av distriktsstyrelsen. Arvodena till styrelsens och disciplinnämndens ledamöter beslutas av valberedningen enligt de principer som årsmötet beslutat. Ersättning till valberedningen och revisorerna beslutas av årsmötet. Ersättning till kommittéernas ledamöter beslutas av distriktsstyrelsen.

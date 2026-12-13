@@ -93,5 +93,5 @@ Distriktets verksamhets- och räkenskapsår är kalenderåret ([1 kap. 3 §](../
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund](../stadgar/stadgar-for-smalands-fotbollforbund.md)
-* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Krishanteringsplan](../planer/krishanteringsplan.md), [Mall: Styrningsrapport](../mallar/styrningsrapport.md)
+* **Hör ihop med:** [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Krishanteringsplan](../planer/krishanteringsplan.md), [Mall: Styrningsrapport](../mallar/styrningsrapport.md)
 * **Förklaras i styrmodellen:** [Planering, uppföljning och årscykel](https://styrning.smaland.football/strategi/planering-uppfoljning-och-arscykel)

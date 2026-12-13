@@ -28,6 +28,7 @@
 * [Arbetsordning för föreningskommittén](arbetsordningar/arbetsordning-for-foreningskommitten.md)
 * [Arbetsordning för tävlingskommittén](arbetsordningar/arbetsordning-for-tavlingskommitten.md)
 * [Arbetsordning för utvecklingskommittén](arbetsordningar/arbetsordning-for-utvecklingskommitten.md)
+* [Arbetsordning för utmärkelseutskottet](arbetsordningar/arbetsordning-for-utmarkelseutskottet.md)
 
 ## Delegationsordningar
 
@@ -50,6 +51,7 @@
 ## Processbeskrivningar
 
 * [Page 4](processbeskrivningar/page-4.md)
+* [Process för verksamhetsplan och budget](processbeskrivningar/process-for-verksamhetsplan-och-budget.md)
 
 ## Mallar
 
