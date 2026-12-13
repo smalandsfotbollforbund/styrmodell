@@ -23,6 +23,7 @@
 ## Arbetsordningar
 
 * [Page 2](arbetsordningar/page-2.md)
+* [Arbetsordning för presidiet](arbetsordningar/arbetsordning-for-presidiet.md)
 * [Arbetsordning för anläggningskommittén](arbetsordningar/arbetsordning-for-anlaggningskommitten.md)
 * [Arbetsordning för domarkommittén](arbetsordningar/arbetsordning-for-domarkommitten.md)
 * [Arbetsordning för föreningskommittén](arbetsordningar/arbetsordning-for-foreningskommitten.md)

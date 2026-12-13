@@ -100,7 +100,7 @@ Underlag saknas för arbetsboken och aktivitetsmallen som bilagor.
 ## 10. Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund](../stadgar/stadgar-for-smalands-fotbollforbund.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md)
-* **Hör ihop med:** [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
+* **Hör ihop med:** [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md), [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md)
 * **Förklaras i styrmodellen:** [Planering, uppföljning och årscykel](https://styrning.smaland.football/strategi/planering-uppfoljning-och-arscykel)
 
 ## 11. Beslutshistorik
