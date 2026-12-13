@@ -19,6 +19,9 @@
 * [Page 6](policyer/page-6.md)
 * [Jävspolicy](policyer/jav-och-intressekonflikter.md)
 * [Arvodespolicy](policyer/arvodespolicy.md)
+* [Policy för utmärkelser](policyer/policy-for-utmarkelser.md)
+* [Policy för bidragsstöd](policyer/policy-for-bidragsstod.md)
+* [Policy för finansiella placeringar](policyer/policy-for-finansiella-placeringar.md)
 
 ## Arbetsordningar
 
@@ -48,6 +51,9 @@
 ## Riktlinjer
 
 * [Page 8](riktlinjer/page-8.md)
+* [Riktlinje för förtjänsttecken](riktlinjer/riktlinje-for-fortjansttecken.md)
+* [Riktlinje för årets profiler](riktlinjer/riktlinje-for-arets-profiler.md)
+* [Riktlinje för hedersutnämnanden](riktlinjer/riktlinje-for-hedersutnamnanden.md)
 
 ## Processbeskrivningar
 

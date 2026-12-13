@@ -18,6 +18,7 @@ Din närmaste chef är distriktsordföranden och distriktsstyrelsen. Du leder ka
 * Du ser till att bokslutet upprättas, i samarbete med ekonomiskt ansvarig tjänsteperson.
 * Du ser till att mål formuleras för varje delverksamhet och ses över regelbundet. Du ser också till att kommittéordförande och handläggare verkar i enlighet med målen.
 * Du leder och fördelar kansliets arbete.
+* Du arbetsleder hanteringen av bidrags- och projektärenden enligt [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md). Du bereder ansökningar, tar fram projektplan när presidiet har godkänt ett projekt och ser till att presidiet fastställer den. Du följer upp och dokumenterar löpande, förbereder ekonomisk rapportering till presidiet och distriktsstyrelsen, ser till att bidragen används för beviljat ändamål och att slutrapporter lämnas i tid till bidragsgivaren.
 * Du har det övergripande ansvaret för arbetsmiljön på kansliet.
 * Du har personalansvar för anställd personal. Det innebär särskilt medarbetarsamtal och lönesamtal.
 * Du ansvarar för lönerevisioner, MBL och övriga avtalsfrågor som gäller personal.

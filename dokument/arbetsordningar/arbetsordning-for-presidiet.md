@@ -42,6 +42,7 @@ Presidiet ska
 * följa upp att styrelsens beslut verkställs och hålla ihop frågor mellan sammanträdena,
 * ha samtal med kommittéerna om verksamhetsplan och budget enligt [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md),
 * ha löpande avstämning med distriktschefen inom de ramar styrelsen har beslutat,
+* besluta i bidrags- och projektärenden och följa upp beviljade projekt enligt [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md),
 * bedöma om krisläge ska aktiveras och leda arbetet enligt [Krishanteringsplan](../planer/krishanteringsplan.md).
 
 Presidiet är inte en parallell styrelse eller en operativ ledningsgrupp. Frågor som distriktsstyrelsen ska avgöra flyttas inte till presidiet. Avstämningen med distriktschefen ger inga egna uppdrag vid sidan av styrelsens beslut.
@@ -76,7 +77,7 @@ Presidiet rapporterar till distriktsstyrelsen vid varje sammanträde.
 
 ## 10. Koppling till delegation
 
-Presidiet har i dag ingen delegation i [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md). Ny delegation till presidiet beslutas av distriktsstyrelsen och skrivs in där.
+Presidiet beslutar i bidrags- och projektärenden enligt [Delegationsordning för distriktsstyrelsen, avsnittet Presidiet](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#presidiet) och [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md). Ny delegation till presidiet beslutas av distriktsstyrelsen och skrivs in i delegationsordningen.
 
 ## 11. Översyn
 
@@ -85,7 +86,7 @@ Distriktsstyrelsen ser över arbetsordningen vid det konstituerande sammanträde
 ## 12. Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 1 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet)
-* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md), [Krishanteringsplan](../planer/krishanteringsplan.md), [Jävspolicy](../policyer/jav-och-intressekonflikter.md)
+* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md), [Krishanteringsplan](../planer/krishanteringsplan.md), [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md), [Jävspolicy](../policyer/jav-och-intressekonflikter.md)
 * **Förklaras i styrmodellen:** [Presidium](https://styrning.smaland.football/ledning/presidium)
 
 ## 13. Beslutshistorik

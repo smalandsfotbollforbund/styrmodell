@@ -83,6 +83,19 @@ Distriktets verksamhets- och räkenskapsår är kalenderåret ([1 kap. 3 §](../
 | Revidering av krishanteringsplanen | Vid varje byte av mandatperiod | [Krishanteringsplan](../planer/krishanteringsplan.md) |
 | Styrningsrapport | Varje år, inför årsmötet | [Mall: Styrningsrapport](../mallar/styrningsrapport.md) |
 
+### Utmärkelser och ekonomi
+
+| Vad | När | Grund |
+|---|---|---|
+| Ansökan om Svenska Fotbollförbundets förtjänsttecken, förtjänstmedalj och instruktörsmärke | Senast 30 september. Distriktsstyrelsen beslutar i oktober och skickar förslaget till SvFF senast 1 november | [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md) |
+| Föreningarnas nomineringar till årets profiler | Senast 30 september | [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) |
+| Förslag om årets spelare till utmärkelseutskottet | Senast 1 oktober | [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) |
+| Övriga förslag om årets profiler till utmärkelseutskottet | Senast 31 oktober. Distriktsstyrelsen beslutar i november | [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) |
+| Ansökan om Smålands Fotbollförbunds förtjänsttecken i guld | Senast 15 december. Distriktsstyrelsen beslutar i januari | [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md) |
+| Ansökan om övriga förtjänsttecken och diplom | Senast fyra veckor före utdelningen | [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md) |
+| Redovisning av placeringar och saldo per 31 december | Varje år, i samband med årsbokslutet | [Policy för finansiella placeringar](../policyer/policy-for-finansiella-placeringar.md) |
+| Årlig sammanställning av bidrag och projekt | I samband med verksamhetsberättelsen och årsbokslutet | [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md) |
+
 ## Så använder du den
 
 1. Utgå från datumet för SvFF:s årsmöte. Det avgör det senaste möjliga datumet för distriktets årsmöte.

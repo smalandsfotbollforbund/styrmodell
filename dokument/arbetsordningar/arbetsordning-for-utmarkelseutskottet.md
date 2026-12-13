@@ -32,17 +32,18 @@ Arbetsordningen beskriver hur utmärkelseutskottet i Smålands Fotbollförbund a
 
 ## 1. Uppdrag
 
-Utmärkelseutskottet bereder distriktets utmärkelser åt distriktsstyrelsen. Det gäller förtjänsttecken och årets profiler. Utskottet är ett arbetsutskott som distriktsstyrelsen har tillsatt med stöd av [stadgarna 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.).
+Utmärkelseutskottet bereder alla distriktets utmärkelser åt distriktsstyrelsen: förtjänsttecken och diplom, årets profiler, hedersutnämnanden och distriktets förslag till Svenska Fotbollförbundets utmärkelser. Principerna står i [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Utskottet är ett arbetsutskott som distriktsstyrelsen har tillsatt med stöd av [stadgarna 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.).
 
 ## 2. Ansvar och gränser
 
 Utmärkelseutskottet ska
 
 * ta emot förslag från kommittéerna, föreningarna och kansliet,
-* pröva förslagen mot kriterierna för respektive utmärkelse,
+* pröva förslagen mot kriterierna i [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) och [Riktlinje för hedersutnämnanden](../riktlinjer/riktlinje-for-hedersutnamnanden.md),
+* besluta i de ärenden som är delegerade till utskottet,
 * lämna ett samlat och motiverat förslag till distriktsstyrelsen.
 
-Utmärkelseutskottet beslutar inte om utmärkelser. Kommittéerna föreslår nomineringar inom sina verksamhetsområden enligt delegationsordningen och lämnar dem till utskottet. Beslut om utmärkelser som är delegerade står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md).
+Kommittéerna föreslår nomineringar inom sina verksamhetsområden enligt delegationsordningen och lämnar dem till utskottet. Utskottet beslutar bara i de ärenden som står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet). Övriga utmärkelser beslutar distriktsstyrelsen om, och hedersutnämnanden beslutar årsmötet om.
 
 ## 3. Sammansättning
 
@@ -58,7 +59,7 @@ Utmärkelseutskottet meddelar kommittéerna och kansliet när förslagen ska var
 
 ## 6. Beslut
 
-Utmärkelseutskottet lämnar förslag. Distriktsstyrelsen beslutar.
+Utmärkelseutskottet lämnar förslag till distriktsstyrelsen. I delegerade ärenden beslutar utskottet och anmäler besluten vid styrelsens nästa sammanträde enligt [delegationsordningen, avsnitt 6](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#id-6.-dokumentation-och-aterrapportering).
 
 ## 7. Protokoll och dokumentation
 
@@ -70,11 +71,11 @@ En ledamot som har en nära relation till en föreslagen person eller förening 
 
 ## 9. Rapportering
 
-Utmärkelseutskottet rapporterar till distriktsstyrelsen genom sina förslag.
+Utmärkelseutskottet rapporterar till distriktsstyrelsen genom sina förslag och genom anmälan av delegerade beslut.
 
 ## 10. Koppling till delegation
 
-Utmärkelseutskottet har ingen egen beslutanderätt. Kommittéernas förslag till nomineringar står i [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md).
+Utskottets beslutanderätt står i [Delegationsordning för distriktsstyrelsen, avsnittet Utmärkelseutskottet](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet). Där står också kommittéernas förslag till nomineringar.
 
 ## 11. Översyn
 
@@ -83,7 +84,7 @@ Utmärkelseutskottet gäller tills vidare. Distriktsstyrelsen prövar uppdraget 
 ## 12. Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.)
-* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Jävspolicy](../policyer/jav-och-intressekonflikter.md)
+* **Hör ihop med:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md), [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md), [Riktlinje för hedersutnämnanden](../riktlinjer/riktlinje-for-hedersutnamnanden.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Jävspolicy](../policyer/jav-och-intressekonflikter.md)
 * **Förklaras i styrmodellen:** [Arbetsutskott](https://styrning.smaland.football/underliggande-organ/arbetsutskott)
 
 ## 13. Beslutshistorik

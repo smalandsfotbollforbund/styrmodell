@@ -22,7 +22,7 @@ Distriktsstyrelsen får delegera sin beslutanderätt i närmare angivna ärenden
 
 | Nr | Ärende                                                                                  | Beslutar              | Gräns                                                                                                            | Återrapportering | Grund                |
 | -- | --------------------------------------------------------------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------- | ---------------- | -------------------- |
-| S1 | Tillsätta arbetsutskott för strategiska eller tvärfunktionella beredningsuppdrag        | Distriktsstyrelsen    | Arbetsutskottet bereder och återrapporterar till distriktsstyrelsen. Det fattar inga beslut i styrelsens ställe. | Enligt avsnitt 6 | Stadgarna 4 kap. 1 § |
+| S1 | Tillsätta arbetsutskott för strategiska eller tvärfunktionella beredningsuppdrag        | Distriktsstyrelsen    | Arbetsutskottet bereder och återrapporterar till distriktsstyrelsen. Det fattar inga beslut i styrelsens ställe, om inte beslutanderätt är delegerad i den här delegationsordningen. | Enligt avsnitt 6 | Stadgarna 4 kap. 1 § |
 
 ### Alla kommittéer
 
@@ -45,7 +45,6 @@ Distriktsstyrelsen får delegera sin beslutanderätt i närmare angivna ärenden
 | --- | ---------------------------------------------------------------------------------------------------------- | -------------------- | ---------------------------------------------------------------- | ---------------------------------------- | ------------------------ |
 | K2  | Utse utbildningsansvarig, rekryteringsansvarig och ansvarig för domartillsättning inom kommittén           | Kommittén            | Bör ske i december                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
 | UD1 | Föreslå nominering till årets domare och domartalang                                                       | Kommittén (föreslår) | Gäller Smålands Fotbollförbunds utmärkelse                       | Förslaget lämnas till utmärkelseutskottet | Stadgarna 4 kap. 3 §     |
-| UD2 | Besluta om domarmärket                                                                                     | Personal             | Gäller Smålands Fotbollförbund                                   | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
 | D1  | Tillsätta domare och assisterande domare i de serier och matcher som Svenska Fotbollförbundet uppdrar      | Personal             | Ej angiven                                                       | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
 | D2  | Tillsätta domare och assisterande domare i de serier och matcher som Smålands Fotbollförbund administrerar | Kommittén            | Tillsättning i övriga serier och uppdrag sker via domarklubbarna | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
 | D3  | Besluta om spel med 1, 2 eller 3 domare, utifrån tillgången på domare                                      | Personal             | Ej angiven                                                       | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
@@ -60,8 +59,6 @@ Distriktsstyrelsen får delegera sin beslutanderätt i närmare angivna ärenden
 | Nr  | Ärende                                                  | Beslutar             | Gräns                                                       | Återrapportering                         | Grund                    |
 | --- | ------------------------------------------------------- | -------------------- | ----------------------------------------------------------- | ---------------------------------------- | ------------------------ |
 | UF1 | Föreslå nominering till årets barn- och ungdomsförening | Kommittén (föreslår) | Gäller Smålands Fotbollförbunds utmärkelse                  | Förslaget lämnas till utmärkelseutskottet | Stadgarna 4 kap. 3 §     |
-| UF2 | Besluta om förtjänsttecken i silver                     | Personal             | Gäller Smålands Fotbollförbund                              | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
-| UF3 | Besluta om diplom                                       | Personal             | Gäller Smålands Fotbollförbund och Svenska Fotbollförbundet | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
 
 ### Tävlingskommittén
 
@@ -99,6 +96,23 @@ Distriktsstyrelsen får delegera sin beslutanderätt i närmare angivna ärenden
 | U1  | Tillsätta distriktsförbundskaptener                                          | Kommittén            | Tvåårskontrakt                             | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
 | U2  | Upprätta och samarbeta med förening om Fotbollsutvecklare i Förening (FU-IF) | Personal             | Ettårskontrakt                             | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
 | U3  | Tillsätta utbildare till handledarutbildning inom tränarutbildning           | Personal             | Ej angiven                                 | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
+
+### Presidiet
+
+| Nr | Ärende | Beslutar | Gräns | Återrapportering | Grund |
+| -- | ------ | -------- | ----- | ---------------- | ----- |
+| P1 | Godkänna nya projekt- och bidragsansökningar | Presidiet | Inom verksamhetsplan och budget, enligt [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md) | Enligt avsnitt 6 | Policy för bidragsstöd |
+| P2 | Fastställa projektplan för beviljat projekt | Presidiet | Projektplanen tas fram av distriktschefen | Enligt avsnitt 6 | Policy för bidragsstöd |
+| P3 | Besluta om ändring vid avvikelse från projektplan eller ekonomisk ram | Presidiet | Inom beviljat bidrag | Enligt avsnitt 6 | Policy för bidragsstöd |
+
+### Utmärkelseutskottet
+
+| Nr | Ärende | Beslutar | Gräns | Återrapportering | Grund |
+| -- | ------ | -------- | ----- | ---------------- | ----- |
+| E1 | Besluta om Smålands Fotbollförbunds förtjänsttecken i silver och brons | Utmärkelseutskottet | Enligt [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md) | Enligt avsnitt 6 | Policy för utmärkelser |
+| E2 | Besluta om Smålands Fotbollförbunds ungdomsledardiplom | Utmärkelseutskottet | Enligt Riktlinje för förtjänsttecken | Enligt avsnitt 6 | Policy för utmärkelser |
+| E3 | Besluta om domarmärket | Utmärkelseutskottet | Enligt Riktlinje för förtjänsttecken | Enligt avsnitt 6 | Policy för utmärkelser |
+| E4 | Besluta om Svenska Fotbollförbundets diplom för ledare och diplom för ungdomsledare | Utmärkelseutskottet | Enligt Riktlinje för förtjänsttecken | Enligt avsnitt 6 | Policy för utmärkelser |
 
 ### Bankfullmakt och betalningar
 
@@ -162,7 +176,7 @@ Distriktsstyrelsen beslutar om delegationsordningen och om ändringar i den. Den
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap.](../stadgar/stadgar-for-smalands-fotbollforbund.md)
 * **Konkretiseras av:** [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md), [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md), [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md), [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md), [Instruktion för samordnare i domarkommittén](../instruktioner/instruktion-for-samordnare-i-domarkommitten.md)
-* **Hör ihop med:** [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Arbetsordning för anläggningskommittén](../arbetsordningar/arbetsordning-for-anlaggningskommitten.md), [Arbetsordning för domarkommittén](../arbetsordningar/arbetsordning-for-domarkommitten.md), [Arbetsordning för föreningskommittén](../arbetsordningar/arbetsordning-for-foreningskommitten.md), [Arbetsordning för tävlingskommittén](../arbetsordningar/arbetsordning-for-tavlingskommitten.md), [Arbetsordning för utvecklingskommittén](../arbetsordningar/arbetsordning-for-utvecklingskommitten.md)
+* **Hör ihop med:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md), [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md), [Policy för finansiella placeringar](../policyer/policy-for-finansiella-placeringar.md), [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md), [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Arbetsordning för anläggningskommittén](../arbetsordningar/arbetsordning-for-anlaggningskommitten.md), [Arbetsordning för domarkommittén](../arbetsordningar/arbetsordning-for-domarkommitten.md), [Arbetsordning för föreningskommittén](../arbetsordningar/arbetsordning-for-foreningskommitten.md), [Arbetsordning för tävlingskommittén](../arbetsordningar/arbetsordning-for-tavlingskommitten.md), [Arbetsordning för utvecklingskommittén](../arbetsordningar/arbetsordning-for-utvecklingskommitten.md)
 * **Ersätter:** Delegationsdelen i arbets- och delegationsordningarna för de fem kommittéerna samt Attesteringsordning (Word-dokument)
 * **Förklaras i styrmodellen:** [Delegation](https://styrning.smaland.football/ledning/delegation), [Intern kontroll och attest](https://styrning.smaland.football/ledning/intern-kontroll-och-attest), [Ansvarsmatris](https://styrning.smaland.football/organisation/ansvarsmatris)
 
