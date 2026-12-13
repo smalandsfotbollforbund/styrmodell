@@ -16,16 +16,15 @@
 
 ## Policyer
 
-* [Page 6](policyer/page-6.md)
+* [Om policyer](policyer/page-6.md)
 * [Jävspolicy](policyer/jav-och-intressekonflikter.md)
-* [Arvodespolicy](policyer/arvodespolicy.md)
 * [Policy för utmärkelser](policyer/policy-for-utmarkelser.md)
 * [Policy för bidragsstöd](policyer/policy-for-bidragsstod.md)
 * [Policy för finansiella placeringar](policyer/policy-for-finansiella-placeringar.md)
 
 ## Arbetsordningar
 
-* [Page 2](arbetsordningar/page-2.md)
+* [Om arbetsordningar](arbetsordningar/page-2.md)
 * [Arbetsordning för presidiet](arbetsordningar/arbetsordning-for-presidiet.md)
 * [Arbetsordning för anläggningskommittén](arbetsordningar/arbetsordning-for-anlaggningskommitten.md)
 * [Arbetsordning för domarkommittén](arbetsordningar/arbetsordning-for-domarkommitten.md)
@@ -36,29 +35,34 @@
 
 ## Delegationsordningar
 
-* [Page 7](delegationsordningar/page-7.md)
+* [Om delegationsordningar](delegationsordningar/page-7.md)
 * [Delegationsordning för distriktsstyrelsen](delegationsordningar/delegationsordning-for-distriktsstyrelsen.md)
 
 ## Instruktioner
 
-* [Page 3](instruktioner/page-3.md)
+* [Om instruktioner](instruktioner/page-3.md)
 * [Instruktion för distriktschef](instruktioner/instruktion-for-distriktschef.md)
 * [Instruktion för kommittéordförande](instruktioner/instruktion-for-kommitteordforande.md)
+* [Instruktion för vice kommittéordförande](instruktioner/instruktion-for-vice-kommitteordforande.md)
 * [Instruktion för kommittéledamot](instruktioner/instruktion-for-kommitteledamot.md)
 * [Instruktion för kommittésekreterare](instruktioner/instruktion-for-kommittesekreterare.md)
 * [Instruktion för samordnare i domarkommittén](instruktioner/instruktion-for-samordnare-i-domarkommitten.md)
 
 ## Riktlinjer
 
-* [Page 8](riktlinjer/page-8.md)
+* [Om riktlinjer](riktlinjer/page-8.md)
 * [Riktlinje för förtjänsttecken](riktlinjer/riktlinje-for-fortjansttecken.md)
 * [Riktlinje för årets profiler](riktlinjer/riktlinje-for-arets-profiler.md)
 * [Riktlinje för hedersutnämnanden](riktlinjer/riktlinje-for-hedersutnamnanden.md)
 
 ## Processbeskrivningar
 
-* [Page 4](processbeskrivningar/page-4.md)
+* [Om processbeskrivningar](processbeskrivningar/page-4.md)
+* [Process för årsmötet](processbeskrivningar/process-for-arsmotet.md)
+* [Process för representantskapet](processbeskrivningar/process-for-representantskapet.md)
 * [Process för verksamhetsplan och budget](processbeskrivningar/process-for-verksamhetsplan-och-budget.md)
+* [Process för förtjänsttecken](processbeskrivningar/process-for-fortjansttecken.md)
+* [Process för årets profiler](processbeskrivningar/process-for-arets-profiler.md)
 
 ## Mallar
 
@@ -70,10 +74,10 @@
 
 ## Bilagor
 
-* [Page 9](bilagor/page-9.md)
+* [Om bilagor](bilagor/page-9.md)
 * [Bilaga 1 till stadgarna: Återkommande tidpunkter](bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
 
 ## Externa dokument
 
-* [Page 5](externa-dokument/page-5.md)
+* [Om externa dokument](externa-dokument/page-5.md)
 * [Externa dokument](externa-dokument/externa-dokument.md)

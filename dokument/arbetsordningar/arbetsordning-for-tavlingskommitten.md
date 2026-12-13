@@ -1,3 +1,30 @@
+---
+description: >-
+  Tävlingskommitténs uppdrag, sammansättning, arbetsformer och beslutanderätt.
+layout:
+  width: default
+  cover:
+    visible: false
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Arbetsordning för tävlingskommittén
 
 Den här arbetsordningen beskriver hur tävlingskommittén i Smålands Fotbollförbund arbetar. Den är till för kommitténs ledamöter, ordförande och sekreterare.
@@ -32,6 +59,8 @@ Endast den som är medlem i en förening som tillhör distriktet får väljas so
 
 Ordförandens uppdrag står i [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md). Ledamotens uppdrag står i [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md). Sekreterarens uppdrag står i [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md).
 
+{% include "../.gitbook/includes/kommitteer-roller.md" %}
+
 ## 4. Mötesformer
 
 Kommittén ska sammanträda 4 till 6 gånger per verksamhetsår.
@@ -62,6 +91,16 @@ Kommittén ska sammanträda 4 till 6 gånger per verksamhetsår.
 
 Kommitténs beslutsmandat står i [Delegationsordning för distriktsstyrelsen, avsnittet Tävlingskommittén](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#tavlingskommitten). Mandat som gäller alla kommittéer står i avsnittet [Alla kommittéer](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer). Den här arbetsordningen ger kommittén inget mandat.
 
+Tabellerna nedan hämtas direkt från delegationsordningen och uppdateras bara där.
+
+**Alla kommittéer**
+
+{% include "../.gitbook/includes/delegation-alla-kommitteer.md" %}
+
+**Tävlingskommittén**
+
+{% include "../.gitbook/includes/delegation-tavlingskommitten.md" %}
+
 ## 11. Översyn
 
 {% include "../.gitbook/includes/kommitteer-oversyn.md" %}
@@ -69,7 +108,7 @@ Kommitténs beslutsmandat står i [Delegationsordning för distriktsstyrelsen, a
 ## 12. Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md)
-* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md), [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md), [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md)
+* **Hör ihop med:** [Process för representantskapet](../processbeskrivningar/process-for-representantskapet.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md), [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md), [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md)
 * **Ersätter:** Arbets- och delegationsordning för tävlingskommittén (Word-dokument, delen om uppdrag, sammansättning och sammanträden)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer), [Arbetsgrupper](https://styrning.smaland.football/underliggande-organ/arbetsgrupper), [Referensgrupper](https://styrning.smaland.football/underliggande-organ/referensgrupper), [Möteshantering](https://styrning.smaland.football/arbetssatt/moteshantering), [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
 

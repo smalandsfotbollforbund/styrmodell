@@ -1,3 +1,30 @@
+---
+description: >-
+  Föreningskommitténs uppdrag, sammansättning, arbetsformer och beslutanderätt.
+layout:
+  width: default
+  cover:
+    visible: false
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Arbetsordning för föreningskommittén
 
 Den här arbetsordningen beskriver hur föreningskommittén i Smålands Fotbollförbund arbetar. Den är till för kommitténs ledamöter, ordförande och sekreterare.
@@ -32,6 +59,8 @@ Endast den som är medlem i en förening som tillhör distriktet får väljas so
 
 Ordförandens uppdrag står i [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md). Ledamotens uppdrag står i [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md). Sekreterarens uppdrag står i [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md).
 
+{% include "../.gitbook/includes/kommitteer-roller.md" %}
+
 ## 4. Mötesformer
 
 Kommittén ska sammanträda 4 till 6 gånger per verksamhetsår.
@@ -61,6 +90,16 @@ Kommittén ska sammanträda 4 till 6 gånger per verksamhetsår.
 ## 10. Koppling till delegation
 
 Kommitténs beslutsmandat står i [Delegationsordning för distriktsstyrelsen, avsnittet Föreningskommittén](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#foreningskommitten). Mandat som gäller alla kommittéer står i avsnittet [Alla kommittéer](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer). Den här arbetsordningen ger kommittén inget mandat.
+
+Tabellerna nedan hämtas direkt från delegationsordningen och uppdateras bara där.
+
+**Alla kommittéer**
+
+{% include "../.gitbook/includes/delegation-alla-kommitteer.md" %}
+
+**Föreningskommittén**
+
+{% include "../.gitbook/includes/delegation-foreningskommitten.md" %}
 
 ## 11. Översyn
 

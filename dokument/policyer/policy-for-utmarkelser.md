@@ -12,7 +12,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -52,7 +52,7 @@ Distriktsstyrelsen ansvarar för att policyn följs och beslutar om riktlinjerna
 
 ## Så följer vi upp
 
-Distriktsstyrelsen går igenom årets utmärkelser i samband med verksamhetsberättelsen. Fristerna för förslag och beslut står i riktlinjerna och är samlade i [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md).
+Distriktsstyrelsen går igenom årets utmärkelser i samband med verksamhetsberättelsen. Hur förslag lämnas och beslutas står i [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md), [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md) och, för hedersutnämnanden, [Process för årsmötet](../processbeskrivningar/process-for-arsmotet.md).
 
 ## Hör ihop med
 

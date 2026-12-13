@@ -1,3 +1,30 @@
+---
+description: >-
+  Domarkommitténs uppdrag, sammansättning, arbetsformer och beslutanderätt.
+layout:
+  width: default
+  cover:
+    visible: false
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Arbetsordning för domarkommittén
 
 Den här arbetsordningen beskriver hur domarkommittén i Smålands Fotbollförbund arbetar. Den är till för kommitténs ledamöter, ordförande och sekreterare.
@@ -35,6 +62,8 @@ Inom kommittén finns tre samordnarfunktioner: coach för distriktets coachverks
 
 Ordförandens uppdrag står i [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md). Ledamotens uppdrag står i [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md). Sekreterarens uppdrag står i [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md).
 
+{% include "../.gitbook/includes/kommitteer-roller.md" %}
+
 ## 4. Mötesformer
 
 Kommittén ska sammanträda 6 till 8 gånger per verksamhetsår.
@@ -64,6 +93,16 @@ Kommittén ska sammanträda 6 till 8 gånger per verksamhetsår.
 ## 10. Koppling till delegation
 
 Kommitténs beslutsmandat står i [Delegationsordning för distriktsstyrelsen, avsnittet Domarkommittén](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#domarkommitten). Mandat som gäller alla kommittéer står i avsnittet [Alla kommittéer](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer). Den här arbetsordningen ger kommittén inget mandat.
+
+Tabellerna nedan hämtas direkt från delegationsordningen och uppdateras bara där.
+
+**Alla kommittéer**
+
+{% include "../.gitbook/includes/delegation-alla-kommitteer.md" %}
+
+**Domarkommittén**
+
+{% include "../.gitbook/includes/delegation-domarkommitten.md" %}
 
 ## 11. Översyn
 

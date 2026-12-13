@@ -12,7 +12,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -39,25 +39,16 @@ Utmärkelser delas ut på tydliga grunder och bereds av utmärkelseutskottet, en
 
 ### Kategorier och kriterier
 
-| Kategori | Kriterier | Förslag och jury |
-|---|---|---|
-| Årets spelare, en dam- och en herrspelare | Spelar i någon av de högsta serierna. Är en god representant för fotbollens värdegrund och fair play. Har haft en betydande roll för sitt lag eller sin förening. | Tävlingskommittén tillsammans med Sportjournalisterna i Småland |
-| Årets barn- och ungdomsförening | Har gjort betydande arbete för barn och unga. Ger spelare och ledare goda förutsättningar att utbilda och utveckla sig, med hänsyn till jämställdhet och mångfald. Har gärna genomfört Kvalitetsklubb och har en betydande roll i närsamhället. Har god ekonomi och står på demokratisk grund. | Föreningskommittén |
-| Årets ledare, en kvinnlig och en manlig | Är en god representant för fotbollens värdegrund och fair play. Har satt Småland på kartan och inspirerat andra. Har bidragit till en utvecklande miljö i sin förening. Utövar ett transparent och inkluderande ledarskap och söker ny kunskap. | Utvecklingskommittén |
-| Årets domare | Är en god representant för fotbollens värdegrund och fair play. Har satt Småland på kartan och inspirerat andra. Har flyttats upp i seriesystemet och genomgått stegutbildning i distriktet, nationellt eller internationellt. | Domarkommittén |
-| Årets domartalang | Är en god representant för fotbollens värdegrund och fair play. Har dömt minst ett år som distriktsdomare i sin domarklubb och är under 25 år. Utbildar och utvecklar sig och är en positiv resurs i domarklubben. Domarklubben bedömer att personen har potential som både huvuddomare och assisterande domare. | Domarkommittén |
-| Årets anläggning | Har byggts eller byggts om under säsongen. Är hållbar, bland annat i fråga om energi, klimat och miljö, och skapar en trygg miljö. Uppmuntrar och underlättar fotbollsspel och skapar engagemang. Är en betydande mötesplats för flera målgrupper. | Anläggningskommittén |
-
-Styrelsen i en förening som tillhör distriktet får nominera i alla kategorier. Kommittéerna lämnar sina förslag till utmärkelseutskottet, som bereder dem till distriktsstyrelsen.
-
-### Frister
-
-| Vad | Senast |
+| Kategori | Kriterier |
 |---|---|
-| Föreningarnas nomineringar till den kommitté som har förslagsrätt | 30 september |
-| Förslag om årets spelare till utmärkelseutskottet | 1 oktober |
-| Övriga förslag till utmärkelseutskottet | 31 oktober |
-| Distriktsstyrelsens beslut | November |
+| Årets spelare, en dam- och en herrspelare | Spelar i någon av de högsta serierna. Är en god representant för fotbollens värdegrund och fair play. Har haft en betydande roll för sitt lag eller sin förening. |
+| Årets barn- och ungdomsförening | Har gjort betydande arbete för barn och unga. Ger spelare och ledare goda förutsättningar att utbilda och utveckla sig, med hänsyn till jämställdhet och mångfald. Har gärna genomfört Kvalitetsklubb och har en betydande roll i närsamhället. Har god ekonomi och står på demokratisk grund. |
+| Årets ledare, en kvinnlig och en manlig | Är en god representant för fotbollens värdegrund och fair play. Har satt Småland på kartan och inspirerat andra. Har bidragit till en utvecklande miljö i sin förening. Utövar ett transparent och inkluderande ledarskap och söker ny kunskap. |
+| Årets domare | Är en god representant för fotbollens värdegrund och fair play. Har satt Småland på kartan och inspirerat andra. Har flyttats upp i seriesystemet och genomgått stegutbildning i distriktet, nationellt eller internationellt. |
+| Årets domartalang | Är en god representant för fotbollens värdegrund och fair play. Har dömt minst ett år som distriktsdomare i sin domarklubb och är under 25 år. Utbildar och utvecklar sig och är en positiv resurs i domarklubben. Domarklubben bedömer att personen har potential som både huvuddomare och assisterande domare. |
+| Årets anläggning | Har byggts eller byggts om under säsongen. Är hållbar, bland annat i fråga om energi, klimat och miljö, och skapar en trygg miljö. Uppmuntrar och underlättar fotbollsspel och skapar engagemang. Är en betydande mötesplats för flera målgrupper. |
+
+Vem som nominerar och föreslår, och när, står i [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md).
 
 ## Så bedömer vi
 
@@ -70,7 +61,7 @@ Frågor om nomineringar besvaras av kansliet.
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
+* **Hör ihop med:** [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md)
 
 ## Beslutshistorik
 

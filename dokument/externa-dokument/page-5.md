@@ -1,10 +1,38 @@
-# Page 5
+---
+description: >-
+  Vad ett externt dokument är och när det används.
+layout:
+  width: default
+  cover:
+    visible: false
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
 
-Definition: Externa dokument är dokument som påverkar distriktet men som inte beslutas av Smålands Fotbollförbund.
+# Om externa dokument
 
-Ska användas för: RF:s stadgar, Svenska Fotbollförbundets stadgar, RF:s rekommendation för god demokratisk styrning, basuppgifter SvFF-SDF, tävlingsbestämmelser eller andra externa regelverk.
+Externa dokument är dokument som påverkar distriktet men som inte beslutas av Smålands Fotbollförbund.
 
-Ska inte användas för: Distriktets egna beslutade styrdokument.
+**Används för:** RF:s stadgar, Svenska Fotbollförbundets stadgar, RF:s rekommendation för god demokratisk styrning, basuppgifter SvFF-SDF, tävlingsbestämmelser eller andra externa regelverk.
 
-Risk: Att externa dokument blandas ihop med egna interna dokument och därmed skapar oklarhet om vem som äger dokumentet.
+**Används inte för:** Distriktets egna beslutade styrdokument.
 
+**Risk att se upp för:** Att externa dokument blandas ihop med egna interna dokument och därmed skapar oklarhet om vem som äger dokumentet.
+
+Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur).

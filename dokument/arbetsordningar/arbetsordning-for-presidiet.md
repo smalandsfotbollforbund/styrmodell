@@ -13,7 +13,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -78,6 +78,10 @@ Presidiet rapporterar till distriktsstyrelsen vid varje sammanträde.
 ## 10. Koppling till delegation
 
 Presidiet beslutar i bidrags- och projektärenden enligt [Delegationsordning för distriktsstyrelsen, avsnittet Presidiet](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#presidiet) och [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md). Ny delegation till presidiet beslutas av distriktsstyrelsen och skrivs in i delegationsordningen.
+
+Tabellen nedan hämtas direkt från delegationsordningen och uppdateras bara där.
+
+{% include "../.gitbook/includes/delegation-presidiet.md" %}
 
 ## 11. Översyn
 

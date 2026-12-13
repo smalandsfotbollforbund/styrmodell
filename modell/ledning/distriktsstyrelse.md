@@ -134,4 +134,4 @@ Distriktsstyrelsen beslutar inte om sina egna arvoden. Det är en grundläggande
 
 Distriktschefen och övrig personal är anställd personal vars villkor regleras av anställningsavtal och gällande kollektivavtal, inte av styrmodellen.
 
-Principerna för hur arvoden fastställs, revideras och redovisas finns i arvodespolicyn i [dokumentarkivet](https://styrning.smaland.football/dokument).
+Årsmötet beslutar om principerna för arvoden till styrelsens och disciplinnämndens ledamöter ([stadgarna 2 kap. 6 §](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-6-arenden-vid-arsmotet)). Valberedningen beslutar om fördelningen ([5 kap. 3 §](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-3-valberedningens-aligganden)). Valberedningens arbete omfattas av sekretess.

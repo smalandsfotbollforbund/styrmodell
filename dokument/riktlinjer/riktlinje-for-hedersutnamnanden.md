@@ -12,7 +12,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -65,7 +65,7 @@ Frågor besvaras av distriktsordföranden.
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md), [Stadgar för Smålands Fotbollförbund](../stadgar/stadgar-for-smalands-fotbollforbund.md)
-* **Hör ihop med:** [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md)
+* **Hör ihop med:** [Process för årsmötet](../processbeskrivningar/process-for-arsmotet.md), [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md)
 
 ## Beslutshistorik
 

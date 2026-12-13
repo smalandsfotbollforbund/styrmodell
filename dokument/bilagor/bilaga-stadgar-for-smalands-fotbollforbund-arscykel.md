@@ -13,7 +13,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -34,42 +34,37 @@ Stödbilaga till [Stadgar för Smålands Fotbollförbund](../stadgar/stadgar-for
 
 Bilagan hjälper dig att se när de återkommande stegen i distriktets demokratiska och ekonomiska år ska vara klara.
 
-## Tidpunkter som följer av stadgarna
+## Tidpunkter under året
 
-Distriktets verksamhets- och räkenskapsår är kalenderåret ([1 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-verksamhets-och-rakenskapsar-samt-arbetsar)).
+Distriktets verksamhets- och räkenskapsår är kalenderåret ([stadgarna 1 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-verksamhets-och-rakenskapsar-samt-arbetsar)). Tabellerna hämtas direkt från processbeskrivningarna och uppdateras bara där.
 
-### Årsmötet
+### Årsmötet och valberedningen
 
-| Vad | När | Stadgarna |
-|---|---|---|
-| Motioner till årsmötet | Senast 1 november året före | [2 kap. 5 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-5-motioner) |
-| Röstlängd | SvFF:s styrelse upprättar den per 31 december | [2 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-rostratt) |
-| Räkenskaper och handlingar till revisorerna | Senast fyra veckor före årsmötet | [5 kap. 1 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-revisorer-och-revision) |
-| Kallelse till årsmötet | Senast tre veckor före, på distriktets hemsida, i SvFF:s officiella kungörelseorgan och med brev eller e-post till föreningarna | [2 kap. 4 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-tidpunkt-for-och-kallelser-till-arsmotet) |
-| Årsmöteshandlingar till föreningarna | Senast två veckor före | [2 kap. 4 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-tidpunkt-for-och-kallelser-till-arsmotet) |
-| Revisionsberättelse till styrelsen | Senast två veckor före årsmötet | [5 kap. 1 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-revisorer-och-revision) |
-| Årsmötet | Senast två veckor före SvFF:s årsmöte | [2 kap. 4 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-tidpunkt-for-och-kallelser-till-arsmotet) |
-| Rapport till RF-SISU Småland | Varje år: verksamhetsberättelse, årsredovisning eller årsbokslut, revisionsberättelse och revisionsrapport | [5 kap. 1 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-revisorer-och-revision) |
+Se [Process för årsmötet](../processbeskrivningar/process-for-arsmotet.md).
 
-Årsmöteshandlingarna omfattar dagordning, verksamhetsberättelse, årsredovisning med förvaltningsberättelse, revisionsberättelse, budget och arbetsplan för det innevarande året, styrelsens förslag och inkomna motioner ([2 kap. 4 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-tidpunkt-for-och-kallelser-till-arsmotet)).
-
-### Valberedningen
-
-| Vad | När | Stadgarna |
-|---|---|---|
-| Valberedningen frågar dem vars mandat går ut om de vill kandidera | Senast 1 november | [5 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-valberedningens-aligganden) |
-| Valberedningen lämnar uppgift om vilka som står i tur att avgå och vilka som avböjt omval | Senast 1 december | [5 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-valberedningens-aligganden) |
-| Föreningarnas förslag till valberedningen | Senast 1 januari | [5 kap. 4 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-valberedningens-forslagsratt) |
-| Valberedningens förslag till föreningarna och styrelsen | Senast 1 februari | [5 kap. 4 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-valberedningens-forslagsratt) |
+{% include "../.gitbook/includes/tidplan-arsmotet.md" %}
 
 ### Representantskapet
 
-| Vad | När | Stadgarna |
-|---|---|---|
-| Ombudens förslag till ordinarie sammanträde | Senast 15 december året före | [3 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-sammantraden) |
-| Kallelse | Senast fyra veckor före sammanträdet | [3 kap. 4 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-kallelse-beslutsmassighet-m.m.) |
-| Dagordning och handlingar | Senast två veckor före | [3 kap. 4 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-kallelse-beslutsmassighet-m.m.) |
-| Ordinarie sammanträde | I januari eller februari | [3 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-sammantraden) |
+Se [Process för representantskapet](../processbeskrivningar/process-for-representantskapet.md).
+
+{% include "../.gitbook/includes/tidplan-representantskapet.md" %}
+
+### Förtjänsttecken
+
+Se [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md).
+
+{% include "../.gitbook/includes/tidplan-fortjansttecken.md" %}
+
+### Årets profiler
+
+Se [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md).
+
+{% include "../.gitbook/includes/tidplan-arets-profiler.md" %}
+
+### Verksamhetsplan och budget
+
+Se [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md).
 
 ### Styrelsen och kommittéerna
 
@@ -83,16 +78,11 @@ Distriktets verksamhets- och räkenskapsår är kalenderåret ([1 kap. 3 §](../
 | Revidering av krishanteringsplanen | Vid varje byte av mandatperiod | [Krishanteringsplan](../planer/krishanteringsplan.md) |
 | Styrningsrapport | Varje år, inför årsmötet | [Mall: Styrningsrapport](../mallar/styrningsrapport.md) |
 
-### Utmärkelser och ekonomi
+### Ekonomi
 
 | Vad | När | Grund |
 |---|---|---|
-| Ansökan om Svenska Fotbollförbundets förtjänsttecken, förtjänstmedalj och instruktörsmärke | Senast 30 september. Distriktsstyrelsen beslutar i oktober och skickar förslaget till SvFF senast 1 november | [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md) |
-| Föreningarnas nomineringar till årets profiler | Senast 30 september | [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) |
-| Förslag om årets spelare till utmärkelseutskottet | Senast 1 oktober | [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) |
-| Övriga förslag om årets profiler till utmärkelseutskottet | Senast 31 oktober. Distriktsstyrelsen beslutar i november | [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) |
-| Ansökan om Smålands Fotbollförbunds förtjänsttecken i guld | Senast 15 december. Distriktsstyrelsen beslutar i januari | [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md) |
-| Ansökan om övriga förtjänsttecken och diplom | Senast fyra veckor före utdelningen | [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md) |
+| Ekonomisk uppföljning till distriktsstyrelsen | Per sista april, sista juli och sista oktober | [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md) |
 | Redovisning av placeringar och saldo per 31 december | Varje år, i samband med årsbokslutet | [Policy för finansiella placeringar](../policyer/policy-for-finansiella-placeringar.md) |
 | Årlig sammanställning av bidrag och projekt | I samband med verksamhetsberättelsen och årsbokslutet | [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md) |
 
@@ -106,5 +96,5 @@ Distriktets verksamhets- och räkenskapsår är kalenderåret ([1 kap. 3 §](../
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund](../stadgar/stadgar-for-smalands-fotbollforbund.md)
-* **Hör ihop med:** [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Krishanteringsplan](../planer/krishanteringsplan.md), [Mall: Styrningsrapport](../mallar/styrningsrapport.md)
+* **Hör ihop med:** [Process för årsmötet](../processbeskrivningar/process-for-arsmotet.md), [Process för representantskapet](../processbeskrivningar/process-for-representantskapet.md), [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md), [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md), [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Krishanteringsplan](../planer/krishanteringsplan.md), [Mall: Styrningsrapport](../mallar/styrningsrapport.md)
 * **Förklaras i styrmodellen:** [Planering, uppföljning och årscykel](https://styrning.smaland.football/strategi/planering-uppfoljning-och-arscykel)

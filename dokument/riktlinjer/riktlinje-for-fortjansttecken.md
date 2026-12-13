@@ -12,7 +12,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -70,22 +70,9 @@ Den som får förtjänsttecken i guld eller silver får också ett legitimations
 
 Svenska Fotbollförbundets styrelse beslutar om sina utmärkelser och kan göra avsteg från kraven. Mer finns på [svenskfotboll.se](https://www.svenskfotboll.se).
 
-### Förslag och frister
+### Ansökan och utdelning
 
-Förslag kan lämnas av ledamot i distriktsstyrelsen, av en kommitté och av styrelsen i en förening som tillhör distriktet. Ansökan görs i formuläret på distriktets hemsida. Personens uppgifter, som roll och årtal, ska samtidigt uppdateras i FOGIS.
-
-| Utmärkelse | Ansökan senast | Beslut |
-|---|---|---|
-| Svenska Fotbollförbundets förtjänsttecken i silver och guld, förtjänstmedalj och instruktörsmärke | 30 september | Distriktsstyrelsen i oktober. Distriktet skickar förslaget till SvFF senast 1 november |
-| Smålands Fotbollförbunds förtjänsttecken i guld | 15 december | Distriktsstyrelsen i januari, inför årsmötet |
-| Smålands Fotbollförbunds förtjänsttecken i silver och brons, ungdomsledardiplom och domarmärket, samt Svenska Fotbollförbundets diplom för ledare och ungdomsledare | Fyra veckor före utdelningen | Utmärkelseutskottet, enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet) |
-
-### Utdelning
-
-* Svenska Fotbollförbundets förtjänstmedalj och förtjänsttecken i guld delas som regel ut vid förbundsmötet.
-* Svenska Fotbollförbundets förtjänsttecken i silver delas som regel ut vid distriktets årsmöte eller vid ett föreningsjubileum.
-* Smålands Fotbollförbunds förtjänsttecken i guld delas som regel ut vid distriktets årsmöte. Övriga utmärkelser delas ut vid föreningsjubileum eller liknande.
-* Diplom delas som regel ut vid föreningsjubileum eller liknande.
+Hur du ansöker, när beslut fattas och var utmärkelserna delas ut står i [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md). Förslag kan lämnas av en ledamot i distriktsstyrelsen, en kommitté och styrelsen i en förening som tillhör distriktet.
 
 ### Bärande
 
@@ -106,7 +93,7 @@ Frågor om ansökningar besvaras av kansliet. Avsteg från kraven beslutas av di
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
+* **Hör ihop med:** [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md)
 
 ## Beslutshistorik
 

@@ -13,7 +13,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -76,6 +76,10 @@ Utmärkelseutskottet rapporterar till distriktsstyrelsen genom sina förslag och
 ## 10. Koppling till delegation
 
 Utskottets beslutanderätt står i [Delegationsordning för distriktsstyrelsen, avsnittet Utmärkelseutskottet](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet). Där står också kommittéernas förslag till nomineringar.
+
+Tabellen nedan hämtas direkt från delegationsordningen och uppdateras bara där.
+
+{% include "../.gitbook/includes/delegation-utmarkelseutskottet.md" %}
 
 ## 11. Översyn
 
