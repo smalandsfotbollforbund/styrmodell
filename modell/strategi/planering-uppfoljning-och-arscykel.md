@@ -105,22 +105,19 @@ Det demokratiska arbetet kräver tid. Om allt kommer sent blir föreningarnas in
 En bra årscykel är inte bara intern planering. Den är en del av den demokratiska kvaliteten — och en förutsättning för att styrningen ska kunna granskas.
 {% endhint %}
 
-## Årshjulet — när sker vad
+## Årets ordning
 
-Styrningscykeln följer ett årshjul som binder samman de strategiska, demokratiska och operativa processerna. Hjulet visar när de viktiga stegen sker, inte hur länge varje moment tar.
+Ordningen i året följer av stadgarna. Årsmötet hålls före SvFF:s årsmöte och fastställer arbetsplan och budget för det innevarande året. Planeringen för ett år börjar därför hösten innan, och styrelsens uppgift är att lägga fram ett förslag som årsmötet kan ta ställning till.
 
-| Period | Vad sker |
-|--------|----------|
-| **Höst (sep–okt)** | Verksamhetsplanering inleds; kommittéer tar fram förslag; budgetdialog |
-| **Nov–dec** | Distriktsstyrelsen beslutar verksamhetsplan och budget för kommande år |
-| **Januari** | Nytt verksamhetsår startar; uppdrag kommuniceras till kommittéer och kansli |
-| **Löpande** | Tertialuppföljning eller kvartalsvis ekonomi- och verksamhetsrapport till styrelsen |
-| **Vår (feb–mar)** | Styrelsens styrningsrapport sammanställs; årsredovisning förbereds |
-| **Apr–maj** | Valberedningens arbete intensifieras; motioner inkommer |
-| **Maj–juni** | Revision och lekmannarevision genomförs |
-| **Juni (eller sept)** | Årsmöte: granskning, beslut om inriktning, val |
-| **Sommar–höst** | Strategiöversyn (vart 3:e år); kommittéuppdrag omprövas vid behov |
+| Skede | Vad sker |
+|-------|----------|
+| **Hösten före** | Verksamhetsplanering och budgetdialog med kommittéer och kansli. Föreningarna lämnar motioner till årsmötet. Valberedningen tar reda på vilka som vill fortsätta. |
+| **Vintern före årsmötet** | Styrelsen beslutar om förslag till arbetsplan och budget, svar på motioner och övriga förslag. Bokslut, årsredovisning och styrningsrapport tas fram. Representantskapet sammanträder. Revisorerna granskar. |
+| **Årsmötet** | Granskning och ansvarsprövning, fastställande av arbetsplan och budget, motioner och val. |
+| **Efter årsmötet** | Styrelsen konstituerar sig, ger uppdrag till kommittéer och kansli, och arbetet genomförs inom beslutade ramar. |
+| **Under året** | Ekonomi och verksamhet följs upp till styrelsen, och avvikelser rapporteras när de upptäcks. |
+| **I takt med prioriteringarna** | Strategin ses över när [prioriteringarnas](prioriteringar.md) period löper ut. Kommittéernas uppdrag prövas vid behov. |
 
 {% hint style="info" %}
-Det exakta datumet för årsmötet och tidsplanen för budget- och verksamhetsplanering fastställs av distriktsstyrelsen inför varje år.
+Tidsgränserna står i [stadgarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund) och är samlade i [Bilaga 1 till stadgarna: Återkommande tidpunkter](https://styrning.smaland.football/dokument/bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel). Datum för årsmöte, representantskap och sammanträden beslutar distriktsstyrelsen inför varje år.
 {% endhint %}

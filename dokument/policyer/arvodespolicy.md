@@ -34,7 +34,8 @@ Den här policyn beskriver principerna för hur arvoden och ersättningar till f
 
 ## Grundprinciper
 
-- Arvoden till förtroendevalda beslutas av **årsmötet**
+- **Årsmötet** beslutar om principer för arvoden till styrelsens och disciplinnämndens ledamöter ([stadgarna 2 kap. 6 § punkt 9](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-6-arenden-vid-arsmotet))
+- **Valberedningen** beslutar om arvodet till styrelsens och disciplinnämndens ledamöter utifrån de principerna ([stadgarna 5 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-valberedningens-aligganden))
 - Distriktsstyrelsen beslutar inte om sina egna arvoden
 - Arvodesbeloppet ska spegla uppdraget, inte person
 - Arvoden ska vara transparenta och tillgängliga för föreningarna att ta del av
@@ -61,4 +62,4 @@ Utbetalda arvoden och ersättningar till förtroendevalda redovisas i årsredovi
 
 ## Fastställd av
 
-Grundprinciperna i denna policy fastställs av distriktsstyrelsen. Arvodesbeloppen fastställs av årsmötet.
+Grundprinciperna i denna policy fastställs av distriktsstyrelsen. Arvodena till styrelsens och disciplinnämndens ledamöter beslutas av valberedningen enligt de principer som årsmötet beslutat.

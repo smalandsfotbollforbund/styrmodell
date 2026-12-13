@@ -62,6 +62,7 @@
 ## Bilagor
 
 * [Page 9](bilagor/page-9.md)
+* [Bilaga 1 till stadgarna: Återkommande tidpunkter](bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
 
 ## Externa dokument
 
