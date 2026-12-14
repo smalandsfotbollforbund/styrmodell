@@ -31,7 +31,7 @@ Riktlinjen hjälper dig att bedöma förslag till hedersordförande och hedersle
 
 ## Utgångspunkt
 
-Årsmötet beslutar om hedersutnämnanden efter förslag från distriktsstyrelsen, enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Utmärkelseutskottet bereder förslaget.
+Årsmötet beslutar om hedersutnämnanden efter förslag från distriktsstyrelsen, enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Utmärkelseutskottet prövar förslaget.
 
 ## Så tillämpar vi
 

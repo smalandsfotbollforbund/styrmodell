@@ -284,6 +284,9 @@ Dokumenttyperna definieras samlat i [dokumentarkitekturen](../styrande-dokument/
 | **Förtjänsttecken**                    | Utmärkelse för långvariga insatser för fotbollen.                                                  |
 | **Årets profiler**                     | Årliga utmärkelser inom områden som spelare, ledare, domare, domartalang, förening och anläggning. |
 | **Hedersordförande och hedersledamot** | Smålands Fotbollförbunds högsta hedersbetygelser.                                                  |
+| **Nominering**                         | Förslag på en mottagare. Kan komma från föreningar, allmänheten, RF-SISU Småland eller kommittén själv. |
+| **Beredande kommitté**                 | Den kommitté som samlar in nomineringar i en kategori, tar fram egna och lämnar ett förslag.        |
+| **Jury**                               | Utmärkelseutskottets roll: att pröva förslagen och lämna ett samlat förslag till distriktsstyrelsen, som beslutar. |
 
 ## Mötesbegrepp
 

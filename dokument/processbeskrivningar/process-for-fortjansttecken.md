@@ -43,13 +43,13 @@ Processen startar när ett förslag lämnas och avslutas när utmärkelsen är u
 |---|---|
 | Distriktschef | Processägare. Ser till att ansökningar tas emot, registreras och att utmärkelserna beställs. |
 | Föreningarna, kommittéerna och distriktsstyrelsens ledamöter | Lämnar förslag. |
-| Utmärkelseutskottet | Bereder alla ansökningar och beslutar i delegerade ärenden. |
+| Utmärkelseutskottet | Är jury. Prövar alla ansökningar och beslutar i delegerade ärenden. |
 | Distriktsstyrelsen | Beslutar om förtjänsttecken i guld och om förslag till Svenska Fotbollförbundet. |
 
 ## 4. Översikt
 
 1. Förslag lämnas via formuläret på hemsidan.
-2. Utmärkelseutskottet bereder.
+2. Utmärkelseutskottet prövar.
 3. Utskottet eller distriktsstyrelsen beslutar.
 4. Utmärkelsen delas ut.
 

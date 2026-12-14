@@ -31,7 +31,7 @@ Riktlinjen hjälper dig att föreslå, bedöma och dela ut förtjänsttecken och
 
 ## Utgångspunkt
 
-Utmärkelser delas ut på tydliga grunder och bereds av utmärkelseutskottet, enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md).
+Utmärkelser delas ut på tydliga grunder och prövas av utmärkelseutskottet, enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md).
 
 ## Så tillämpar vi
 

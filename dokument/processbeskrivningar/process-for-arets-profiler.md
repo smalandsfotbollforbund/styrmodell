@@ -27,7 +27,7 @@ layout:
 
 # Process för årets profiler
 
-Processbeskrivningen visar hur årets profiler nomineras, bereds och utses. Den gäller föreningar, kommittéer, utmärkelseutskottet och distriktsstyrelsen.
+Processbeskrivningen visar hur årets profiler nomineras, bereds och utses. Den gäller kommittéer, utmärkelseutskottet, distriktsstyrelsen och kansliet, och dig som vill nominera.
 
 ## 1. Syfte
 
@@ -35,41 +35,43 @@ Att årets profiler utses på samma grunder i alla kategorier och med en motiver
 
 ## 2. Omfattning
 
-Processen startar när föreningarna nominerar och avslutas när distriktsstyrelsen har beslutat och mottagarna har fått beskedet.
+Processen startar när nomineringen öppnar och avslutas när utmärkelsen är utdelad.
 
 ## 3. Roller och ansvar
 
 | Roll | Ansvar i processen |
 |---|---|
 | Distriktschef | Processägare. Ser till att nomineringarna samlas in och att besluten kommuniceras. |
-| Föreningarnas styrelser | Får nominera i alla kategorier. |
-| Kommittéerna | Föreslår och är jury i sina kategorier enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md). För årets spelare sker det tillsammans med Sportjournalisterna i Småland. |
-| Utmärkelseutskottet | Bereder kommittéernas förslag samlat och rapporterar till presidiet. |
+| Föreningar, allmänheten och RF-SISU Småland | Får nominera i alla kategorier. |
+| Beredande kommitté | Bereder sin kategori enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md): samlar in nomineringar, tar fram egna och lämnar ett motiverat förslag. För årets spelare görs det tillsammans med Sportjournalisternas Klubb Småland. |
+| Utmärkelseutskottet | Är jury. Prövar förslagen mot kriterierna och lämnar ett samlat förslag till distriktsstyrelsen. |
 | Distriktsstyrelsen | Beslutar. |
 
 ## 4. Översikt
 
-1. Föreningarna nominerar.
-2. Kommittéerna föreslår i sina kategorier.
-3. Utmärkelseutskottet bereder.
+1. Föreningar, allmänheten och RF-SISU Småland nominerar.
+2. Den beredande kommittén samlar in nomineringarna, tar fram egna och lämnar ett förslag.
+3. Utmärkelseutskottet är jury.
 4. Distriktsstyrelsen beslutar.
-5. Mottagarna får beskedet.
+5. Utmärkelsen delas ut.
+
+Årets spelare följer samma steg men tidigare på hösten, så att utmärkelsen kan delas ut vid de högsta seriernas sista hemmamatcher.
 
 ## 5. Stegen
 
 | Steg | Vem | Vad görs | När | Underlag och resultat | Beslutspunkt eller kontrollpunkt |
 |---|---|---|---|---|---|
-| 1 | Kansliet | Informerar föreningarna om nomineringen | Augusti | Nyhet och formulär | |
-| 2 | Föreningarnas styrelser | Nominerar till den kommitté som har förslagsrätt i kategorin | Enligt tidplanen | Nomineringar | |
-| 3 | Kommittéerna | Prövar nomineringarna mot kriterierna i [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) och lämnar ett motiverat förslag | Enligt tidplanen | Förslag till utmärkelseutskottet | |
-| 4 | Utmärkelseutskottet | Bereder förslagen samlat och lämnar dem till presidiet, som för dem vidare till distriktsstyrelsen | Enligt tidplanen | Förslag till distriktsstyrelsen | Kontrollpunkt: varje förslag har en motivering |
-| 5 | Distriktsstyrelsen | Beslutar | Decembersammanträdet | Beslut | Beslutspunkt |
-| 6 | Kansliet | Meddelar mottagarna och kommunicerar utnämningarna | Efter beslut | Besked och nyhet | |
+| 1 | Kansliet | Informerar föreningar, allmänheten och RF-SISU Småland om nomineringen | Augusti | Nyhet och formulär | |
+| 2 | Föreningar, allmänheten och RF-SISU Småland | Nominerar | Enligt tidplanen | Nomineringar | |
+| 3 | Beredande kommitté | Samlar in nomineringarna, tar fram egna och prövar dem mot kriterierna i [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md). Lämnar ett motiverat förslag | Enligt tidplanen | Förslag till utmärkelseutskottet | |
+| 4 | Utmärkelseutskottet | Är jury. Prövar förslagen och lämnar ett samlat förslag, via presidiet, till distriktsstyrelsen | Enligt tidplanen | Förslag till distriktsstyrelsen | Kontrollpunkt: varje förslag har en motivering |
+| 5 | Distriktsstyrelsen | Beslutar | Enligt tidplanen | Beslut | Beslutspunkt |
+| 6 | Kansliet | Meddelar mottagarna och delar ut utmärkelsen. Årets spelare delas ut vid de högsta seriernas sista hemmamatcher och tillsammans med Sportjournalisternas Klubb Småland | Efter beslut | Besked, utdelning och nyhet | |
 
 ## 6. Beslutspunkter
 
 * Distriktsstyrelsen beslutar om årets profiler enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md).
-* Kommittéernas förslagsrätt står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md).
+* Vilken kommitté som bereder vilken kategori står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md).
 
 ## 7. Kontrollpunkter
 

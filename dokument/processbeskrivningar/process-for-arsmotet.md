@@ -43,7 +43,7 @@ Processen startar när kansliet informerar föreningarna om motionsrätten på h
 |---|---|
 | Distriktschef | Processägare. Ansvarar för kallelse, handlingar och kontakter med SvFF och RF-SISU Småland. |
 | Distriktsstyrelsen | Bereder ärenden, svarar på motioner och lägger fram förslag till årsmötet. |
-| Utmärkelseutskottet | Bereder förtjänsttecken i guld och förslag till hedersutnämnanden. |
+| Utmärkelseutskottet | Prövar förtjänsttecken i guld och förslag till hedersutnämnanden. |
 | Valberedningen | Bereder valen enligt stadgarna. |
 | Revisorerna | Granskar räkenskaper och förvaltning. |
 | Årsmötet | Fattar besluten enligt stadgarnas dagordning. |
@@ -67,7 +67,7 @@ Processen startar när kansliet informerar föreningarna om motionsrätten på h
 | 2 | Kansliet | Meddelar SvFF datum, tid och plats för årsmötet för publicering i det officiella kungörelseorganet | Hösten före | Anmälan till SvFF | |
 | 3 | Föreningarna | Lämnar motioner | Enligt tidplanen | Motioner | |
 | 4 | Distriktsstyrelsen | Fördelar beredningen av motionerna mellan ledamöterna | December | Ansvarig för varje svar | |
-| 5 | Utmärkelseutskottet | Bereder förtjänsttecken i guld och förslag till hedersutnämnanden | December och januari | Förslag till distriktsstyrelsen | |
+| 5 | Utmärkelseutskottet | Prövar förtjänsttecken i guld och förslag till hedersutnämnanden | December och januari | Förslag till distriktsstyrelsen | |
 | 6 | Distriktsstyrelsen | Beslutar om årsredovisning, verksamhetsberättelse, svar på motioner, förslag till arbetsplan och budget, styrelsens övriga förslag, förtjänsttecken i guld och förslag till hedersutnämnanden | Januari | Årsmöteshandlingar | Beslutspunkt |
 | 7 | Distriktschef | Lämnar räkenskaper och handlingar till revisorerna | Enligt tidplanen | Underlag för revisionen | Kontrollpunkt: handlingarna är kompletta |
 | 8 | Distriktschef | Skickar kallelsen | Enligt tidplanen | Kallelse | Kontrollpunkt: publicerad i alla kanaler som stadgarna anger |

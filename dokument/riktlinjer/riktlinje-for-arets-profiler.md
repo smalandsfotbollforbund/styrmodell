@@ -1,6 +1,6 @@
 ---
 description: >-
-  Kategorier, kriterier, förslagsrätt och frister för distriktets årliga utnämningar av årets profiler.
+  Kategorier och kriterier för distriktets årliga utnämningar av årets profiler.
 layout:
   width: default
   cover:
@@ -31,7 +31,7 @@ Riktlinjen hjälper dig att nominera, bedöma och utse årets profiler.
 
 ## Utgångspunkt
 
-Utmärkelser delas ut på tydliga grunder och bereds av utmärkelseutskottet, enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md).
+Utmärkelser delas ut på tydliga grunder och prövas av utmärkelseutskottet innan distriktsstyrelsen beslutar, enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md).
 
 ## Så tillämpar vi
 
@@ -48,7 +48,7 @@ Utmärkelser delas ut på tydliga grunder och bereds av utmärkelseutskottet, en
 | Årets domartalang | Är en god representant för fotbollens värdegrund och fair play. Har dömt minst ett år som distriktsdomare i sin domarklubb och är under 25 år. Utbildar och utvecklar sig och är en positiv resurs i domarklubben. Domarklubben bedömer att personen har potential som både huvuddomare och assisterande domare. |
 | Årets anläggning | Har byggts eller byggts om under säsongen. Är hållbar, bland annat i fråga om energi, klimat och miljö, och skapar en trygg miljö. Uppmuntrar och underlättar fotbollsspel och skapar engagemang. Är en betydande mötesplats för flera målgrupper. |
 
-Vem som nominerar och föreslår, och när, står i [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md).
+Vem som nominerar, bereder och beslutar, och när och var utmärkelserna delas ut, står i [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md).
 
 ## Så bedömer vi
 

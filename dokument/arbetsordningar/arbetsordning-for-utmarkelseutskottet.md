@@ -1,7 +1,7 @@
 ---
 description: >-
-  Utmärkelseutskottets uppdrag, gränser och arbetsform. Utskottet bereder
-  distriktets förtjänsttecken och årets profiler åt distriktsstyrelsen.
+  Utmärkelseutskottets uppdrag, gränser och arbetsform. Utskottet är jury för
+  distriktets utmärkelser. Distriktsstyrelsen beslutar.
 layout:
   width: default
   cover:
@@ -32,18 +32,18 @@ Arbetsordningen beskriver hur utmärkelseutskottet i Smålands Fotbollförbund a
 
 ## 1. Uppdrag
 
-Utmärkelseutskottet bereder alla distriktets utmärkelser åt distriktsstyrelsen: förtjänsttecken och diplom, årets profiler, hedersutnämnanden och distriktets förslag till Svenska Fotbollförbundets utmärkelser. Principerna står i [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Utskottet är ett arbetsutskott som distriktsstyrelsen har tillsatt med stöd av [stadgarna 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.).
+Utmärkelseutskottet är jury för distriktets utmärkelser och lämnar förslag till distriktsstyrelsen, som beslutar. Uppdraget gäller förtjänsttecken och diplom, årets profiler, hedersutnämnanden och distriktets förslag till Svenska Fotbollförbundets utmärkelser. Principerna står i [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Utskottet är ett arbetsutskott som distriktsstyrelsen har tillsatt med stöd av [stadgarna 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.).
 
 ## 2. Ansvar och gränser
 
 Utmärkelseutskottet ska
 
-* ta emot förslag från kommittéerna, föreningarna och kansliet,
+* ta emot förslag från de beredande kommittéerna, föreningarna och kansliet,
 * pröva förslagen mot kriterierna i [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) och [Riktlinje för hedersutnämnanden](../riktlinjer/riktlinje-for-hedersutnamnanden.md),
 * besluta i de ärenden som är delegerade till utskottet,
 * lämna ett samlat och motiverat förslag till distriktsstyrelsen.
 
-Kommittéerna föreslår nomineringar inom sina verksamhetsområden enligt delegationsordningen och lämnar dem till utskottet. Utskottet beslutar bara i de ärenden som står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet). Övriga utmärkelser beslutar distriktsstyrelsen om, och hedersutnämnanden beslutar årsmötet om.
+Kommittéerna bereder nomineringarna inom sina verksamhetsområden enligt delegationsordningen. De samlar in nomineringar från föreningar, allmänheten och RF-SISU Småland, tar fram egna och lämnar ett förslag till utskottet. Utskottet beslutar bara i de ärenden som står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet). Övriga utmärkelser beslutar distriktsstyrelsen om, och hedersutnämnanden beslutar årsmötet om.
 
 ## 3. Sammansättning
 
@@ -55,7 +55,7 @@ Utmärkelseutskottet sammanträder när beredningen kräver det, och alltid inf�
 
 ## 5. Beredning och ärenden
 
-Utmärkelseutskottet meddelar kommittéerna och kansliet när förslagen ska vara inlämnade. Varje förslag ska ha en motivering. Utskottet bereder förslagen samlat, så att distriktsstyrelsen får en helhetsbild av årets utmärkelser.
+Utmärkelseutskottet meddelar kommittéerna och kansliet när förslagen ska vara inlämnade. Varje förslag ska ha en motivering. Utskottet prövar förslagen samlat, så att distriktsstyrelsen får en helhetsbild av årets utmärkelser.
 
 ## 6. Beslut
 
@@ -67,7 +67,7 @@ Utskottets förslag lämnas skriftligt till distriktsstyrelsen. Förslag och ber
 
 ## 8. Jäv och oberoende
 
-En ledamot som har en nära relation till en föreslagen person eller förening deltar inte i beredningen av det förslaget. Jäv hanteras enligt [Jävspolicy](../policyer/jav-och-intressekonflikter.md).
+En ledamot som har en nära relation till en föreslagen person eller förening deltar inte i prövningen av det förslaget. Jäv hanteras enligt [Jävspolicy](../policyer/jav-och-intressekonflikter.md).
 
 ## 9. Rapportering
 
