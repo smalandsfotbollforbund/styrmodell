@@ -43,7 +43,7 @@ En kris kan uppstå inom flera dimensioner:
 {% stepper %}
 {% step %}
 **Identifiera och aktivera**\
-Den person som först identifierar en potentiell kris kontaktar distriktsordföranden eller distriktschefen omedelbart. Vänta inte på nästa ordinarie möte.
+Den person som först identifierar en potentiell kris kontaktar distriktsordföranden eller distriktschefen omedelbart. Vänta inte på nästa ordinarie sammanträde.
 {% endstep %}
 
 {% step %}

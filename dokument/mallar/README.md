@@ -1,6 +1,6 @@
 ---
 description: >-
-  Vad en mall är, när den används och vilka mallar som finns.
+  Vad mallar är, hur de används och vilka som finns.
 layout:
   width: default
   cover:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Om mallar
+# Mallar
 
 En mall visar hur ett återkommande dokument ska se ut, så att det blir lika och komplett varje gång. En mall har inga egna regler. Reglerna står i det styrdokument mallen hör till, och mallen länkar dit.
 
@@ -45,9 +45,8 @@ En mall visar hur ett återkommande dokument ska se ut, så att det blir lika oc
 | Så använder du mallen | Två till fem rader, och länk till de regler mallen bygger på |
 | Mallen | Rubriker, fält och exempeltext i hakparentes |
 
-## Mallar i dokumentarkivet
+## Dokumenten
 
-- [Mall: Föredragningslista och protokoll](protokoll.md)
-- [Mall: Styrningsrapport](styrningsrapport.md)
+Alla mallar i dokumentarkivet finns som undersidor till den här sidan.
 
 Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

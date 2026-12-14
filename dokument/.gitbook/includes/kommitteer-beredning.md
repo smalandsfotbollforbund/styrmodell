@@ -2,4 +2,4 @@
 title: kommitteer-beredning
 ---
 
-Föredragningslistan följer kallelsen. Föredragningslista och protokoll följer den fasta ordningen i [Mall: Föredragningslista och protokoll](https://styrning.smaland.football/dokument/mallar/protokoll), som gäller för alla distriktets organ.
+Föredragningslistan och ärendena följer den fasta ordningen i [Arbetsordning för sammanträden](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-sammantraden#id-5.-beredning-och-arenden).

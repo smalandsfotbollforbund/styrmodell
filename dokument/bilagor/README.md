@@ -1,6 +1,6 @@
 ---
 description: >-
-  Vad en bilaga är och när den används.
+  Vad bilagor är, hur de skrivs och vilka som finns.
 layout:
   width: default
   cover:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Om bilagor
+# Bilagor
 
 En bilaga är stödmaterial som hjälper läsaren att förstå, använda eller tillämpa ett styrdokument. En bilaga har aldrig egna normer och fattar aldrig egna beslut. Den hör alltid till ett huvuddokument.
 
@@ -37,7 +37,17 @@ En bilaga är stödmaterial som hjälper läsaren att förstå, använda eller t
 - Stödbilaga: beslutas av dokumentägaren.
 - Förvaltas av huvuddokumentets dokumentägare.
 
-**Språk:** Vägledande och operativt: du-tilltal och skalan ska, bör, kan.
+
+## Så skriver du
+
+**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel från Småland och skalan ska, bör och kan.
+
+* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
+* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
+* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
+* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
+* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
+* Skalan: **ska** är ett krav, **bör** är en rekommendation som du kan avvika från med motivering, **kan** är en möjlighet.
 
 ## Så är dokumentet uppbyggt
 
@@ -57,5 +67,29 @@ Alla dokument av den här typen har samma rubriker i samma ordning.
 - Beslut: protokoll och dokumenten ovan.
 
 ## Att se upp för
+
+## Checklista innan dokumentet beslutas
+
+- [ ] Bilagan hör till ett namngivet huvuddokument.
+- [ ] Huvuddokumentet länkar tillbaka.
+- [ ] Det framgår om det är beslutsbilaga eller stödbilaga.
+- [ ] Inga egna regler, mandat eller beslut.
+- [ ] Filnamnet börjar med `bilaga-` och namnet på huvuddokumentet.
+- [ ] Ägaren är en roll.
+
+## Exempel
+
+> **Bilaga 1 till Arbetsordning för kommittéerna: Mötesplan**
+> Den här bilagan visar kommittéernas mötesdatum under året.
+>
+> | Möte | Datum | Plats |
+> |---|---|---|
+
+
+*Illustration av formen.*
+
+## Dokumenten
+
+Alla bilagor i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

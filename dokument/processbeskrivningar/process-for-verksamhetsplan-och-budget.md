@@ -1,6 +1,6 @@
 ---
 description: >-
-  Så tas verksamhetsplan och budget fram, från styrelsens instruktioner på
+  Så tas verksamhetsplan och budget fram, från styrelsens direktiv på
   våren till årsmötets beslut. Steg, ansvar, beslutspunkter och tidplan.
 layout:
   width: default
@@ -36,21 +36,21 @@ Att verksamhetsplan och budget utgår från distriktets prioriteringar, tas fram
 
 ## 2. Omfattning
 
-Processen startar när distriktsstyrelsen beslutar om instruktioner inför verksamhetskonferensen. Den avslutas när årsmötet har fastställt arbetsplan och budget och distriktsstyrelsen har utvärderat processen.
+Processen startar när distriktsstyrelsen beslutar om direktiv inför verksamhetskonferensen. Den avslutas när årsmötet har fastställt arbetsplan och budget och distriktsstyrelsen har utvärderat processen.
 
 ## 3. Roller och ansvar
 
 | Roll | Ansvar i processen |
 |---|---|
 | Distriktschef | Processägare. Tar fram arbetsboken, sammanställer utkasten och budgeten och är föredragande inför distriktsstyrelsen. |
-| Distriktsstyrelsen | Beslutar om instruktioner och om förslaget till årsmötet. |
+| Distriktsstyrelsen | Beslutar om direktiv och om förslaget till årsmötet. |
 | Presidiet | Har samtal med varje kommitté om utkastet. |
 | Kommittéerna | Tar fram utkast för sitt verksamhetsområde. |
 | Årsmötet | Fastställer arbetsplan och budget. |
 
 ## 4. Översikt
 
-1. Distriktsstyrelsen beslutar om instruktioner.
+1. Distriktsstyrelsen beslutar om direktiv.
 2. Distriktschefen skickar arbetsboken till kommittéerna.
 3. Kommittéerna tar fram utkast 1.
 4. Verksamhetskonferensen bearbetar utkasten tillsammans.
@@ -65,9 +65,9 @@ Processen startar när distriktsstyrelsen beslutar om instruktioner inför verks
 
 | Steg | Vem | Vad görs | När | Underlag och resultat | Beslutspunkt eller kontrollpunkt |
 |---|---|---|---|---|---|
-| 1 | Distriktsstyrelsen | Beslutar om instruktioner inför verksamhetskonferensen, med riktlinjer för strategi och ekonomi | April | Instruktioner som skickas till kommittéer och kansli | Beslutspunkt |
+| 1 | Distriktsstyrelsen | Beslutar om direktiv inför verksamhetskonferensen, med ramar för strategi och ekonomi | April | Direktiv som skickas till kommittéer och kansli | Beslutspunkt |
 | 2 | Distriktschef | Skickar arbetsboken till kommittéerna | Efter ordförandekonferensen, senast i augusti | Arbetsbok med processen, inriktningen, aktivitetsmall, upplägg för kommittéarbetet och omvärldsanalys | |
-| 3 | Kommittéerna | Tar fram utkast 1 på ett eller två möten eller i en workshop | Före verksamhetskonferensen | Utkast 1 per kommitté | |
+| 3 | Kommittéerna | Tar fram utkast 1 på ett eller två sammanträden eller i en workshop | Före verksamhetskonferensen | Utkast 1 per kommitté | |
 | 4 | Distriktsstyrelsen, kommittéerna och kansliet | Bearbetar utkasten tillsammans på verksamhetskonferensen | Andra helgen i oktober | Inspel till varje kommitté | |
 | 5 | Kommittéerna | Lämnar utkast 2 till distriktschefen | Senast två veckor efter verksamhetskonferensen | Utkast 2 per kommitté | Kontrollpunkt: distriktschefen stämmer av utkastet mot instruktionerna |
 | 6 | Presidiet | Har ett samtal med varje kommitté, där kommitténs ordförande och sekreterare deltar | Andra veckan i november | Återkoppling till kommittén | |
@@ -85,7 +85,7 @@ Processen startar när distriktsstyrelsen beslutar om instruktioner inför verks
 
 ## 7. Kontrollpunkter
 
-* Utkast 2 stäms av mot distriktsstyrelsens instruktioner innan presidiets samtal.
+* Utkast 2 stäms av mot distriktsstyrelsens direktiv innan presidiets samtal.
 * Utkast 3 visar att varje prioritering har en ansvarig och resurser i budgeten.
 * Årsmöteshandlingarna är kompletta och skickas i tid.
 

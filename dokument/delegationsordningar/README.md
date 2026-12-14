@@ -1,6 +1,6 @@
 ---
 description: >-
-  Vad en delegationsordning är och när den används.
+  Vad delegationsordningar är, hur de skrivs och vilka som finns.
 layout:
   width: default
   cover:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Om delegationsordningar
+# Delegationsordningar
 
 En delegationsordning anger vem som får fatta beslut i vilka typer av ärenden. Den är den enda platsen för beslutsmandat och belopp. Delegation är skriftlig, avgränsad och spårbar, och ansvaret finns kvar hos den som delegerar.
 
@@ -37,7 +37,16 @@ En delegationsordning anger vem som får fatta beslut i vilka typer av ärenden.
 - Förvaltas av distriktschefen eller en utsedd dokumentägare.
 - Ses över årligen och när organisation eller stadgar ändras.
 
-**Språk:** Styrande: "ska", korta meningar och aktiva verb.
+
+## Så skriver du
+
+**Språk:** Styrande. Skriv "ska". Korta meningar, aktiva verb och konkreta ord. Inga abstraktioner som svävar.
+
+* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
+* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
+* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
+* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
+* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
 
 ## Så är dokumentet uppbyggt
 
@@ -66,5 +75,28 @@ Alla dokument av den här typen har samma rubriker i samma ordning.
 ## Att se upp för
 
 Delegation sprids över många dokument och blir omöjlig att överblicka. All delegation ska ligga här. Texten "kommittén får besluta om" i någon annan fil ska bytas mot en länk hit.
+
+## Checklista innan dokumentet beslutas
+
+- [ ] Varje rad har ärende, beslutande delegat, gräns, återrapportering och grund.
+- [ ] Varje delegat är en roll eller ett organ, aldrig en person.
+- [ ] Gränserna är konkreta. "Rimligt belopp" godtas inte.
+- [ ] Inget går utöver stadgarna.
+- [ ] Det står vad som inte får delegeras.
+- [ ] Ingen annan fil innehåller samma mandat.
+- [ ] Instruktionerna länkar till rätt avsnitt.
+
+## Exempel på rad
+
+| Ärende | Beslutar | Gräns | Återrapportering | Grund |
+|---|---|---|---|---|
+| Inköp inom beslutad budget | Distriktschef | Belopp enligt styrelsens beslut | Kvartalsvis till distriktsstyrelsen | Styrelsebeslut § (nr) |
+
+
+*Illustration av formen. Belopp och paragrafer hämtas ur beslutade dokument.*
+
+## Dokumenten
+
+Alla delegationsordningar i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

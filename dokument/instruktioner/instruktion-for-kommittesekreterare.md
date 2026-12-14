@@ -41,11 +41,11 @@ Distriktschefen utser dig. Du är adjungerad i kommittén, vilket betyder att du
 
 ## 3. Ditt ansvar
 
-* Du skriver protokoll från kommitténs sammanträden enligt skrivreglerna i [Mall: Föredragningslista och protokoll](../mallar/protokoll.md) och kommitténs arbetsordning.
+* Du skriver protokoll från kommitténs sammanträden enligt [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md) och med [Mall: Föredragningslista och protokoll](../mallar/protokoll.md).
 * Du läser igenom föregående protokoll vid punkt 4 och håller beslutsloggen i Hippoly aktuell.
 * Du informerar kansliet om kommitténs beslut.
 * Du arkiverar protokoll och handlingar så att de är lätta att hitta för distriktets förtroendevalda och anställda.
-* Du hjälper ordföranden före, under och efter sammanträdena, till exempel med kallelse, mötesplats och det praktiska kring mötet.
+* Du hjälper ordföranden före, under och efter sammanträdena, till exempel med kallelse, lokal och det praktiska kring sammanträdet.
 
 ## 4. Ditt mandat
 

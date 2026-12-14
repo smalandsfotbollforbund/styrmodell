@@ -57,7 +57,6 @@ Det är önskvärt att ledamöternas föreningar tillsammans representerar hela 
 
 Endast den som är medlem i en förening som tillhör distriktet får väljas som ledamot.
 
-Ordförandens uppdrag står i [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md). Ledamotens uppdrag står i [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md). Sekreterarens uppdrag står i [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md).
 
 {% include "../.gitbook/includes/kommitteer-roller.md" %}
 

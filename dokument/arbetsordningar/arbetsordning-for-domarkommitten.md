@@ -60,7 +60,6 @@ Endast den som har eller har haft en roll i en domarklubb får väljas som ledam
 
 Inom kommittén finns tre samordnarfunktioner: coach för distriktets coachverksamhet, rekryterare för rekrytering och utbildare för domarutbildning. Funktionernas uppdrag står i [Instruktion för samordnare i domarkommittén](../instruktioner/instruktion-for-samordnare-i-domarkommitten.md). Kommittén utser samordnarna enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#domarkommitten).
 
-Ordförandens uppdrag står i [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md). Ledamotens uppdrag står i [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md). Sekreterarens uppdrag står i [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md).
 
 {% include "../.gitbook/includes/kommitteer-roller.md" %}
 

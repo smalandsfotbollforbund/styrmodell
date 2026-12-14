@@ -1,6 +1,6 @@
 ---
 description: >-
-  Vad en instruktion är och när den används.
+  Vad instruktioner är, hur de skrivs och vilka som finns.
 layout:
   width: default
   cover:
@@ -25,7 +25,7 @@ layout:
     visible: true
 ---
 
-# Om instruktioner
+# Instruktioner
 
 En instruktion beskriver uppdrag, ansvar, mandat och förväntningar för en person i en roll eller en funktion, eller för en särskild organisatorisk uppgift. Den talar till den som innehar rollen. Instruktion är för personer. Organ regleras i arbetsordning. Instruktionen skapar aldrig nytt beslutsmandat. Mandat följer av delegationsordningen.
 
@@ -37,7 +37,17 @@ En instruktion beskriver uppdrag, ansvar, mandat och förväntningar för en per
 - Förvaltas av dokumentägare enligt beslut, normalt den som rollen rapporterar till.
 - Översyn vid varje mandatperiodsskifte och när rollen förändras.
 
-**Språk:** Vägledande och operativt: du-tilltal och skalan ska, bör, kan.
+
+## Så skriver du
+
+**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel från Småland och skalan ska, bör och kan.
+
+* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
+* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
+* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
+* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
+* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
+* Skalan: **ska** är ett krav, **bör** är en rekommendation som du kan avvika från med motivering, **kan** är en möjlighet.
 
 ## Så är dokumentet uppbyggt
 
@@ -66,5 +76,30 @@ Alla dokument av den här typen har samma rubriker i samma ordning.
 ## Att se upp för
 
 Befattningsbeskrivningen börjar användas som mandatdokument utan koppling till distriktsstyrelsens beslut. Alla mandat ska finnas i delegationsordningen. Instruktionen länkar dit.
+
+## Checklista innan dokumentet beslutas
+
+- [ ] Rollen beskrivs, inte personen.
+- [ ] Det handlar om en roll eller funktion, inte ett organ.
+- [ ] Mandatavsnittet länkar till delegationsordningens avsnitt och innehåller inga egna mandat.
+- [ ] Det finns ett avsnitt om vad rollen inte gör.
+- [ ] Rapporteringsvägen stämmer med styrarkitekturen och ansvarsmatrisen.
+- [ ] Inga anställningsvillkor.
+- [ ] Du-tilltal genom hela dokumentet.
+
+## Exempel
+
+> **Instruktion för kommittéordförande**
+> Du leder kommitténs arbete så att uppdraget från distriktsstyrelsen blir gjort.
+>
+> **Ditt mandat**
+> Dina beslutsrättigheter står i Delegationsordning för distriktsstyrelsen. Här står bara hur du använder dem.
+
+
+*Illustration av formen och tonen.*
+
+## Dokumenten
+
+Alla instruktioner i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

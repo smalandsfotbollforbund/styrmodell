@@ -33,7 +33,7 @@ layout:
 
 # Årsmöte
 
-Det är här [medlemsföreningarna](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund#id-1-ombud-och-beslutsmassighet) samlas för att ge uppdrag, pröva ansvar, välja företrädare och fatta beslut i frågor som hör till den högsta demokratiska nivån. Årsmötet ska därför inte förstås som en formalitet som sker en gång om året. Det är snarare de småländska föreningarnas gemensamma verktyg för att styra distriktet i frågor som anses viktiga och avgörande.
+Det är här [medlemsföreningarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-1-ombud-och-beslutsmassighet) samlas för att ge uppdrag, pröva ansvar, välja företrädare och fatta beslut i frågor som hör till den högsta demokratiska nivån. Årsmötet ska därför inte förstås som en formalitet som sker en gång om året. Det är snarare de småländska föreningarnas gemensamma verktyg för att styra distriktet i frågor som anses viktiga och avgörande.
 
 I en [folkrörelse](../grund/folkrorelse.md) börjar mandatet hos medlemmarna som genom sina [ombud](val-ombud-och-rostratt.md) agerar ägare och därmed bär den demokratiska grunden. Det är platsen där distriktets styrning får sin [legitimitet](demokratisk-legitimitet-och-medlemsinflytande.md).
 
@@ -79,12 +79,12 @@ Begriplighet är en del av demokratin och för att föreningarna ska kunna ta an
 {% endcolumn %}
 {% endcolumns %}
 
-Länk till arbetsordning/riktlinjer för årsmötet, samt process/beredning:
+Hur årsmötet förbereds och genomförs står i dokumentarkivet:
 
-{% content-ref url="https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/arbetsordningar/page-2" %}
-[Page 2](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/arbetsordningar/page-2)
+{% content-ref url="https://styrning.smaland.football/dokument/processbeskrivningar/process-for-arsmotet" %}
+[Process för årsmötet](https://styrning.smaland.football/dokument/processbeskrivningar/process-for-arsmotet)
 {% endcontent-ref %}
 
-{% content-ref url="https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund" %}
-[Stadgar för Smålands Fotbollförbund](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund)
+{% content-ref url="https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund" %}
+[Stadgar för Smålands Fotbollförbund](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund)
 {% endcontent-ref %}

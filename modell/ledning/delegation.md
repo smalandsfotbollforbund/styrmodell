@@ -53,7 +53,7 @@ En delegation ska vara lätt att förstå också i efterhand. Det ska gå att se
 {% stepper %}
 {% step %}
 **Skriv ned delegationen**\
-Delegation ska framgå av delegationsordning, arbetsordning, instruktion eller protokollfört beslut.
+Delegation ska framgå av delegationsordningen. Ett protokollfört beslut om delegation förs in i delegationsordningen. Arbetsordningar och instruktioner länkar dit, men ger inte själva mandat.
 {% endstep %}
 
 {% step %}

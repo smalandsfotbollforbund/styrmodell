@@ -38,7 +38,7 @@ Presidiet bereder och samordnar distriktsstyrelsens arbete. Distriktsstyrelsen u
 
 Presidiet ska
 
-* bereda styrelsens sammanträden, sätta förslag till föredragningslista enligt [den fasta ordningen](../mallar/protokoll.md) och se till att kallelse och underlag går ut i tid,
+* bereda styrelsens sammanträden, sätta förslag till föredragningslista enligt [den fasta ordningen](arbetsordning-for-sammantraden.md#id-5.-beredning-och-arenden) och se till att kallelse och underlag går ut i tid,
 * följa upp att styrelsens beslut verkställs och hålla ihop frågor mellan sammanträdena,
 * ha samtal med kommittéerna om verksamhetsplan och budget enligt [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md),
 * ta emot rapportering från distriktsstyrelsens arbetsutskott och föra deras förslag vidare till styrelsen,
@@ -54,7 +54,7 @@ Distriktsstyrelsen utser presidiet vid det konstituerande sammanträdet. Presidi
 
 ## 4. Mötesformer
 
-Presidiet sammanträder inför varje styrelsesammanträde, så tidigt att kallelse och underlag kan skickas minst två veckor före sammanträdet. Presidiet sammanträder också när en fråga mellan sammanträdena kräver det. Distriktsordföranden kallar. Presidiet sammanträder normalt digitalt.
+Presidiet sammanträder inför varje styrelsesammanträde, så tidigt att kallelse och underlag kan skickas minst två veckor före sammanträdet. Presidiet sammanträder också när en fråga mellan sammanträdena kräver det. Presidiet sammanträder normalt digitalt. I övrigt gäller [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md).
 
 ## 5. Beredning och ärenden
 
@@ -66,7 +66,7 @@ Presidiet fattar bara beslut inom uttrycklig delegation från distriktsstyrelsen
 
 ## 7. Protokoll och dokumentation
 
-Presidiets sammanträden dokumenteras i protokollverktyget och delas med distriktsstyrelsen. Protokollet skrivs enligt [Mall: Föredragningslista och protokoll](../mallar/protokoll.md).
+Protokoll förs enligt [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md#id-7.-protokoll-och-dokumentation). Presidiets protokoll delas med distriktsstyrelsen i Hippoly.
 
 ## 8. Jäv och oberoende
 

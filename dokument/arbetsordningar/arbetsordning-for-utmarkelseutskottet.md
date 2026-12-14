@@ -50,7 +50,7 @@ Distriktsstyrelsen utser utskottets ordförande och ledamöter vid det konstitue
 
 ## 4. Mötesformer
 
-Utmärkelseutskottet sammanträder när beredningen kräver det, och alltid inför det sammanträde där distriktsstyrelsen beslutar om utmärkelser. Utskottet får sammanträda digitalt.
+Utmärkelseutskottet sammanträder när beredningen kräver det, och alltid inför det sammanträde där distriktsstyrelsen beslutar om utmärkelser. I övrigt gäller [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md).
 
 ## 5. Beredning och ärenden
 
@@ -62,7 +62,7 @@ Utmärkelseutskottet lämnar förslag. Distriktsstyrelsen beslutar.
 
 ## 7. Protokoll och dokumentation
 
-Utskottets förslag lämnas skriftligt till distriktsstyrelsen. Utskottets anteckningar och protokoll skrivs enligt [Mall: Föredragningslista och protokoll](../mallar/protokoll.md). Förslag och beredning behandlas konfidentiellt tills distriktsstyrelsen har beslutat och mottagarna har fått beskedet.
+Utskottets förslag lämnas skriftligt till distriktsstyrelsen. Protokoll förs enligt [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md#id-7.-protokoll-och-dokumentation). Förslag och beredning behandlas konfidentiellt tills distriktsstyrelsen har beslutat och mottagarna har fått beskedet.
 
 ## 8. Jäv och oberoende
 

@@ -37,7 +37,7 @@ I en folkrörelse behövs både engagemang och ordning. När beslut, dokument el
 Folkrörelseprincipen i sig är inte en egen nivå i rangordningen, utan grundplattan som förklarar varför normordningen behövs. Alla viktiga dokument är inte bindande på samma sätt som stadgar och beslut. Vissa dokument hjälper distriktet att tolka, utveckla och förbättra styrningen, utan att vara en egen normnivå.
 
 {% hint style="info" %}
-Riksidrottsförbundets [rekommendation för god demokratisk styrning](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/externa-dokument/externa-dokument#rekommendation-for-god-demokratisk-styrning-av-idrottsforbund) är till exempel vägledande. Den ersätter inte stadgar eller beslut, men hjälper distriktet att vårda demokratin genom tydliga roller, ansvar, öppenhet, uppföljning och granskning. Mer om hur folkrörelseprincipen görs praktisk finns i [folkrörelseprincip och demokratisk styrning](folkrorelse.md).
+Riksidrottsförbundets [rekommendation för god demokratisk styrning](https://styrning.smaland.football/dokument/externa-dokument/externa-dokument#rekommendation-for-god-demokratisk-styrning-av-idrottsforbund) är till exempel vägledande. Den ersätter inte stadgar eller beslut, men hjälper distriktet att vårda demokratin genom tydliga roller, ansvar, öppenhet, uppföljning och granskning. Mer om hur folkrörelseprincipen görs praktisk finns i [folkrörelseprincip och demokratisk styrning](folkrorelse.md).
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/diagram-normordning.svg" alt="Normordningens sju nivåer, där det som står högre går före"><figcaption></figcaption></figure>

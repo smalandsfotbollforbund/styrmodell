@@ -98,7 +98,7 @@ Distriktsstyrelsen kan tillsätta [arbetsutskott](../underliggande-organ/arbetsu
 
 ## Arbetsordningen gör styrelsearbetet praktiskt
 
-Den konkreta arbetsformen hör hemma i styrelsens arbetsordning och andra gällande dokument i [dokumentarkivet](https://styrning.smaland.football/dokument).
+Den konkreta arbetsformen står i stadgarna, i [Arbetsordning för sammanträden](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-sammantraden) och i [Delegationsordning för distriktsstyrelsen](https://styrning.smaland.football/dokument/delegationsordningar/delegationsordning-for-distriktsstyrelsen).
 
 Där bör det framgå hur sammanträden planeras, hur ärenden bereds, hur beslut dokumenteras, hur uppdrag följs upp och hur styrelsen utvärderar sitt eget arbete och distriktschefens uppdrag.
 
