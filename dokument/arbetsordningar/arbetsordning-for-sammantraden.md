@@ -27,14 +27,14 @@ layout:
 ---
 # Arbetsordning för sammanträden
 
-Alla distriktets organ sammanträder, beslutar och för protokoll på samma sätt. Då går besluten att följa och hänvisa till, och protokollen håller juridiskt och kan vara offentliga. Arbetsordningen gäller distriktsstyrelsen, presidiet, kommittéerna och utskotten, utöver organets egen arbetsordning. Stadgarna går alltid före. Årsmötet och representantskapsmötet regleras av stadgarna.
+Alla distriktets organ sammanträder, beslutar och för protokoll på samma sätt. Då går besluten att följa och hänvisa till, och protokollen håller juridiskt och kan vara offentliga. Arbetsordningen gäller distriktsstyrelsen, presidiet och kommittéerna, utöver organets egen arbetsordning. Arbetsutskott och arbetsgrupper har en enklare form, som står i [Arbetsordning för arbetsutskott och arbetsgrupper](arbetsordning-for-arbetsutskott-och-arbetsgrupper.md). Stadgarna går alltid före. Årsmötet och representantskapsmötet regleras av stadgarna.
 
 ## Deltagare
 
 | Vem | Till exempel | Rätt vid sammanträdet |
 |---|---|---|
 | Ledamöter | De som är valda eller utsedda till organet | Yttrande-, förslags- och rösträtt |
-| Adjungerade | Distriktschefen eller kommittésekreteraren | Yttrande- och förslagsrätt |
+| Adjungerade | Sekreteraren, som distriktschefen utser. I styrelsen är det distriktschefen | Yttrande- och förslagsrätt |
 | Gäster | En föredragande vid en viss punkt | Yttranderätt vid de punkterna |
 
 Ordföranden bjuder in gäster i samband med kallelsen.

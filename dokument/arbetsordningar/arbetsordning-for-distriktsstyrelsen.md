@@ -46,11 +46,11 @@ Allt som styrelsen inte har delegerat beslutar den själv. Vad som är delegerat
 
 Dagen efter årsmötet håller styrelsen sitt konstituerande sammanträde. Det numreras inte. Styrelsen beslutar då om
 
-* vice ordförande och sekreterare ([4 kap. 1 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet)),
+* vice ordförande ([4 kap. 1 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet)),
 * presidiet,
 * firmatecknare och bankfullmakter,
 * kommittéernas ordförande, vice ordförande och ledamöter, och en kontaktperson i styrelsen för varje kommitté ([4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.)),
-* arbetsutskottens ordförande och ledamöter,
+* arbetsutskott och arbetsgrupper som styrelsen tillsätter,
 * arbetsordningarna och delegationsordningen, efter översyn.
 
 ## Roller i styrelsen
@@ -61,8 +61,7 @@ Dagen efter årsmötet håller styrelsen sitt konstituerande sammanträde. Det n
 | Vice ordföranden | Ersätter ordföranden vid förhinder. |
 | Presidiet | Ordföranden och vice ordföranden. Bereder styrelsens sammanträden, se nedan. |
 | Ledamöterna | Är förberedda, tar ställning och bär besluten gemensamt. Är kontaktperson för en kommitté enligt [Instruktion för styrelsens kontaktperson](../instruktioner/instruktion-for-styrelsens-kontaktperson.md). |
-| Sekreteraren | För protokoll enligt [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md). |
-| Distriktschefen | Är adjungerad och föredragande, enligt [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md). |
+| Distriktschefen | Är alltid styrelsens sekreterare, adjungerad och föredragande. För protokoll enligt [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md). Uppdraget i övrigt står i [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md). |
 
 ## Presidiet
 
@@ -121,7 +120,7 @@ Styrelsen utvärderar sitt eget arbete och kommittéernas arbete varje år. Resu
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap.](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet)
-* **Hör ihop med:** [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md), [Arbetsordning för kommittéerna](arbetsordning-for-kommitteerna.md), [Arbetsordning för arbetsutskotten](arbetsordning-for-arbetsutskotten.md)
+* **Hör ihop med:** [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md), [Arbetsordning för kommittéerna](arbetsordning-for-kommitteerna.md), [Arbetsordning för arbetsutskott och arbetsgrupper](arbetsordning-for-arbetsutskott-och-arbetsgrupper.md)
 * **Förklaras i styrmodellen:** [Distriktsstyrelse](https://styrning.smaland.football/ledning/distriktsstyrelse), [Presidium](https://styrning.smaland.football/ledning/presidium)
 
 ## Beslutshistorik

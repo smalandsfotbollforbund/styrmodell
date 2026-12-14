@@ -44,7 +44,7 @@ Distriktsstyrelsen ansvarar för att policyn följs och beslutar om riktlinjerna
 ## Hör ihop med
 
 * **Konkretiseras av:** [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md), [Riktlinje för hedersutnämnanden](../riktlinjer/riktlinje-for-hedersutnamnanden.md)
-* **Hör ihop med:** [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md), [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md), [Arbetsordning för arbetsutskotten](../arbetsordningar/arbetsordning-for-arbetsutskotten.md#utmarkelseutskottet)
+* **Hör ihop med:** [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md), [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md), [Arbetsordning för arbetsutskott och arbetsgrupper](../arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet)
 
 ## Beslutshistorik
 

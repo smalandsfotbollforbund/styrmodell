@@ -28,7 +28,7 @@ layout:
 
 # Delegationsordning för distriktsstyrelsen
 
-Delegationsordningen visar vem som får besluta vad på distriktsstyrelsens uppdrag. Allt som inte står här beslutar distriktsstyrelsen själv. Delegationen är skriftlig och avgränsad, och ansvaret ligger kvar hos styrelsen ([stadgarna 4 kap. 1 och 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet)). Distriktsstyrelsen ser över delegationsordningen varje år.
+Delegationsordningen visar vem som får besluta vad på distriktsstyrelsens uppdrag, för alla distriktets organ. Allt som inte står här beslutar distriktsstyrelsen själv. Anställda verkställer beslut; det som står om distriktschefen och kansliet är ramar för verkställigheten. Delegationen är skriftlig och avgränsad, och ansvaret ligger kvar hos styrelsen ([stadgarna 4 kap. 1 och 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet)). Distriktsstyrelsen ser över delegationsordningen varje år.
 
 **Så läser du tabellerna.** *Beslutar* är den som får fatta beslutet. *Föreslår* betyder att distriktsstyrelsen beslutar efter förslag. *Representerar* ger rätt att företräda distriktet, inte att besluta. *Gräns* är det som begränsar mandatet; "Ej angiven" betyder att ingen gräns är beslutad. *Grund* är var mandatet kommer ifrån.
 
@@ -109,7 +109,7 @@ Ett delegationsbeslut dokumenteras med delegat, ärende, datum och diarienummer.
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap.](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-kap-styrelsen)
-* **Hör ihop med:** [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md), [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md), [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md), [Arbetsordning för arbetsutskotten](../arbetsordningar/arbetsordning-for-arbetsutskotten.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md)
+* **Hör ihop med:** [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md), [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md), [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md), [Arbetsordning för arbetsutskott och arbetsgrupper](../arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md)
 * **Förklaras i styrmodellen:** [Delegation](https://styrning.smaland.football/ledning/delegation), [Intern kontroll och attest](https://styrning.smaland.football/ledning/intern-kontroll-och-attest)
 
 ## Beslutshistorik

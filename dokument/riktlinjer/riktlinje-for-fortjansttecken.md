@@ -74,7 +74,7 @@ SvFF:s förbundsstyrelse beslutar om sina utmärkelser och kan göra avsteg frå
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md), [Arbetsordning för arbetsutskotten](../arbetsordningar/arbetsordning-for-arbetsutskotten.md#utmarkelseutskottet)
+* **Hör ihop med:** [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md), [Arbetsordning för arbetsutskott och arbetsgrupper](../arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet)
 
 ## Beslutshistorik
 

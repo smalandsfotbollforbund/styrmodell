@@ -123,5 +123,5 @@ Hakparenteser ersätts med rätt uppgift. Står det [organet] skriver du organet
 ## Hör ihop med
 
 * **Bygger på:** [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md)
-* **Hör ihop med:** [Jävspolicy](../policyer/jav-och-intressekonflikter.md), [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md), [Mall: Styrningsrapport](styrningsrapport.md)
+* **Hör ihop med:** [Jävspolicy](../policyer/jav-och-intressekonflikter.md), [Instruktion för sekreterare](../instruktioner/instruktion-for-sekreterare.md), [Mall: Styrningsrapport](styrningsrapport.md)
 * **Förklaras i styrmodellen:** [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)

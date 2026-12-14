@@ -45,7 +45,7 @@ Distriktsstyrelsen får i undantagsfall utse en mottagare utanför distriktets f
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md), [Arbetsordning för arbetsutskotten](../arbetsordningar/arbetsordning-for-arbetsutskotten.md#utmarkelseutskottet)
+* **Hör ihop med:** [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md), [Arbetsordning för arbetsutskott och arbetsgrupper](../arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet)
 
 ## Beslutshistorik
 

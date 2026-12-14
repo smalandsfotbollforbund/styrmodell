@@ -52,11 +52,11 @@ Du leder kansliet och ansvarar för den löpande förvaltningen enligt distrikts
 
 * Du ger distriktsstyrelsen ärliga underlag: hur det går, vad som skaver, risker och vad som behöver beslutas.
 * Du rapporterar vid varje styrelsesammanträde och stämmer av löpande med presidiet enligt [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#presidiet).
-* Du utser kommittéernas sekreterare.
+* Du är styrelsens sekreterare och utser sekreterare i kommittéer, arbetsutskott och arbetsgrupper.
 
 ## Ditt mandat
 
-Dina beslutsrättigheter står i [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), särskilt [Bankfullmakt och betalningar](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#bankfullmakt-och-betalningar) och [Attest](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#attest).
+Du och kansliet verkställer distriktsstyrelsens beslut. Ramarna för verkställigheten står i [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), särskilt [Bankfullmakt och betalningar](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#bankfullmakt-och-betalningar) och [Attest](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#attest).
 
 ## Det här gör du inte
 
@@ -68,7 +68,7 @@ Anställningsvillkor och lön står i anställningsavtalet. Utvecklings- och lö
 ## Hör ihop med
 
 * **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md)
-* **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md)
+* **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för sekreterare](instruktion-for-sekreterare.md)
 * **Förklaras i styrmodellen:** [Distriktschef](https://styrning.smaland.football/ledning/distriktschef), [Ansvarsmatris](https://styrning.smaland.football/organisation/ansvarsmatris)
 
 ## Beslutshistorik

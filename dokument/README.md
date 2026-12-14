@@ -28,18 +28,18 @@ layout:
 
 ## Hitta allt om ett organ
 
-Det finns en arbetsordning per organtyp: [distriktsstyrelsen](arbetsordningar/arbetsordning-for-distriktsstyrelsen.md) med presidiet, [kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md) och [arbetsutskotten](arbetsordningar/arbetsordning-for-arbetsutskotten.md). Alla sammanträder enligt [Arbetsordning för sammanträden](arbetsordningar/arbetsordning-for-sammantraden.md).
+Distriktets organ är distriktsstyrelsen med presidiet, kommittéerna, arbetsutskotten och arbetsgrupperna. Det finns en arbetsordning per organtyp: [distriktsstyrelsen](arbetsordningar/arbetsordning-for-distriktsstyrelsen.md), [kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md) och [arbetsutskott och arbetsgrupper](arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md). Valberedningen, revisorerna och disciplinnämnden väljs av årsmötet och regleras bara av [stadgarna](stadgar/stadgar-for-smalands-fotbollforbund.md). Styrelsen och kommittéerna sammanträder enligt [Arbetsordning för sammanträden](arbetsordningar/arbetsordning-for-sammantraden.md).
 
 | Organ | Börja här | Roller |
 |---|---|---|
 | Distriktsstyrelsen | [Arbetsordning för distriktsstyrelsen](arbetsordningar/arbetsordning-for-distriktsstyrelsen.md) och [Delegationsordning för distriktsstyrelsen](delegationsordningar/delegationsordning-for-distriktsstyrelsen.md) | [Distriktschef](instruktioner/instruktion-for-distriktschef.md) |
 | Presidiet | [Arbetsordning för distriktsstyrelsen](arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#presidiet) | |
-| Anläggningskommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#anlaggningskommitten) | [Kommittéordförande](instruktioner/instruktion-for-kommitteordforande.md), [vice kommittéordförande](instruktioner/instruktion-for-vice-kommitteordforande.md), [kommittésekreterare](instruktioner/instruktion-for-kommittesekreterare.md), [kommittéledamot](instruktioner/instruktion-for-kommitteledamot.md), [styrelsens kontaktperson](instruktioner/instruktion-for-styrelsens-kontaktperson.md) |
+| Anläggningskommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#anlaggningskommitten) | [Kommittéordförande](instruktioner/instruktion-for-kommitteordforande.md), [vice kommittéordförande](instruktioner/instruktion-for-vice-kommitteordforande.md), [sekreterare](instruktioner/instruktion-for-sekreterare.md), [kommittéledamot](instruktioner/instruktion-for-kommitteledamot.md), [styrelsens kontaktperson](instruktioner/instruktion-for-styrelsens-kontaktperson.md) |
 | Domarkommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#domarkommitten) | Som ovan, och [samordnare i domarkommittén](instruktioner/instruktion-for-samordnare-i-domarkommitten.md) |
 | Föreningskommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#foreningskommitten) | Som för anläggningskommittén |
 | Tävlingskommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#tavlingskommitten) | Som för anläggningskommittén |
 | Utvecklingskommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#utvecklingskommitten) | Som för anläggningskommittén |
-| Utmärkelseutskottet | [Arbetsordning för arbetsutskotten](arbetsordningar/arbetsordning-for-arbetsutskotten.md#utmarkelseutskottet) | |
+| Utmärkelseutskottet | [Arbetsordning för arbetsutskott och arbetsgrupper](arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet) | |
 
 Vad varje dokumenttyp är, hur den skrivs och vilka dokument som finns står på typens egen sida, till exempel [Policyer](policyer/README.md). Återkommande tidpunkter under året finns samlade i [Bilaga 1 till stadgarna: Återkommande tidpunkter](bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md).
 
