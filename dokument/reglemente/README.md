@@ -51,7 +51,15 @@ Reglemente är tävlingsregler som beslutas av representantskapet. Representants
 
 ## Så är dokumentet uppbyggt
 
-Tävlings- och representationsbestämmelserna följer Svenska Fotbollförbundets bestämmelser i kapitel och paragrafer, med distriktets kompletteringar. Det ska framgå vilka serier eller tävlingar en bestämmelse gäller.
+Tävlingsbestämmelserna utgår från den mall som Svenska Fotbollförbundet ger alla distrikt. Då blir bestämmelserna så lika som möjligt i hela landet. Varje distrikt gör sedan små tillägg.
+
+Smålands tillägg och avvikelser ska markeras, så att det alltid syns vad som är SvFF:s gemensamma text och vad som är distriktets eget. Tillägget står direkt efter den paragraf det gäller, i en ruta:
+
+{% hint style="info" %}
+**Smålands tillägg:** Här står det som gäller särskilt i Småland, och för vilka serier eller tävlingar.
+{% endhint %}
+
+SvFF:s gemensamma text ändras inte av distriktet.
 
 En ändring skrivs med nuvarande och föreslagen lydelse bredvid varandra och lämnas som förslag till representantskapet.
 
@@ -62,18 +70,19 @@ En ändring skrivs med nuvarande och föreslagen lydelse bredvid varandra och l�
 - Distriktets organisation: stadgar.
 - Principer: policy.
 - Steg för kansliet: processbeskrivning.
-- SvFF:s egna regler: externt dokument, med länk till originalet.
+- SvFF:s övriga regelverk, till exempel tävlingsreglerna: externt dokument, med länk till originalet.
 
 ## Att se upp för
 
-- SvFF:s regler kopieras in och blir inaktuella. Länka i stället.
+- Smålands tillägg syns inte. Är ett tillägg inte markerat går det inte att se vad som är distriktets eget.
+- SvFF:s gemensamma text ändras lokalt. Ändringar görs som markerade tillägg.
 - Mandat för enskilda ärenden skrivs in i reglementet. De hör hemma i delegationsordningen.
 - Praktiska rutiner för kansliet läggs in. De hör hemma i processbeskrivning.
 
 ## Checklista innan dokumentet beslutas
 
 - [ ] Varje paragraf är en tävlingsregel.
-- [ ] Inget upprepar SvFF:s regelverk. Det länkas.
+- [ ] Texten följer SvFF:s mall, och varje tillägg eller avvikelse för Småland är markerat.
 - [ ] Inget avviker från SvFF:s regler utan att det uttryckligen står.
 - [ ] Det står tydligt vilka serier eller tävlingar det gäller.
 - [ ] Ändringen levereras som förslag till representantskapet.
