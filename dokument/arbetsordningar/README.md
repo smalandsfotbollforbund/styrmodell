@@ -45,13 +45,13 @@ Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokum
 
 ## Så är dokumentet uppbyggt
 
+Det finns en arbetsordning per organtyp. Det som gäller alla organ av typen står en gång, först. Därefter får varje organ ett eget avsnitt.
+
 | Rubrik | Ska innehålla | Hör inte hemma här |
 |---|---|---|
-| Inledning | Organets uppdrag och grund i stadgarna, i några meningar | Bakgrund (styrmodellen) |
-| Ansvar | Organets ansvarsområden och gränser i punktform | Enskilda beslut och belopp (delegationsordning) |
-| Sammansättning | Antal, vem som utser, krav på ledamöterna | Rollernas uppgifter (instruktion) |
-| Sammanträden och rapportering | Hur ofta, var och till vem organet rapporterar | Regler för kallelse, beslut och protokoll (Arbetsordning för sammanträden) |
-| Mandat | Länk och tabell hämtade från delegationsordningen | Eget mandat. Aldrig |
+| Inledning | Organtypens uppdrag och grund i stadgarna, i några meningar | Bakgrund (styrmodellen) |
+| Det här gäller alla | Uppdrag, sammansättning, sammanträden, rapportering och mandat som är gemensamma | Regler för kallelse, beslut och protokoll (Arbetsordning för sammanträden). Rollernas uppgifter (instruktion) |
+| Ett avsnitt per organ | Organets ansvar, storlek, antal sammanträden, det som är särskilt och dess delegationstabell | Mandat som inte står i delegationsordningen |
 | Hör ihop med | Länkar |  |
 | Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
@@ -59,7 +59,7 @@ Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokum
 
 - Arbetsordningen blir i praktiken en dold delegationsordning. Skriv aldrig "kommittén beslutar om" med belopp eller mandat. Länka.
 - Stadgarnas regler skrivs om i arbetsordningen och börjar avvika. Länka i stället.
-- Särskilt innehåll hamnar i de delade blocken, eller gemensamt innehåll skrivs om i varje organs fil. Gemensamt är delat block, särskilt är organets egen text.
+- Gemensamt innehåll upprepas i varje organs avsnitt, eller något särskilt hamnar bland det gemensamma.
 
 ## Checklista innan dokumentet beslutas
 
@@ -67,14 +67,14 @@ Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokum
 - [ ] Stadgarna är kontrollerade. Det som redan står där länkas, upprepas inte.
 - [ ] Ger inget mandat som saknar stöd i stadgar, beslut eller delegationsordning.
 - [ ] Länkar till organets avsnitt i delegationsordningen.
-- [ ] Det gemensamma kommer från de delade blocken och är inte omskrivet i filen.
-- [ ] Det särskilda står bara i organets egen text och inte i blocken.
+- [ ] Det gemensamma står en gång, först.
+- [ ] Varje organs avsnitt innehåller bara det som är särskilt för organet.
 - [ ] Ansvar, sammansättning, sammanträden och mandat finns med. Kallelse, beslut, protokoll och jäv länkas till Arbetsordning för sammanträden.
 - [ ] Inga rutiner som hör hemma i processbeskrivning.
 
 ## Exempel
 
-> **Arbetsordning för tävlingskommittén**
+> **Arbetsordning för kommittéerna**
 > Tävlingskommittén leder och samordnar tävlingsverksamheten i distriktet.
 >
 > **Sammanträden och rapportering**

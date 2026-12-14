@@ -66,7 +66,7 @@ Här delas utmärkelserna som regel ut:
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Process för årsmötet](process-for-arsmotet.md)
+* **Hör ihop med:** [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Arbetsordning för arbetsutskotten](../arbetsordningar/arbetsordning-for-arbetsutskotten.md#utmarkelseutskottet), [Process för årsmötet](process-for-arsmotet.md)
 
 ## Beslutshistorik
 

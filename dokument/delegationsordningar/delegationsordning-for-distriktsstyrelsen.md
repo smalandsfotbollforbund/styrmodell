@@ -109,7 +109,7 @@ Ett delegationsbeslut dokumenteras med delegat, ärende, datum och diarienummer.
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap.](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-4-kap-styrelsen)
-* **Hör ihop med:** [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md), arbetsordningarna för [presidiet](../arbetsordningar/arbetsordning-for-presidiet.md) och [kommittéerna](../arbetsordningar/README.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md)
+* **Hör ihop med:** [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md), [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md), [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md), [Arbetsordning för arbetsutskotten](../arbetsordningar/arbetsordning-for-arbetsutskotten.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md)
 * **Förklaras i styrmodellen:** [Delegation](https://styrning.smaland.football/ledning/delegation), [Intern kontroll och attest](https://styrning.smaland.football/ledning/intern-kontroll-och-attest)
 
 ## Beslutshistorik

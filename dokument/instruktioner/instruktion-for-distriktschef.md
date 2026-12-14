@@ -35,8 +35,7 @@ Du leder kansliet och ansvarar för den löpande förvaltningen enligt distrikts
 
 * Bokföringen sköts enligt lag och god redovisningssed.
 * Medlen förvaltas betryggande, i samråd med distriktsordföranden och enligt [Policy för finansiella placeringar](../policyer/policy-for-finansiella-placeringar.md).
-* Du sammanställer budgeten, följer upp den per sista april, juli och oktober och ser till att bokslutet upprättas. Hur budgeten tas fram står i [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md).
-* Du rapporterar väsentliga avvikelser, särskilt ekonomiska, så snart de upptäcks.
+* Du sammanställer budgeten, följer upp den och ser till att bokslutet upprättas. Vad styrelsen ska få och när står i [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#information-till-styrelsen). Hur budgeten tas fram står i [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md).
 
 **Bidrag och projekt**
 
@@ -52,7 +51,7 @@ Du leder kansliet och ansvarar för den löpande förvaltningen enligt distrikts
 **Styrelsen**
 
 * Du ger distriktsstyrelsen ärliga underlag: hur det går, vad som skaver, risker och vad som behöver beslutas.
-* Du rapporterar vid varje styrelsesammanträde och stämmer av löpande med presidiet enligt [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md).
+* Du rapporterar vid varje styrelsesammanträde och stämmer av löpande med presidiet enligt [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#presidiet).
 * Du utser kommittéernas sekreterare.
 
 ## Ditt mandat

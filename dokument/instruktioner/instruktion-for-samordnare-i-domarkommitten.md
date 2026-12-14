@@ -41,7 +41,7 @@ Du rapporterar till domarkommittén och har inget eget beslutsmandat.
 
 ## Hör ihop med
 
-* **Vilar på:** [Arbetsordning för domarkommittén](../arbetsordningar/arbetsordning-for-domarkommitten.md)
+* **Vilar på:** [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md#domarkommitten)
 * **Hör ihop med:** [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
 
 ## Beslutshistorik

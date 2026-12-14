@@ -135,6 +135,8 @@ Policy passar när distriktet behöver tala om vad som ska gälla på principiel
 
 En arbetsordning beskriver hur ett organ arbetar inom sitt uppdrag. Den kan reglera uppdrag, sammansättning, mötesformer, beredning, protokoll, jäv, återrapportering och koppling till delegation.
 
+Distriktet har en arbetsordning per organtyp: för distriktsstyrelsen med presidiet, för kommittéerna och för arbetsutskotten. Det som är gemensamt för organtypen står en gång, och därefter det som är särskilt för varje organ. Regler som gäller alla sammanträden står i en gemensam arbetsordning för sammanträden.
+
 En arbetsordning ska inte ge ett organ större mandat än vad stadgar, årsmöte, representantskap eller distriktsstyrelse medger.
 
 </details>

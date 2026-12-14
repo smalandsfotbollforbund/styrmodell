@@ -82,7 +82,7 @@ Kommittén kan tillsätta [arbetsgrupper](arbetsgrupper.md) för avgränsade upp
 
 Kommittéordföranden leder kommitténs arbete inom det uppdrag som beslutats. Rollen kräver nära samverkan med distriktschef och kansli, men den innebär inte personalledning.
 
-Den mer konkreta beskrivningen av uppdrag, sammansättning, mötesformer, delegation och återrapportering ska finnas i respektive kommittés arbetsordning i dokumentarkivet.
+Varje kommittés uppdrag, sammansättning och mandat står i [Arbetsordning för kommittéerna](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-kommitteerna), där det gemensamma står först och därefter det som är särskilt för varje kommitté.
 
 ## Ledamöterna ska bidra aktivt
 

@@ -59,13 +59,13 @@ Verksamhetsplanen och budgeten tas fram tillsammans med kommittéerna under hös
 ## Bra att veta
 
 * Styrelsen lägger fram förslaget enligt [stadgarna 4 kap. 2 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-2-aligganden), och årsmötet fastställer det enligt [2 kap. 6 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-6-arenden-vid-arsmotet).
-* Ekonomin följs upp per sista april, sista juli och sista oktober.
+* Hur ekonomin följs upp under året står i [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#information-till-styrelsen).
 * Distriktschefens ansvar för budgeten står i [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md).
 
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund](../stadgar/stadgar-for-smalands-fotbollforbund.md)
-* **Hör ihop med:** [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md), [Process för årsmötet](process-for-arsmotet.md), [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
+* **Hör ihop med:** [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#presidiet), [Process för årsmötet](process-for-arsmotet.md), [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
 * **Förklaras i styrmodellen:** [Planering, uppföljning och årscykel](https://styrning.smaland.football/strategi/planering-uppfoljning-och-arscykel)
 
 ## Beslutshistorik

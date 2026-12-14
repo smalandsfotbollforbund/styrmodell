@@ -44,7 +44,7 @@ I sekreteraruppdraget rapporterar du till ordföranden, i övrigt till distrikts
 
 ## Hör ihop med
 
-* **Vilar på:** [arbetsordningen för din kommitté](../arbetsordningar/README.md)
+* **Vilar på:** [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md)
 * **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md)
 * **Förklaras i styrmodellen:** [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
 

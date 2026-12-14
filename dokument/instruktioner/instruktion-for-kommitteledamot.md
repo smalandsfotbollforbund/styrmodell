@@ -53,7 +53,7 @@ Ordföranden ser till att du får en introduktion. Ersättning beslutas av distr
 
 ## Hör ihop med
 
-* **Vilar på:** [arbetsordningen för din kommitté](../arbetsordningar/README.md)
+* **Vilar på:** [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md)
 * **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Jävspolicy](../policyer/jav-och-intressekonflikter.md), [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
 

@@ -53,11 +53,11 @@ Börja med datumet för SvFF:s förbundsmöte. Det avgör hur sent distriktets �
 | Vad | När | Grund |
 |---|---|---|
 | Kallelse till sammanträde | Senast två veckor före | [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md) |
-| Bankfullmakt, presidium och kontaktpersoner | Vid det konstituerande sammanträdet | [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#bankfullmakt-och-betalningar) |
-| Översyn av delegationsordning och arbetsordningar | Varje år | [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md) |
+| Konstituerande beslut: presidium, bankfullmakt, kommittéer och kontaktpersoner | Dagen efter årsmötet | [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#konstituerande-sammantrade) |
+| Styrelsens sammanträdesplan för nästa år | Senast vid decembersammanträdet | [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#sammantraden) |
 | Domarkommitténs samordnare utses | December | [Delegationsordning för distriktsstyrelsen, K2](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#domarkommitten) |
 | Verksamhetsplan och budget | April till årsmötet | [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md) |
-| Ekonomisk uppföljning | Per sista april, juli och oktober | [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md) |
+| Ekonomisk uppföljning | Per sista april, juli och oktober | [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#information-till-styrelsen) |
 | Placeringar och saldo per 31 december | Vid bokslutet | [Policy för finansiella placeringar](../policyer/policy-for-finansiella-placeringar.md) |
 | Sammanställning av bidrag och projekt | Vid bokslutet | [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md) |
 | Styrningsrapport | Inför årsmötet | [Mall: Styrningsrapport](../mallar/styrningsrapport.md) |

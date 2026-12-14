@@ -41,7 +41,7 @@ Vid ordförandens förhinder får du besluta i brådskande ärenden enligt [dele
 
 ## Hör ihop med
 
-* **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [arbetsordningen för din kommitté](../arbetsordningar/README.md)
+* **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md)
 * **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
 
