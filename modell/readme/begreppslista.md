@@ -247,11 +247,15 @@ Strukturer och arbetssätt som ska säkerställa ordning, spårbarhet, riskhante
 | **Proposition**                     | Förslag från distriktsstyrelsen till årsmöte eller annat demokratiskt organ.                                   |
 | **Röstlängd**                       | Förteckning över röstberättigade föreningar och deras rösttal.                                                 |
 | **Ansvarsfrihet**                   | Årsmötets beslut om huruvida distriktsstyrelsen ska beviljas ansvarsfrihet för den tid som granskningen avser. |
-| **Per capsulam**                    | Beslut som fattas utan ordinarie sammanträde. Ska dokumenteras och anmälas enligt gällande ordning.            |
+| **Per capsulam**                    | Beslut som fattas mellan sammanträden genom att ledamöterna tillfrågas skriftligen och svarar var för sig. Anmäls och förs in i protokollet vid nästa sammanträde. |
 | **Beslutanderätt** | Rätten att fatta beslut i en viss fråga. Följer av stadgar, beslut eller delegationsordning. |
 | **Beslutsmässig** | Ett sammanträde är beslutsmässigt när tillräckligt många ledamöter är närvarande enligt stadgar eller arbetsordning. |
 | **Konstituerande sammanträde** | Det första sammanträdet efter val, där organet fördelar uppdrag och fattar de beslut som behövs för att kunna arbeta. |
-| **Föredragningslista** | Listan över ärenden som ska behandlas vid ett sammanträde. Kallas också dagordning. |
+| **Föredragningslista** | Listan över ärenden som ska behandlas vid ett sammanträde. Kallas också dagordning. Följer en fast ordning med nio punkter. |
+| **Informationsärende** | Ärende där organet tar del av information utan att fatta beslut. |
+| **Diskussionsärende** | Ärende där organet bearbetar en fråga och ger riktning innan den är mogen för beslut. |
+| **Beslutsärende** | Ärende där organet tar ställning till ett berett beslutsförslag. |
+| **Justerare** | Den som jämte ordföranden justerar protokollet. Utses av ordföranden enligt ett rullande schema i bokstavsordning. |
 | **Bordläggning** | Beslut att skjuta upp ett ärende till ett senare sammanträde. |
 | **Reservation** | En ledamots markering i protokollet att hon eller han inte står bakom ett beslut. |
 | **Utslagsröst** | Ordförandens röst avgör vid lika röstetal, om inte annat följer av stadgarna. |

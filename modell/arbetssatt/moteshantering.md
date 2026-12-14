@@ -80,7 +80,11 @@ God framförhållning är en del av respekten för uppdraget.
 
 ## Under mötet ska frågans status vara tydlig
 
-Mötet ska ledas så att deltagarna förstår om en punkt är information, dialog, beredning, beslut eller uppföljning.
+Mötet ska ledas så att deltagarna förstår om en punkt är information, diskussion eller beslut. Därför har distriktsstyrelsen och kommittéerna samma fasta ordning för varje sammanträde, där varje ärende placeras efter vad som väntas av mötet.
+
+<table data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><strong>Information</strong><br>Mötet tar del av något. Inget ställningstagande väntas. Organet noterar.</td></tr><tr><td><strong>Diskussion</strong><br>Mötet bearbetar en fråga som inte är mogen för beslut och ger riktning till beredningen. Organet noterar eller uppdrar.</td></tr><tr><td><strong>Beslut</strong><br>Mötet tar ställning till ett berett förslag. Organet beslutar.</td></tr></tbody></table>
+
+Stora frågor rör sig genom ordningen över tid, från information via diskussion till beslut. Så får de rätt beredning innan de avgörs. Beslut som fattats per capsulam sedan förra mötet tas upp först, så att de blir en del av protokollet. Ordningen och ärendetyperna står i [Mall: Föredragningslista och protokoll](https://styrning.smaland.football/dokument/mallar/protokoll).
 
 Det ska också vara tydligt vad nästa steg är: vem som gör vad, när det ska vara klart, om nytt underlag behövs och om frågan ska tillbaka till samma möte eller vidare till annan nivå.
 

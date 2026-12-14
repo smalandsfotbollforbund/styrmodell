@@ -38,7 +38,7 @@ Presidiet bereder och samordnar distriktsstyrelsens arbete. Distriktsstyrelsen u
 
 Presidiet ska
 
-* bereda styrelsens sammanträden, sätta förslag till dagordning och se till att kallelse och underlag går ut i tid,
+* bereda styrelsens sammanträden, sätta förslag till föredragningslista enligt [den fasta ordningen](../mallar/protokoll.md) och se till att kallelse och underlag går ut i tid,
 * följa upp att styrelsens beslut verkställs och hålla ihop frågor mellan sammanträdena,
 * ha samtal med kommittéerna om verksamhetsplan och budget enligt [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md),
 * ta emot rapportering från distriktsstyrelsens arbetsutskott och föra deras förslag vidare till styrelsen,

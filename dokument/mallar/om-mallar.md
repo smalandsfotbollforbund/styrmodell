@@ -47,7 +47,7 @@ En mall visar hur ett återkommande dokument ska se ut, så att det blir lika oc
 
 ## Mallar i dokumentarkivet
 
-- [Mall: Protokoll](protokoll.md)
+- [Mall: Föredragningslista och protokoll](protokoll.md)
 - [Mall: Styrningsrapport](styrningsrapport.md)
 
 Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

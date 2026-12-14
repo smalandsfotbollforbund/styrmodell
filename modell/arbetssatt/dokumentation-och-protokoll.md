@@ -86,7 +86,7 @@ Om beslutet bygger på delegation, särskilt mandat eller tidigare beslut bör d
 
 Beslut som fattas genom skriftligt förfarande, digital omröstning eller motsvarande ska dokumenteras och anmälas enligt beslutad ordning.
 
-Det ska gå att följa vilka som deltagit, vad som beslutats, när beslutet fattades och hur beslutet förs in i den ordinarie dokumentationen.
+Det ska gå att följa vilka som deltagit, vad som beslutats, när beslutet fattades och hur beslutet förs in i den ordinarie dokumentationen. Därför tas de upp under punkten Beslut tagna per capsulam vid nästa sammanträde, enligt [Mall: Föredragningslista och protokoll](https://styrning.smaland.football/dokument/mallar/protokoll).
 
 Skriftliga beslut kan vara praktiska, men ska vara undantag. De får inte bli ett sätt att kringgå beredning, samtal eller rätt beslutsnivå – mer om det i [beredning, beslut och verkställighet](beredning-beslut-och-verkstallighet.md).
 

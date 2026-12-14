@@ -68,7 +68,7 @@
 ## Mallar
 
 * [Om mallar](mallar/om-mallar.md)
-* [Mall: Protokoll](mallar/protokoll.md)
+* [Mall: Föredragningslista och protokoll](mallar/protokoll.md)
 * [Mall: Styrningsrapport](mallar/styrningsrapport.md)
 
 ## Planer

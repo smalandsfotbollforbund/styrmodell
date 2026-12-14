@@ -1,6 +1,6 @@
 ---
 description: >-
-  Mall för protokoll från sammanträden i distriktsstyrelsen, presidiet, kommittéer och utskott.
+  Fast ordning för föredragningslista och protokoll i distriktsstyrelsen, presidiet, kommittéerna och utskotten, med beskrivning av ärendetyperna.
 layout:
   width: default
   cover:
@@ -25,15 +25,60 @@ layout:
     visible: true
 ---
 
-# Mall: Protokoll
+# Mall: Föredragningslista och protokoll
+
+Mallen ger alla sammanträden samma ordning. Distriktsstyrelsen, presidiet, kommittéerna och utskotten använder den både för föredragningslistan och för protokollet. Då vet alla var ett ärende hör hemma och vad som väntas av dem.
 
 ## Så använder du mallen
 
-* Mallen gäller protokoll från distriktsstyrelsen, presidiet, kommittéerna och utskotten.
-* Protokollet skrivs i protokollverktyget Hippoly, som ger digital justering och signering.
-* Varje beslut skrivs i beslutsformat: **beslutar**, **uppdrar** eller **noterar**. Skriv vem som ansvarar och när det ska vara klart.
-* Hur protokollet justeras och arkiveras står i organets arbetsordning, avsnittet Protokoll och dokumentation. För kommittéerna gäller att protokollet justeras inom två veckor och läggs till handlingarna vid nästa sammanträde.
-* Delegationsbeslut som anmäls ska ange delegat, ärende, datum och diarienummer enligt [delegationsordningen, avsnitt 6](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#id-6.-dokumentation-och-aterrapportering).
+* Föredragningslistan och protokollet har samma nio punkter och samma numrering.
+* Varje ärende läggs under punkt 5, 6, 7 eller 8 och numreras inom punkten: 6.1 är det första informationsärendet, 8.2 det andra beslutsärendet.
+* Stora ärenden flyttar sig genom ordningen över tid: först information, sedan diskussion och sist beslut. Andra ärenden kommer in mitt i kedjan eller är bara en typ, beroende på karaktär.
+* Varje ärende i föredragningslistan har rubrik, föredragande och beräknad tid. Underlaget skickas med kallelsen.
+* Protokollet följer ärendetypen. Organet **noterar** vid information, **noterar** eller **uppdrar** vid diskussion och **beslutar** vid beslut. Skriv vem som ansvarar och när det ska vara klart.
+* Ordföranden utser justerare enligt ett rullande schema i bokstavsordning efter fullständigt namn.
+* Protokollet skrivs och justeras digitalt i protokollverktyget Hippoly. Hur det justeras och arkiveras står i organets arbetsordning, avsnittet Protokoll och dokumentation.
+* Delegationsbeslut anmäls som informationsärende, med delegat, ärende, datum och diarienummer enligt [delegationsordningen, avsnitt 6](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#id-6.-dokumentation-och-aterrapportering).
+
+## Den fasta ordningen
+
+| Punkt | Innehåll |
+|---|---|
+| 1. Öppnande | Ordföranden hälsar välkommen och öppnar sammanträdet. |
+| 2. Justering av protokoll | Ordföranden utser justerare enligt det rullande schemat. |
+| 3. Fastställande av föredragningslista | Organet fastställer föredragningslistan. Ändringar görs här. |
+| 4. Genomgång av föregående protokoll | Organet går igenom föregående protokoll, godkänner det och lägger det till handlingarna. |
+| 5. Beslut tagna per capsulam | Beslut som fattats sedan förra sammanträdet förs in i protokollet. |
+| 6. Informationsärenden | Organet tar del av information. Inget beslut fattas. |
+| 7. Diskussionsärenden | Organet bearbetar en fråga innan den är mogen för beslut. |
+| 8. Beslutsärenden | Organet fattar formella beslut. |
+| 9. Avslutande | Ordföranden avslutar sammanträdet och nästa sammanträde noteras. |
+
+## Ärendetyperna
+
+### Beslut tagna per capsulam
+
+Beslut som fattas mellan ordinarie sammanträden, utan fysiskt eller digitalt möte. Ledamöterna tillfrågas skriftligen, till exempel via mejl, och svarar var för sig.
+
+Används för brådskande eller okomplicerade frågor som inte kan vänta till nästa möte. Alla ledamöter ska ha fått tillfälle att ta ställning, och så många ska ha svarat att organet hade varit beslutsmässigt. Beslutet dokumenteras och anmäls vid nästa ordinarie sammanträde, och blir då en del av det formella protokollet. För distriktsstyrelsen gäller [stadgarna 4 kap. 1 §](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet).
+
+### Informationsärende
+
+Ärenden där organet tar del av information utan att något beslut ska fattas. Syftet är att hålla organet uppdaterat, till exempel med rapporter från kansli och verksamhet, ekonomisk lägesrapport, återkoppling från möten och uppdrag eller omvärldsbevakning.
+
+Inga ställningstaganden väntas, men frågor och synpunkter kan lyftas. Om ett informationsärende väcker behov av diskussion eller beslut, hänvisas det till rätt ärende på samma eller ett kommande sammanträde.
+
+### Diskussionsärende
+
+Ärenden där organet bearbetar en fråga tillsammans innan ett beslut är moget. Det kan bero på att underlaget behöver kompletteras, att frågan är komplex eller att en riktning behöver förankras innan den formaliseras.
+
+Organet väntas bidra med synpunkter, ställningstaganden och vägledning till den fortsatta beredningen. Ett diskussionsärende ska helst sluta i en tydlig slutsats om hur frågan går vidare, till exempel "återkommer med beslutsförslag till nästa sammanträde".
+
+### Beslutsärende
+
+Ärenden där organet formellt fattar beslut. Underlaget ska vara berett i förväg och innehålla ett tydligt beslutsförslag som organet kan ta ställning till.
+
+Organet bifaller, avslår, bordlägger eller justerar förslaget genom ett formellt beslut som protokollförs, gärna med en kort motivering. Beslutet ska vara spårbart och gå att verkställa.
 
 ## Mallen
 
@@ -45,30 +90,46 @@ layout:
 > **Adjungerade:** [namn och roll]\
 > **Frånvarande:** [namn]
 >
-> **§ 1. Mötets öppnande**\
-> [Ordföranden] öppnar mötet.
+> **1. Öppnande**\
+> [Roll och namn] hälsar [organet] välkomna till sammanträdet och förklarar detsamma för öppnat.
 >
-> **§ 2. Val av justerare**\
-> [Organet] beslutar att utse [namn] att jämte ordföranden justera protokollet.
+> **2. Justering av protokoll**\
+> [Namn] utses att, jämte [ordföranden], justera protokollet.
 >
-> **§ 3. Fastställande av föredragningslista**\
-> [Organet] beslutar att fastställa föredragningslistan.
+> **3. Fastställande av föredragningslista**\
+> [Organet] beslutar att fastställa utskickad föredragningslista [i befintligt skick / med följande ändringar].
 >
-> **§ 4. Föregående protokoll**\
-> [Organet] noterar att föregående protokoll är justerat och lägger det till handlingarna.
+> **4. Genomgång av föregående protokoll**\
+> [Organet] beslutar att efter genomgång godkänna föregående protokoll [löpnummer], från den [datum], samt att lägga detta till handlingarna.
 >
-> **§ 5. [Ärende]**\
-> Underlag: [handling].\
-> Föredragande: [namn].\
-> [Kort beskrivning av ärendet.]\
-> [Organet] beslutar att [beslut].\
-> [Organet] uppdrar åt [roll] att [uppgift] senast [datum].
+> **5. Beslut tagna per capsulam**\
+> **5.1 [Ärende]**\
+> [Organet] noterar att beslut fattades per capsulam den [datum] att [beslut], och för in beslutet i protokollet.
 >
-> **§ 6. Anmälan av delegationsbeslut**\
+> **6. Informationsärenden**\
+> **6.1 [Ärende]**\
+> Föredragande: [namn]. Underlag: [handling].\
+> [Kort sammanfattning.]\
+> [Organet] noterar informationen.
+>
+> **6.2 Anmälan av delegationsbeslut**\
 > [Organet] noterar anmälda delegationsbeslut enligt bilaga.
 >
-> **§ N. Mötets avslutande**\
-> [Organet] noterar sammanträdesplanen. [Ordföranden] avslutar mötet.
+> **7. Diskussionsärenden**\
+> **7.1 [Ärende]**\
+> Föredragande: [namn]. Underlag: [handling].\
+> [Kort sammanfattning av diskussionen och slutsatsen.]\
+> [Organet] noterar diskussionen och uppdrar åt [roll] att [återkomma med beslutsförslag] till [sammanträde].
+>
+> **8. Beslutsärenden**\
+> **8.1 [Ärende]**\
+> Föredragande: [namn]. Underlag: [handling].\
+> [Kort bakgrund och motivering.]\
+> [Organet] beslutar att [beslut].\
+> [Organet] uppdrar åt [roll] att [verkställa] senast [datum].
+>
+> **9. Avslutande**\
+> [Roll och namn] förklarar sammanträdet för avslutat och noterar att nästkommande sammanträde äger rum den [datum] i [plats].
 >
 > **Vid protokollet:** [sekreterare]\
 > **Justeras:** [ordförande], [justerare]
@@ -76,5 +137,6 @@ layout:
 ## Hör ihop med
 
 * [Mall: Styrningsrapport](styrningsrapport.md)
-* Arbetsordningen för respektive organ, avsnittet Protokoll och dokumentation
-* **Förklaras i styrmodellen:** [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
+* [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md), som bereder distriktsstyrelsens föredragningslista
+* Arbetsordningen för respektive organ, avsnitten Beredning och ärenden samt Protokoll och dokumentation
+* **Förklaras i styrmodellen:** [Möteshantering](https://styrning.smaland.football/arbetssatt/moteshantering) och [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
