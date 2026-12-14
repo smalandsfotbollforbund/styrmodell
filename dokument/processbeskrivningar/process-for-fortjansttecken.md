@@ -1,6 +1,6 @@
 ---
 description: >-
-  Så ansöker du om förtjänsttecken och diplom, och så bereds, beslutas och delas de ut.
+  Så går en ansökan om förtjänsttecken eller diplom från förslag till utdelning.
 layout:
   width: default
   cover:
@@ -27,74 +27,48 @@ layout:
 
 # Process för förtjänsttecken
 
-Processbeskrivningen visar hur en ansökan om förtjänsttecken eller diplom går från förening till utdelning. Den gäller föreningar, kommittéer, utmärkelseutskottet och kansliet.
+Här ser du hur en ansökan om förtjänsttecken eller diplom går från förslag till utdelning. Vilka krav som gäller står i [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md).
 
-## 1. Syfte
+## Vem gör vad
 
-Att förtjänsttecken delas ut på samma grunder för alla och i tid till rätt tillfälle.
-
-## 2. Omfattning
-
-Processen startar när ett förslag lämnas och avslutas när utmärkelsen är utdelad och registrerad.
-
-## 3. Roller och ansvar
-
-| Roll | Ansvar i processen |
+| Vem | Gör |
 |---|---|
-| Distriktschef | Processägare. Ser till att ansökningar tas emot, registreras och att utmärkelserna beställs. |
-| Föreningarna, kommittéerna och distriktsstyrelsens ledamöter | Lämnar förslag. |
-| Utmärkelseutskottet | Är jury. Prövar alla ansökningar och lämnar förslag. |
-| Distriktsstyrelsen | Beslutar om distriktets förtjänsttecken och diplom och om förslag till Svenska Fotbollförbundet. |
+| Föreningar, kommittéer och styrelsens ledamöter | Lämnar förslag. |
+| Kansliet | Tar emot och kontrollerar ansökan, beställer och skickar vidare. |
+| Utmärkelseutskottet | Är jury. Prövar ansökan och lämnar förslag. |
+| Distriktsstyrelsen | Beslutar om distriktets förtjänsttecken och diplom och om förslag till SvFF. |
+| Distriktschefen | Äger processen. |
 
-## 4. Översikt
+## Steg för steg
 
-1. Förslag lämnas via formuläret på hemsidan.
-2. Utmärkelseutskottet prövar.
-3. Distriktsstyrelsen beslutar.
-4. Utmärkelsen delas ut.
+| När | Vem | Vad |
+|---|---|---|
+| Enligt tidplanen | Förslagsställaren | Fyller i formuläret på distriktets hemsida och uppdaterar personens roller och årtal i FOGIS. |
+| Löpande | Kansliet | Tar emot ansökan. Kontroll: uppgifterna i FOGIS är uppdaterade. |
+| Efter ansökan | Utmärkelseutskottet | Prövar ansökan mot kraven och lämnar förslag. |
+| Nästa sammanträde, före utdelningen | Distriktsstyrelsen | **Beslut** om utmärkelsen eller om förslag till SvFF. |
+| Efter beslut | Kansliet | Skickar förslag till SvFF, eller beställer utmärkelsen och, för guld och silver, legitimationskortet. |
+| Vid utdelningen | Distriktet eller föreningen | Delar ut utmärkelsen. |
 
-## 5. Stegen
-
-| Steg | Vem | Vad görs | När | Underlag och resultat | Beslutspunkt eller kontrollpunkt |
-|---|---|---|---|---|---|
-| 1 | Förslagsställaren | Lämnar ansökan i formuläret på distriktets hemsida och uppdaterar personens roller och årtal i FOGIS | Enligt tidplanen | Ansökan | |
-| 2 | Kansliet | Tar emot ansökan och kontrollerar att uppgifterna i FOGIS är uppdaterade | Löpande | Komplett ansökan | Kontrollpunkt |
-| 3 | Utmärkelseutskottet | Prövar ansökan mot kraven i [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md) | Efter ansökan | Förslag till distriktsstyrelsen | |
-| 4 | Distriktsstyrelsen | Beslutar om distriktets förtjänsttecken och diplom och om förslag till SvFF | Vid nästa sammanträde, och senast före utdelningen | Beslut | Beslutspunkt |
-| 5 | Kansliet | Skickar distriktets förslag till SvFF | Enligt tidplanen | Förslag till SvFF | |
-| 6 | Kansliet | Beställer utmärkelsen och, för guld och silver, legitimationskortet | Efter beslut | Utmärkelse | |
-| 7 | Distriktet eller föreningen | Delar ut utmärkelsen | Se nedan | Utdelad utmärkelse | |
-
-Utmärkelserna delas som regel ut så här:
-
-* Svenska Fotbollförbundets förtjänstmedalj och förtjänsttecken i guld: vid SvFF:s förbundsmöte.
-* Svenska Fotbollförbundets förtjänsttecken i silver: vid distriktets årsmöte eller vid ett föreningsjubileum.
-* Smålands Fotbollförbunds förtjänsttecken i guld: vid distriktets årsmöte.
-* Övriga förtjänsttecken och diplom: vid föreningsjubileum eller liknande.
-
-## 6. Beslutspunkter
-
-* Distriktsstyrelsen beslutar om alla distriktets förtjänsttecken och diplom enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md).
-
-## 7. Kontrollpunkter
-
-* Uppgifterna i FOGIS är uppdaterade innan ansökan bereds.
-* Utskottets delegerade beslut anmäls vid distriktsstyrelsens nästa sammanträde.
-
-## 8. Tidplan
+## Tidplan
 
 {% include "../.gitbook/includes/tidplan-fortjansttecken.md" %}
 
-## 9. Mallar och stöd
+## Bra att veta
 
-Ansökningsformuläret finns på distriktets hemsida.
+Här delas utmärkelserna som regel ut:
 
-## 10. Hör ihop med
+* SvFF:s förtjänstmedalj och förtjänsttecken i guld: på SvFF:s förbundsmöte.
+* SvFF:s förtjänsttecken i silver: på distriktets årsmöte eller vid ett föreningsjubileum.
+* Smålands Fotbollförbunds förtjänsttecken i guld: på distriktets årsmöte.
+* Övriga förtjänsttecken och diplom: vid föreningsjubileum eller liknande.
 
-* **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md)
+## Hör ihop med
+
+* **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
 * **Hör ihop med:** [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Process för årsmötet](process-for-arsmotet.md)
 
-## 11. Beslutshistorik
+## Beslutshistorik
 
 | Datum | Beslut | Vad ändrades |
 | ----- | ------ | ------------ |

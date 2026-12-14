@@ -51,19 +51,14 @@ En processbeskrivning beskriver hur ett återkommande arbetsflöde går till fr�
 
 ## Så är dokumentet uppbyggt
 
-Alla dokument av den här typen har samma rubriker i samma ordning.
+Alla processbeskrivningar har samma rubriker i samma ordning. Börja med en eller två meningar om vad processen gäller och var den börjar och slutar.
 
 | Rubrik | Ska innehålla | Hör inte hemma här |
 |---|---|---|
-| Syfte | Vad processen ska åstadkomma, i en mening | Principer (policy) |
-| Omfattning | Vad som startar och avslutar processen |  |
-| Roller och ansvar | Processägare, utförare, beslutsfattare. Rollnamn, aldrig personer | Rollens hela uppdrag (instruktion) |
-| Översikt | Stegen i en nummerlista eller en enkel bild |  |
-| Stegen | Tabell: Steg, Vem, Vad görs, När, Underlag och resultat, Beslutspunkt eller kontrollpunkt | Beslutsmandat och belopp (delegationsordning). Bedömningar (riktlinje) |
-| Beslutspunkter | Var beslut fattas, med länk till delegationsordningen | Egna mandat. Aldrig |
-| Kontrollpunkter | Var något kontrolleras innan flödet går vidare | Intern kontroll som princip (styrmodellen) |
-| Tidplan | Konkreta datum eller perioder. Länk till årscykeln | "Snart", "löpande" |
-| Mallar och stöd | Länkar till bilagor | Mallarna själva (bilaga) |
+| Vem gör vad | Tabell med roller och vad var och en gör. Processägaren anges. Rollnamn, aldrig personer | Rollens hela uppdrag (instruktion) |
+| Steg för steg | Tabell: När, Vem, Vad. Beslut markeras med **Beslut** och kontroller med Kontroll | Beslutsmandat och belopp (delegationsordning). Bedömningar (riktlinje) |
+| Tidplan | De tidsgränser som följer av stadgarna, som delat block från bilagan. Bara när processen har sådana | Samma datum skrivna en gång till |
+| Bra att veta | Regler, praxis och sådant som är lätt att missa, med länk till var regeln står | Egna mandat. Principer (policy) |
 | Hör ihop med | Länkar |  |
 | Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
@@ -92,13 +87,14 @@ Processen blir en praktisk sanning som i verkligheten står över arbetsordning 
 ## Exempel
 
 > **Process för motioner**
-> Syfte: att föreningarnas motioner bereds och beslutas på rätt nivå.
 >
-> | Steg | Vem | Vad görs | När | Resultat |
-> |---|---|---|---|---|
-> | 1 | Kansli | Tar emot motionen och bekräftar | Inom fem arbetsdagar | Diarieförd motion |
-> | 2 | Distriktsstyrelsen | Bereder och lämnar yttrande | Före kallelsen | Yttrande till årsmötet |
-
+> Här ser du hur en motion till årsmötet går från förening till beslut.
+>
+> | När | Vem | Vad |
+> |---|---|---|
+> | Inom fem arbetsdagar | Kansliet | Tar emot motionen och bekräftar. |
+> | Januari | Distriktsstyrelsen | **Beslut:** svar på motionen. |
+> | Årsmötet | Årsmötet | **Beslut** om motionen. |
 
 *Illustration av formen. Frister fastställs i de dokument som styr processen.*
 
