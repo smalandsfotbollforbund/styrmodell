@@ -18,6 +18,8 @@
   * [Arbetsordning för sammanträden](arbetsordningar/arbetsordning-for-sammantraden.md)
   * [Arbetsordning för distriktsstyrelsen](arbetsordningar/arbetsordning-for-distriktsstyrelsen.md)
   * [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md)
+  * [Arbetsordning för arbetsgrupper](arbetsordningar/arbetsordning-for-arbetsgrupper.md)
+  * [Arbetsordning för referensgrupper](arbetsordningar/arbetsordning-for-referensgrupper.md)
   * [Arbetsordning för arbetsutskott](arbetsordningar/arbetsordning-for-arbetsutskott.md)
 * [Delegationsordningar](delegationsordningar/README.md)
   * [Delegationsordning för distriktsstyrelsen](delegationsordningar/delegationsordning-for-distriktsstyrelsen.md)

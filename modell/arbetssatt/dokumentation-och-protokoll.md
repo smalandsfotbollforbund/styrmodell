@@ -54,7 +54,7 @@ Protokollet ska visa vem som deltog och i vilken roll, vad som behandlades och v
 
 ## Protokollen ska tåla insyn
 
-Medlemmarna kan begära att få ta del av distriktets protokoll. Det är en del av den demokratiska insynen: den som har gett distriktet förtroendet ska kunna se hur det används. Därför ska ett protokoll gå att förstå utan att läsaren var med på sammanträdet. Personuppgifter och känsliga uppgifter läggs i bilagor, som inte lämnas ut.
+Medlemmarna kan begära att få ta del av distriktets protokoll. Det är en del av den demokratiska insynen: den som har gett distriktet förtroendet ska kunna se hur det används. Därför ska ett protokoll gå att förstå utan att läsaren var med på sammanträdet. Personuppgifter och känsliga uppgifter läggs i bilagor. Bilagorna lämnas inte ut, utom till revisorerna och myndigheter.
 
 ## Protokollen ska hålla juridiskt
 

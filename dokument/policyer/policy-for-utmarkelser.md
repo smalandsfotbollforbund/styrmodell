@@ -34,7 +34,7 @@ Smålands Fotbollförbund uppmärksammar människor, föreningar och anläggning
 
 1. **Utmärkelser ges för betydande insatser** och till den som är en god representant för fotbollens värdegrund och fair play.
 2. **En kommitté bereder, utmärkelseutskottet är jury och distriktsstyrelsen beslutar.** Hedersordförande och hedersledamot utses av årsmötet, efter förslag från styrelsen.
-3. **Där kriterierna är entydiga verkställer kansliet.** Där en bedömning krävs, som av betydande insatser, gäller punkt 2.
+3. **Där kriterierna är entydiga är utmärkelsen [verkställighet](https://styrning.smaland.football/ledning/delegation#beslut-eller-verkstallighet),** som kansliet sköter. Där en bedömning krävs gäller punkt 2.
 4. **Varje utmärkelse som beslutas har en motivering.**
 5. **Distriktsstyrelsen får i undantagsfall göra avsteg från kriterierna** för den som gjort extraordinära insatser.
 

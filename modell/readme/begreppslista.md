@@ -177,7 +177,7 @@ Mer om rollförståelse finns i [ansvar och roller](../organisation/ansvar-och-r
 
 Styrmodellen använder vissa återkommande begrepp för att skilja på olika delar av ansvarskedjan.
 
-<table data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><strong>Beredning</strong><br>Framtagande av underlag inför beslut.</td></tr><tr><td><strong>Beslut</strong><br>Formellt ställningstagande av behörigt organ eller behörig funktion.</td></tr><tr><td><strong>Verkställighet</strong><br>Genomförande av fattat beslut.</td></tr><tr><td><strong>Uppföljning</strong><br>Kontroll av att beslut, mål, uppdrag eller processer genomförs och får avsedd effekt.</td></tr><tr><td><strong>Granskning</strong><br>Oberoende eller särskilt utsedd prövning av ansvar, ekonomi, styrning, efterlevnad eller ändamålsenlighet.</td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><strong>Beredning</strong><br>Framtagande av underlag inför beslut.</td></tr><tr><td><strong>Beslut</strong><br>Formellt ställningstagande av behörigt organ eller behörig funktion.</td></tr><tr><td><strong>Verkställighet</strong><br>Genomförande av fattat beslut inom beslutade ramar.</td></tr><tr><td><strong>Uppföljning</strong><br>Kontroll av att beslut, mål, uppdrag eller processer genomförs och får avsedd effekt.</td></tr><tr><td><strong>Granskning</strong><br>Oberoende eller särskilt utsedd prövning av ansvar, ekonomi, styrning, efterlevnad eller ändamålsenlighet.</td></tr></tbody></table>
 
 Ansvarskedjan används vidare i [ansvarsmatrisen](../organisation/ansvarsmatris.md).
 
@@ -265,7 +265,7 @@ Strukturer och arbetssätt som ska säkerställa ordning, spårbarhet, riskhante
 | **Beslutsformat** | Sättet att skriva beslut i protokoll. Se avsnittet Protokollspråk. |
 | **Justering** | Granskning och godkännande av protokollet, som visar att det stämmer med det som beslutades. |
 | **Expediera** | Skicka ett beslut eller en handling till dem som berörs, så att beslutet kan verkställas. |
-| **Verkställa** | Genomföra ett fattat beslut. |
+| **Verkställa** | Genomföra ett fattat beslut inom beslutade ramar, utan egen bedömning. Se [Beslut eller verkställighet](../ledning/delegation.md#beslut-eller-verkstallighet). |
 | **Delegat** | Den som har fått beslutanderätt genom delegation. |
 | **Dialogmöte, forum eller rådslag** | Icke-beslutande mötesplatser för dialog, förankring eller kunskapsinhämtning.                                  |
 
@@ -320,7 +320,7 @@ Orden används på samma sätt i alla protokoll. I protokollet markeras det orga
 | **Att-sats** | En del av ett beslut som börjar med *att* på en ny rad. Varje att-sats ska gå att verkställa. |
 | **Presens** | Nutid. Protokoll skrivs i presens, utom beslut per capsulam. |
 | **Beslutslogg** | Listan över uppdrag från tidigare sammanträden, i Hippoly. Gås igenom vid punkt 4. |
-| **Protokollbilaga** | Underlag som hör till protokollet. Bilagor med känsliga uppgifter lämnas inte ut. |
+| **Protokollbilaga** | Underlag som hör till protokollet. Lämnas inte ut, utom till revisorerna och myndigheter. |
 
 ## Mötesbegrepp
 

@@ -27,7 +27,7 @@ layout:
 ---
 # Arbetsordning för sammanträden
 
-Alla distriktets organ sammanträder, beslutar och för protokoll på samma sätt. Då går besluten att följa och hänvisa till, och protokollen håller juridiskt och kan vara offentliga. Arbetsordningen gäller distriktsstyrelsen, presidiet och kommittéerna, utöver organets egen arbetsordning. Arbetsutskott, arbetsgrupper och referensgrupper har en enklare form, som står i [Arbetsordning för arbetsutskott](arbetsordning-for-arbetsutskott.md) och [Arbetsordning för kommittéerna](arbetsordning-for-kommitteerna.md#arbetsgrupper-och-referensgrupper). Stadgarna går alltid före. Årsmötet och representantskapsmötet regleras av stadgarna.
+Alla distriktets organ sammanträder, beslutar och för protokoll på samma sätt. Då går besluten att följa och hänvisa till, och protokollen håller juridiskt och kan vara offentliga. Arbetsordningen gäller distriktsstyrelsen, presidiet och kommittéerna, utöver organets egen arbetsordning. Arbetsutskott, arbetsgrupper och referensgrupper har en enklare form, som står i [Arbetsordning för arbetsutskott](arbetsordning-for-arbetsutskott.md), [Arbetsordning för arbetsgrupper](arbetsordning-for-arbetsgrupper.md) och [Arbetsordning för referensgrupper](arbetsordning-for-referensgrupper.md). Stadgarna går alltid före. Årsmötet och representantskapsmötet regleras av stadgarna.
 
 ## Deltagare
 
@@ -80,7 +80,7 @@ Föredragningslistan och protokollet följer alltid samma nio punkter:
 
 ## Protokoll
 
-Medlemmarna kan begära att få ta del av justerade protokoll. Därför ska protokollet gå att förstå på egen hand och hålla juridiskt. Bilagor med känsliga uppgifter lämnas inte ut.
+Medlemmarna kan begära att få ta del av justerade protokoll. Därför ska protokollet gå att förstå på egen hand och hålla juridiskt. Bilagor lämnas inte ut, utom till revisorerna och myndigheter.
 
 **Innehåll.** Organ och sammanträdesnummer. Datum, tid och plats, som hämtas från Hippoly. Närvarande ledamöter med namn och roll i organet, adjungerade med roll, gäster med i vilken egenskap och vid vilka punkter, och frånvarande. Att sammanträdet är beslutsmässigt. Yrkanden, omröstningar, reservationer och jäv när de förekommer.
 

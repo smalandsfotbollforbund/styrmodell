@@ -35,7 +35,7 @@ Du dokumenterar sammanträdena i en kommitté, ett arbetsutskott, en arbetsgrupp
 * Du hjälper ordföranden med kallelse, lokal och det praktiska kring sammanträdet.
 * I en kommitté skriver du protokollet enligt [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md) och [Mall: Föredragningslista och protokoll](../mallar/protokoll.md), och har det klart för justering i tid.
 * Du läser igenom föregående protokoll vid punkt 4 och håller beslutsloggen i Hippoly aktuell.
-* I ett utskott eller en arbets- eller referensgrupp skriver du minnesanteckningar.
+* I ett utskott, en arbetsgrupp eller en referensgrupp skriver du minnesanteckningar enligt organets arbetsordning.
 * Efter justeringen skickar du besluten till dem som berörs och arkiverar protokoll och handlingar.
 
 I sekreteraruppdraget rapporterar du till ordföranden, i övrigt till distriktschefen.

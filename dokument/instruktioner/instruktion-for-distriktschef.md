@@ -57,7 +57,7 @@ Du leder kansliet och ansvarar för den löpande förvaltningen enligt distrikts
 
 ## Ditt mandat
 
-Du och kansliet verkställer det som är beslutat, inom de ramar som styrdokumenten sätter. Där en bedömning krävs beslutar ett organ, enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md). Ekonomin hanteras enligt [Instruktion för attest](instruktion-for-attest.md) och [Instruktion för bankfullmakt och betalningar](instruktion-for-bankfullmakt-och-betalningar.md).
+Du och kansliet står för [verkställigheten](https://styrning.smaland.football/ledning/delegation#beslut-eller-verkstallighet) inom de ramar som styrdokumenten sätter. Beslut fattas av organen, enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md). Ekonomin hanteras enligt [Instruktion för attest](instruktion-for-attest.md) och [Instruktion för bankfullmakt och betalningar](instruktion-for-bankfullmakt-och-betalningar.md).
 
 ## Det här gör du inte
 

@@ -27,7 +27,7 @@ layout:
 
 # Riktlinje för förtjänsttecken
 
-Förtjänsttecken ges för en persons betydande arbete över tid för fotbollen. Där kravet bara är tid och roll, som för ungdomsledardiplomet, verkställer kansliet. Där kravet innehåller en bedömning av insatsen prövar utmärkelseutskottet och distriktsstyrelsen beslutar. Riktlinjen anger kraven och konkretiserar [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Hur ansökan, beslut och utdelning går till står i [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md).
+Förtjänsttecken ges för en persons betydande arbete över tid för fotbollen. Där kravet bara är tid och roll, som för ungdomsledardiplomet, är utmärkelsen verkställighet enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Riktlinjen anger kraven och konkretiserar [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Hur ansökan, beslut och utdelning går till står i [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md).
 
 ## Vem kan få förtjänsttecken
 
