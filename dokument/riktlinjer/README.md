@@ -33,7 +33,7 @@ En riktlinje konkretiserar en policy. Den visar hur policyns principer tillämpa
 
 ## Beslut och förvaltning
 
-- Beslutas av distriktsstyrelsen, distriktschefen eller ansvarigt organ, beroende på fråga.
+- Beslutas av distriktsstyrelsen.
 - Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Översyn tillsammans med den policy den hänger på.
 

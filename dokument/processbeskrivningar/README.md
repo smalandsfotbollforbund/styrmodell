@@ -33,7 +33,7 @@ En processbeskrivning beskriver hur ett återkommande arbetsflöde går till fr�
 
 ## Beslut och förvaltning
 
-- Beslutas av distriktschefen, distriktsstyrelsen eller ansvarigt organ, beroende på betydelse. Processer som berör föreningarnas rättigheter eller demokratiska beslut beslutas av distriktsstyrelsen.
+- Beslutas av distriktsstyrelsen.
 - Varje process har en processägare, normalt distriktschefen, som håller den aktuell och föreslår ändringar.
 - Översyn årligen i årscykeln, och efter varje genomförd cykel där något gick fel.
 

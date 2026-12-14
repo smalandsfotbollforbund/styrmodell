@@ -33,7 +33,7 @@ En instruktion beskriver uppdrag, ansvar, mandat och förväntningar för en per
 
 ## Beslut och förvaltning
 
-- Beslutas av distriktsstyrelsen eller distriktschefen inom given ram.
+- Beslutas av distriktsstyrelsen.
 - Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Översyn vid varje mandatperiodsskifte och när rollen förändras.
 

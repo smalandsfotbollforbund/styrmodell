@@ -33,7 +33,7 @@ En delegationsordning anger vem som får fatta beslut i vilka typer av ärenden.
 
 ## Beslut och förvaltning
 
-- Beslutas av distriktsstyrelsen. Vidaredelegering beslutas av distriktschefen inom given ram.
+- Beslutas av distriktsstyrelsen. Vidaredelegering är inte tillåten.
 - Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Ses över årligen och när organisation eller stadgar ändras.
 
