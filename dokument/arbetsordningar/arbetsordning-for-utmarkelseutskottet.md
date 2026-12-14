@@ -62,7 +62,7 @@ Utmärkelseutskottet lämnar förslag. Distriktsstyrelsen beslutar.
 
 ## 7. Protokoll och dokumentation
 
-Utskottets förslag lämnas skriftligt till distriktsstyrelsen. Förslag och beredning behandlas konfidentiellt tills distriktsstyrelsen har beslutat och mottagarna har fått beskedet.
+Utskottets förslag lämnas skriftligt till distriktsstyrelsen. Utskottets anteckningar och protokoll skrivs enligt [Mall: Föredragningslista och protokoll](../mallar/protokoll.md). Förslag och beredning behandlas konfidentiellt tills distriktsstyrelsen har beslutat och mottagarna har fått beskedet.
 
 ## 8. Jäv och oberoende
 

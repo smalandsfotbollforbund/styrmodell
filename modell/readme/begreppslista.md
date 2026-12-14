@@ -255,11 +255,11 @@ Strukturer och arbetssätt som ska säkerställa ordning, spårbarhet, riskhante
 | **Informationsärende** | Ärende där organet tar del av information utan att fatta beslut. |
 | **Diskussionsärende** | Ärende där organet bearbetar en fråga och ger riktning innan den är mogen för beslut. |
 | **Beslutsärende** | Ärende där organet tar ställning till ett berett beslutsförslag. |
-| **Justerare** | Den som jämte ordföranden justerar protokollet. Utses av ordföranden enligt ett rullande schema i bokstavsordning. |
+| **Justerare** | Den som jämte ordföranden justerar protokollet. Utses av ordföranden. |
 | **Bordläggning** | Beslut att skjuta upp ett ärende till ett senare sammanträde. |
 | **Reservation** | En ledamots markering i protokollet att hon eller han inte står bakom ett beslut. |
 | **Utslagsröst** | Ordförandens röst avgör vid lika röstetal, om inte annat följer av stadgarna. |
-| **Beslutsformat** | Sättet att skriva beslut i protokoll: beslutar, uppdrar eller noterar. |
+| **Beslutsformat** | Sättet att skriva beslut i protokoll. Se avsnittet Protokollspråk. |
 | **Justering** | Granskning och godkännande av protokollet, som visar att det stämmer med det som beslutades. |
 | **Expediera** | Skicka ett beslut eller en handling till dem som berörs, så att beslutet kan verkställas. |
 | **Verkställa** | Genomföra ett fattat beslut. |
@@ -291,6 +291,33 @@ Dokumenttyperna definieras samlat i [dokumentarkitekturen](../styrande-dokument/
 | **Nominering**                         | Förslag på en mottagare. Kan komma från föreningar, allmänheten, RF-SISU Småland eller kommittén själv. |
 | **Beredande kommitté**                 | Den kommitté som samlar in nomineringar i en kategori, tar fram egna och lämnar ett förslag.        |
 | **Jury**                               | Utmärkelseutskottets roll: att pröva förslagen och lämna ett samlat förslag till distriktsstyrelsen, som beslutar. |
+
+## Protokollspråk
+
+Orden används på samma sätt i alla protokoll. I protokollet markeras det organet eller en person gör med fetstil och understrykning. Hur protokollet skrivs står i [Mall: Föredragningslista och protokoll](https://styrning.smaland.football/dokument/mallar/protokoll).
+
+| Begrepp | Betydelse |
+| --- | --- |
+| **Beslutar** | Organet fattar ett formellt beslut. Används i beslutsärenden. |
+| **Beslutade per capsulam** | Organet fattade beslutet skriftligt före sammanträdet. Den enda formen i dåtid. |
+| **Noterar** | Organet tar del av något och lägger det till handlingarna, utan att ta ställning. |
+| **Diskuterar** | Organet bearbetar en fråga som inte är mogen för beslut. |
+| **Uppdrar** | Organet ger någon i uppgift att göra något, med tidpunkt. |
+| **Utser** | Ordföranden eller organet bestämmer vem som har en uppgift, till exempel justerare. |
+| **Förklarar** | Ordföranden öppnar eller avslutar sammanträdet. |
+| **Fastställer** | Organet beslutar att något gäller, till exempel en föredragningslista eller en budget. |
+| **Godkänner** | Organet beslutar att något stämmer, till exempel föregående protokoll. |
+| **Lägger till handlingarna** | Ärendet är behandlat och arkiveras utan vidare åtgärd. |
+| **Bifaller** | Organet säger ja till ett förslag. |
+| **Avslår** | Organet säger nej till ett förslag. |
+| **Återremitterar** | Organet skickar tillbaka ett ärende för mer beredning. |
+| **Yrkar** | En ledamot lägger ett eget förslag till beslut under mötet. Förslaget kallas yrkande. |
+| **Reserverar sig** | En ledamot visar att hon eller han inte står bakom beslutet. |
+| **Anmäler jäv** | En ledamot meddelar att hon eller han inte deltar i ett ärende på grund av jäv. |
+| **Att-sats** | En del av ett beslut som börjar med *att* på en ny rad. Varje att-sats ska gå att verkställa. |
+| **Presens** | Nutid. Protokoll skrivs i presens, utom beslut per capsulam. |
+| **Beslutslogg** | Listan över uppdrag från tidigare sammanträden, i Hippoly. Gås igenom vid punkt 4. |
+| **Protokollbilaga** | Underlag som hör till protokollet men inte är offentligt. |
 
 ## Mötesbegrepp
 

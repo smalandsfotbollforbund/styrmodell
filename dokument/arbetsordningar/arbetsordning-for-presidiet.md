@@ -66,7 +66,7 @@ Presidiet fattar bara beslut inom uttrycklig delegation från distriktsstyrelsen
 
 ## 7. Protokoll och dokumentation
 
-Presidiets sammanträden dokumenteras i protokollverktyget och delas med distriktsstyrelsen.
+Presidiets sammanträden dokumenteras i protokollverktyget och delas med distriktsstyrelsen. Protokollet skrivs enligt [Mall: Föredragningslista och protokoll](../mallar/protokoll.md).
 
 ## 8. Jäv och oberoende
 

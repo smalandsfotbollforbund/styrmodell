@@ -52,6 +52,26 @@ Protokoll ska dokumentera beslut och ansvar. De behöver inte vara ordagranna re
 
 Som huvudregel bör protokoll visa vilket organ som sammanträtt, tid och plats, vilka som deltagit, om mötet varit beslutsmässigt, vilka ärenden som behandlats, vilka beslut som fattats, eventuella jäv, eventuella reservationer eller särskilda anteckningar när det är relevant och vem som justerat protokollet.
 
+## Protokollen är offentliga
+
+Distriktets protokoll ska kunna delas med föreningar, medlemmar och allmänheten. Det är en del av den demokratiska insynen: den som har gett distriktet förtroendet ska kunna se hur det används. Bilagorna är inte offentliga.
+
+Det ställer krav på hur protokollen skrivs. Ett protokoll ska gå att förstå på egen hand, utan att läsaren var på mötet. Personuppgifter och känsliga uppgifter ligger i bilagor, och ingen enskild person ska pekas ut i onödan.
+
+## Protokollen ska hålla juridiskt
+
+Ett protokoll är bevis på vad som beslutades. Det ska visa att organet var behörigt och beslutsmässigt, att beslutet fattades på ett berett förslag, hur eventuella omröstningar gick, vem som reserverade sig och vem som anmälde jäv. Protokollet gäller först när det är justerat.
+
+## Ett gemensamt protokollspråk
+
+Alla organ skriver protokoll på samma sätt, så att de är lätta att läsa och lätta att lära sig skriva.
+
+* Protokollet skrivs i presens, eftersom det beskriver vad som sker på sammanträdet. Beslut per capsulam skrivs i dåtid, eftersom de fattades före sammanträdet.
+* Det organet gör markeras, till exempel **beslutar**, **noterar** och **uppdrar**. Då syns direkt vad som är beslut och vad som är information.
+* Beslut skrivs som att-satser. Varje att-sats är en avgränsad del av beslutet som går att verkställa och följa upp.
+
+Orden förklaras i [begreppslistan, avsnittet Protokollspråk](../readme/begreppslista.md#protokollsprak). Skrivreglerna, den fasta ordningen och mallen står i [Mall: Föredragningslista och protokoll](https://styrning.smaland.football/dokument/mallar/protokoll).
+
 {% hint style="warning" %}
 Ett otydligt protokoll skapar otydlig verkställighet. Det ska gå att förstå vad som beslutats utan att behöva känna till hela diskussionen bakom.
 {% endhint %}

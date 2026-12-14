@@ -41,7 +41,7 @@ Distriktsstyrelsen utser dig och är din uppdragsgivare. Du är också ledamot i
 
 ## 3. Ditt ansvar
 
-* Du leder kommitténs arbete och sammanträden så att alla kommer till tals och besluten blir tydliga.
+* Du leder kommitténs arbete och sammanträden så att alla kommer till tals och besluten blir tydliga. Sammanträdena följer den fasta ordningen i [Mall: Föredragningslista och protokoll](../mallar/protokoll.md), och du utser justerare enligt praxis där.
 * Du kallar till sammanträde enligt kommitténs sammanträdesplan.
 * Du ser till att ärenden och underlag är beredda i god tid före sammanträdet.
 * Du ser tillsammans med handläggaren till att kallelse och protokoll upprättas inför och efter varje sammanträde.
