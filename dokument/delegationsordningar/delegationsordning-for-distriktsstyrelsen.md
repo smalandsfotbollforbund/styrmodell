@@ -1,3 +1,30 @@
+---
+description: >-
+  Vem som får besluta vad när distriktsstyrelsen har delegerat beslutanderätt, inklusive bankfullmakt och attest.
+layout:
+  width: default
+  cover:
+    visible: false
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Delegationsordning för distriktsstyrelsen
 
 Den här delegationsordningen anger vem som får besluta vad när distriktsstyrelsen i Smålands Fotbollförbund har delegerat beslutanderätt. Den är till för kommittéerna, distriktschefen och kansliets personal, och för dig som lämnar ärenden till dem.
@@ -20,85 +47,48 @@ Distriktsstyrelsen får delegera sin beslutanderätt i närmare angivna ärenden
 
 ### Distriktsstyrelsen
 
-| Nr | Ärende                                                                                  | Beslutar              | Gräns                                                                                                            | Återrapportering | Grund                |
-| -- | --------------------------------------------------------------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------- | ---------------- | -------------------- |
-| S1 | Tillsätta arbetsutskott för strategiska eller tvärfunktionella beredningsuppdrag        | Distriktsstyrelsen    | Arbetsutskottet bereder och återrapporterar till distriktsstyrelsen. Det fattar inga beslut i styrelsens ställe. | Enligt avsnitt 6 | Stadgarna 4 kap. 1 § |
+{% include "../.gitbook/includes/delegation-distriktsstyrelsen.md" %}
+
 
 ### Alla kommittéer
 
-| Nr | Ärende                                                                                  | Beslutar           | Gräns                                                                                               | Återrapportering | Grund                |
-| -- | --------------------------------------------------------------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------- | ---------------- | -------------------- |
-| K1 | Besluta i ärenden som är så brådskande att distriktsstyrelsens beslut inte kan avvaktas | Kommittéordförande | Ärendet får inte kunna vänta på distriktsstyrelsens beslut                                          | Enligt avsnitt 6 | Stadgarna 4 kap. 3 § |
-| K3 | Tillsätta arbetsgrupp eller referensgrupp inom kommitténs verksamhet                    | Kommittén          | Arbetsgruppen fattar inga beslut. Uppdraget ska vara avgränsat och tidsbestämt, normalt max 3–6 månader. Villkoren för sammansättning står i arbetsordningen för kommittén | Enligt avsnitt 6 | Stadgarna 4 kap. 3 § |
+{% include "../.gitbook/includes/delegation-alla-kommitteer.md" %}
+
 
 ### Anläggningskommittén
 
-| Nr  | Ärende                                                                      | Beslutar                                            | Gräns                                      | Återrapportering                         | Grund                |
-| --- | --------------------------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------ | ---------------------------------------- | -------------------- |
-| UA1 | Föreslå nominering till årets anläggning                                    | Kommittén (föreslår)                                | Gäller Smålands Fotbollförbunds utmärkelse | Förslaget lämnas till distriktsstyrelsen | Stadgarna 4 kap. 3 § |
-| A1  | Representera distriktet vid kommunbesök                                     | Kommittéordförande, kommittéledamot (representerar) | Ej angiven                                 | Ej angiven                               | Stadgarna 4 kap. 3 § |
-| A2  | Besluta om taxa och avgift för utbildning inom kommitténs verksamhetsområde | Kommittén                                           | Ej angiven                                 | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 § |
+{% include "../.gitbook/includes/delegation-anlaggningskommitten.md" %}
+
 
 ### Domarkommittén
 
-| Nr  | Ärende                                                                                                     | Beslutar             | Gräns                                                            | Återrapportering                         | Grund                    |
-| --- | ---------------------------------------------------------------------------------------------------------- | -------------------- | ---------------------------------------------------------------- | ---------------------------------------- | ------------------------ |
-| K2  | Utse utbildningsansvarig, rekryteringsansvarig och ansvarig för domartillsättning inom kommittén           | Kommittén            | Bör ske i december                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
-| UD1 | Föreslå nominering till årets domare och domartalang                                                       | Kommittén (föreslår) | Gäller Smålands Fotbollförbunds utmärkelse                       | Förslaget lämnas till distriktsstyrelsen | Stadgarna 4 kap. 3 §     |
-| UD2 | Besluta om domarmärket                                                                                     | Personal             | Gäller Smålands Fotbollförbund                                   | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
-| D1  | Tillsätta domare och assisterande domare i de serier och matcher som Svenska Fotbollförbundet uppdrar      | Personal             | Ej angiven                                                       | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
-| D2  | Tillsätta domare och assisterande domare i de serier och matcher som Smålands Fotbollförbund administrerar | Kommittén            | Tillsättning i övriga serier och uppdrag sker via domarklubbarna | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
-| D3  | Besluta om spel med 1, 2 eller 3 domare, utifrån tillgången på domare                                      | Personal             | Ej angiven                                                       | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
-| D4  | Besluta om spel med tvådomarsystem i damer division 3 och herrar division 6                                | Kommittén            | Ej angiven                                                       | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
-| D5  | Föreslå domare till stegutbildning                                                                         | Kommittén            | Ej angiven                                                       | Ej angiven                               | Stadgarna 4 kap. 3 §     |
-| D6  | Fastställa behörighetsklassificering av distriktsdomare                                                    | Kommittén            | Utifrån insänt underlag från coacher och domarklubbar            | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
-| D7  | Utse distriktsdomarobservatör till uppdrag i distriktsmatcher                                              | Kommittén            | I övriga serier utser domarklubbarna lokal domarobservatör       | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
-| D8  | Utse domarcoacher, distriktsinstruktörer och C4                                                            | Kommittén            | Ej angiven                                                       | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
+{% include "../.gitbook/includes/delegation-domarkommitten.md" %}
+
 
 ### Föreningskommittén
 
-| Nr  | Ärende                                                  | Beslutar             | Gräns                                                       | Återrapportering                         | Grund                    |
-| --- | ------------------------------------------------------- | -------------------- | ----------------------------------------------------------- | ---------------------------------------- | ------------------------ |
-| UF1 | Föreslå nominering till årets barn- och ungdomsförening | Kommittén (föreslår) | Gäller Smålands Fotbollförbunds utmärkelse                  | Förslaget lämnas till distriktsstyrelsen | Stadgarna 4 kap. 3 §     |
-| UF2 | Besluta om förtjänsttecken i silver                     | Personal             | Gäller Smålands Fotbollförbund                              | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
-| UF3 | Besluta om diplom                                       | Personal             | Gäller Smålands Fotbollförbund och Svenska Fotbollförbundet | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
+{% include "../.gitbook/includes/delegation-foreningskommitten.md" %}
+
 
 ### Tävlingskommittén
 
-| Nr  | Ärende                                                                                               | Beslutar                 | Gräns                                                                                                    | Återrapportering                         | Grund                                                           |
-| --- | ---------------------------------------------------------------------------------------------------- | ------------------------ | -------------------------------------------------------------------------------------------------------- | ---------------------------------------- | --------------------------------------------------------------- |
-| UT1 | Föreslå nominering till årets dam- och herrspelare                                                   | Kommittén (föreslår)     | Genomförs i samarbete med Sportjournalisternas Klubb Småland. Gäller Smålands Fotbollförbunds utmärkelse | Förslaget lämnas till distriktsstyrelsen | Stadgarna 4 kap. 3 §                                            |
-| T1  | Besluta om avbrutna matcher på grund av yttre omständigheter, till exempel skador, mörker eller regn | Kommittén                | Ej angiven                                                                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §                                            |
-| T2  | Ge dispens från bestämmelsen om tekniskt område                                                      | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T3  | Ge dispens från planstorlek                                                                          | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T4  | Ge dispens för eventuella extra överåriga spelare                                                    | Personal                 | Utöver de generella bestämmelser som representantskapet har beslutat                                     | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T5  | Fastställa resultat i ospelad match                                                                  | Kommittén                | Ej angiven                                                                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §                                            |
-| T6  | Fastställa serieindelning                                                                            | Kommittén                | Avvikelser från, eller sådant som inte har beslutats av, representantskapet                              | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §                                            |
-| T7  | Fastställa serietabeller                                                                             | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T8  | Fastställa spelordning                                                                               | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T9  | Besluta om tävlingsnamn på lag, lag med gemensamt tävlingsnamn och kombinerade lag                   | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T10 | Besluta om matchändringar på grund av deltagande i distriktslag och önskemål från föreningar         | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T11 | Besluta om nya speldagar, för en enskild match eller en hel omgång                                   | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T12 | Besluta om omspel av match                                                                           | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T13 | Besluta om permanent spelförbud på anläggning                                                        | Kommittén                | Beslutas i samråd med anläggningskommittén                                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §                                            |
-| T14 | Besluta om spel i annat distrikt, utlåning av amatör med dubbel bosättning och cuplån                | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T15 | Tillsätta matchdelegat                                                                               | Kommittén, distriktschef | Ej angiven                                                                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §. Distriktschefen: Styrelsebeslut, § saknas |
-| T16 | Utesluta lag                                                                                         | Kommittén                | Ej angiven                                                                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §                                            |
-| T17 | Besluta om vakanstillsättning                                                                        | Kommittén                | Ej angiven                                                                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §                                            |
-| T18 | Besluta om WO-matcher                                                                                | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T19 | Besluta om övertagande av serieplats                                                                 | Kommittén                | Ej angiven                                                                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §                                            |
-| T20 | Besluta för lag som vill använda en annan spelform än tävlingens ordinarie                           | Kommittén                | Ej angiven                                                                                               | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §                                            |
-| T21 | Besluta om cupsanktioner                                                                             | Personal                 | Ej angiven                                                                                               | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
-| T22 | Besluta i alla tävlingsfrågor som rör division 2 damer, som är gemensam för Götaland                 | Personal                 | Distriktsstyrelsen är besvärsinstans                                                                     | Enligt avsnitt 6                         | Styrelsebeslut, § saknas                                        |
+{% include "../.gitbook/includes/delegation-tavlingskommitten.md" %}
+
 
 ### Utvecklingskommittén
 
-| Nr  | Ärende                                                                       | Beslutar             | Gräns                                      | Återrapportering                         | Grund                    |
-| --- | ---------------------------------------------------------------------------- | -------------------- | ------------------------------------------ | ---------------------------------------- | ------------------------ |
-| UU1 | Föreslå nominering till årets ledare                                         | Kommittén (föreslår) | Gäller Smålands Fotbollförbunds utmärkelse | Förslaget lämnas till distriktsstyrelsen | Stadgarna 4 kap. 3 §     |
-| U1  | Tillsätta distriktsförbundskaptener                                          | Kommittén            | Tvåårskontrakt                             | Enligt avsnitt 6                         | Stadgarna 4 kap. 3 §     |
-| U2  | Upprätta och samarbeta med förening om Fotbollsutvecklare i Förening (FU-IF) | Personal             | Ettårskontrakt                             | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
-| U3  | Tillsätta utbildare till handledarutbildning inom tränarutbildning           | Personal             | Ej angiven                                 | Enligt avsnitt 6                         | Styrelsebeslut, § saknas |
+{% include "../.gitbook/includes/delegation-utvecklingskommitten.md" %}
+
+
+### Presidiet
+
+{% include "../.gitbook/includes/delegation-presidiet.md" %}
+
+
+### Utmärkelseutskottet
+
+Utmärkelseutskottet har ingen delegerad beslutanderätt. Utskottet är jury och lämnar förslag. Distriktsstyrelsen beslutar om distriktets utmärkelser och om distriktets förslag till Svenska Fotbollförbundet. Årsmötet beslutar om hedersutnämnanden.
+
 
 ### Bankfullmakt och betalningar
 
@@ -162,7 +152,7 @@ Distriktsstyrelsen beslutar om delegationsordningen och om ändringar i den. Den
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap.](../stadgar/stadgar-for-smalands-fotbollforbund.md)
 * **Konkretiseras av:** [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md), [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md), [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md), [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md), [Instruktion för samordnare i domarkommittén](../instruktioner/instruktion-for-samordnare-i-domarkommitten.md)
-* **Hör ihop med:** [Arbetsordning för anläggningskommittén](../arbetsordningar/arbetsordning-for-anlaggningskommitten.md), [Arbetsordning för domarkommittén](../arbetsordningar/arbetsordning-for-domarkommitten.md), [Arbetsordning för föreningskommittén](../arbetsordningar/arbetsordning-for-foreningskommitten.md), [Arbetsordning för tävlingskommittén](../arbetsordningar/arbetsordning-for-tavlingskommitten.md), [Arbetsordning för utvecklingskommittén](../arbetsordningar/arbetsordning-for-utvecklingskommitten.md)
+* **Hör ihop med:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md), [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md), [Policy för finansiella placeringar](../policyer/policy-for-finansiella-placeringar.md), [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md), [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Arbetsordning för anläggningskommittén](../arbetsordningar/arbetsordning-for-anlaggningskommitten.md), [Arbetsordning för domarkommittén](../arbetsordningar/arbetsordning-for-domarkommitten.md), [Arbetsordning för föreningskommittén](../arbetsordningar/arbetsordning-for-foreningskommitten.md), [Arbetsordning för tävlingskommittén](../arbetsordningar/arbetsordning-for-tavlingskommitten.md), [Arbetsordning för utvecklingskommittén](../arbetsordningar/arbetsordning-for-utvecklingskommitten.md)
 * **Ersätter:** Delegationsdelen i arbets- och delegationsordningarna för de fem kommittéerna samt Attesteringsordning (Word-dokument)
 * **Förklaras i styrmodellen:** [Delegation](https://styrning.smaland.football/ledning/delegation), [Intern kontroll och attest](https://styrning.smaland.football/ledning/intern-kontroll-och-attest), [Ansvarsmatris](https://styrning.smaland.football/organisation/ansvarsmatris)
 

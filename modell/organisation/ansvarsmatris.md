@@ -57,7 +57,7 @@ Vem bör bereda, besluta, verkställa, följa upp och granska?
 
 {% step %}
 **Kontrollera mandatet**\
-Finns stöd i stadgar, beslut, delegation, arbetsordning eller instruktion?
+Finns stöd i stadgar, beslut eller delegationsordningen?
 {% endstep %}
 
 {% step %}
@@ -79,9 +79,9 @@ Om matrisen inte räcker ska frågan lyftas till rätt ansvarig nivå.
 | Delegationsordningar                  | Distriktsstyrelsen, distriktschef, kansli             | Distriktsstyrelsen                                                        | Berörda delegater        | Distriktsstyrelsen                                           | Revision och lekmannarevision           |
 | Policyer                              | Distriktsstyrelsen, distriktschef, berörd funktion    | Distriktsstyrelsen, om inte frågan kräver årsmöte                         | Distriktschef och kansli | Distriktsstyrelsen                                           | Lekmannarevision                        |
 | Instruktioner                         | Distriktsstyrelsen, distriktschef, berörd funktion    | Distriktsstyrelsen eller distriktschef inom mandat                        | Berörd funktion          | Beslutande nivå                                              | Lekmannarevision vid behov              |
-| Tävlingsregler                        | Tävlingskommitté, kansli, distriktsstyrelse           | Representantskap inom sitt mandat                                         | Kansli                   | Distriktsstyrelsen och representantskap inom respektive roll | Revision eller annan behörig granskning |
-| Seriesammansättning senior            | Tävlingskommitté och kansli                           | Representantskap inom sitt mandat                                         | Kansli                   | Distriktsstyrelsen och representantskap inom respektive roll | Behörig granskning enligt regelverk     |
-| Löpande tävlingsärenden               | Tävlingskommitté och kansli                           | Enligt delegation och tävlingsregler                                      | Kansli                   | Tävlingskommitté och distriktsstyrelse inom respektive roll  | Behörig granskning enligt regelverk     |
+| Tävlingsregler                        | Ansvarig kommitté, kansli, distriktsstyrelse          | Representantskap inom sitt mandat                                         | Kansli                   | Distriktsstyrelsen och representantskap inom respektive roll | Revision eller annan behörig granskning |
+| Seriesammansättning senior            | Ansvarig kommitté och kansli                          | Representantskap inom sitt mandat                                         | Kansli                   | Distriktsstyrelsen och representantskap inom respektive roll | Behörig granskning enligt regelverk     |
+| Löpande tävlingsärenden               | Ansvarig kommitté och kansli                           | Enligt delegation och tävlingsregler                                      | Kansli                   | Tävlingskommitté och distriktsstyrelse inom respektive roll  | Behörig granskning enligt regelverk     |
 | Domarfrågor                           | Berörd kommitté och kansli                            | Enligt delegation                                                         | Kansli                   | Berörd kommitté och distriktsstyrelse                        | Lekmannarevision vid behov              |
 | Utbildning och spelarutveckling       | Berörd kommitté och kansli                            | Enligt delegation och beslutad plan                                       | Kansli                   | Berörd kommitté och distriktsstyrelse                        | Lekmannarevision vid behov              |
 | Föreningsstöd och föreningsutveckling | Berörd kommitté och kansli                            | Enligt delegation och beslutad plan                                       | Kansli                   | Berörd kommitté och distriktsstyrelse                        | Lekmannarevision vid behov              |

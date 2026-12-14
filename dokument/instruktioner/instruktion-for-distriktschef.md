@@ -1,3 +1,30 @@
+---
+description: >-
+  Distriktschefens uppdrag, ansvar, mandat och samverkan.
+layout:
+  width: default
+  cover:
+    visible: false
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Instruktion för distriktschef
 
 Den här instruktionen beskriver vad som förväntas av dig som är distriktschef i Smålands Fotbollförbund.
@@ -18,6 +45,7 @@ Din närmaste chef är distriktsordföranden och distriktsstyrelsen. Du leder ka
 * Du ser till att bokslutet upprättas, i samarbete med ekonomiskt ansvarig tjänsteperson.
 * Du ser till att mål formuleras för varje delverksamhet och ses över regelbundet. Du ser också till att kommittéordförande och handläggare verkar i enlighet med målen.
 * Du leder och fördelar kansliets arbete.
+* Du arbetsleder hanteringen av bidrags- och projektärenden enligt [Policy för bidragsstöd](../policyer/policy-for-bidragsstod.md). Du bereder ansökningar, tar fram projektplan när presidiet har godkänt ett projekt och ser till att presidiet fastställer den. Du följer upp och dokumenterar löpande, förbereder ekonomisk rapportering till presidiet och distriktsstyrelsen, ser till att bidragen används för beviljat ändamål och att slutrapporter lämnas i tid till bidragsgivaren.
 * Du har det övergripande ansvaret för arbetsmiljön på kansliet.
 * Du har personalansvar för anställd personal. Det innebär särskilt medarbetarsamtal och lönesamtal.
 * Du ansvarar för lönerevisioner, MBL och övriga avtalsfrågor som gäller personal.
@@ -29,19 +57,22 @@ Dina beslutsrättigheter står i [Delegationsordning för distriktsstyrelsen](..
 
 ## 5. Vad vi förväntar oss
 
-Underlag saknas.
+* Du ger distriktsstyrelsen ärliga och användbara underlag: hur det går, vad som skaver, vilka risker som finns och vad som behöver beslutas.
+* Du rapporterar väsentliga avvikelser, särskilt ekonomiska, när de upptäcks.
+* Du arbetar i enlighet med distriktets värdegrund och styrmodell.
 
 ## 6. Det här gör du inte
 
-Underlag saknas.
+* Du beslutar inte i frågor som årsmötet, representantskapet eller distriktsstyrelsen ska avgöra.
+* Du tar inte emot uppdrag från enskilda förtroendevalda vid sidan av distriktsstyrelsens beslut.
 
 ## 7. Samverkan och rapportering
 
-Du samarbetar med ekonomiskt ansvarig tjänsteperson, handläggande tjänstepersoner och kommittéordförandena. Du är föredragande inför distriktsstyrelsen. Underlag saknas för hur ofta och i vilken form du rapporterar.
+Du samarbetar med ekonomiskt ansvarig tjänsteperson, handläggande tjänstepersoner och kommittéordförandena. Du är föredragande inför distriktsstyrelsen. Du rapporterar vid varje styrelsesammanträde. Ekonomin följs upp per sista april, sista juli och sista oktober. Du har löpande avstämning med distriktsordföranden och presidiet enligt [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md).
 
 ## 8. Stöd och villkor
 
-Dina anställningsvillkor och din lön står i ditt anställningsavtal, inte här. Underlag saknas för annat stöd.
+Dina anställningsvillkor och din lön står i ditt anställningsavtal, inte här. Du har ett utvecklings- och lönesamtal med distriktsordföranden varje år.
 
 ## 9. Hör ihop med
 

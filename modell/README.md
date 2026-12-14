@@ -38,7 +38,7 @@ Den hjälper [distriktsstyrelsen](ledning/distriktsstyrelse.md), [kommittéer](u
 
 **Modellen fungerar som en karta, inte en handbok.** Börja där frågan hör hemma och gå vidare via länkarna. För att förstå om något väger tyngre än annat gå till [normordningen](grund/normordning.md) eftersom varje del av modellen har ett eget uppdrag. Läs inte in mer än sidan säger utan gå tillbaka till rätt kärnkälla om något är oklart.
 
-Modellen ska därför inte ersätta omdöme, dialog eller ledarskap utan ge ramarna så att det används på rätt nivå, i rätt fråga och med rätt ansvar. De konkreta beskrivningarna om hur detta appliceras finns i [dokumentarkivet](https://app.gitbook.com/o/TR51rgBV2VcNfsavrrCR/s/ENOAH9wAe9WidINWNBqc/) och skillnaden beskrivs i [dokumentarkitekturen](styrande-dokument/arkitektur.md).
+Modellen ska därför inte ersätta omdöme, dialog eller ledarskap utan ge ramarna så att det används på rätt nivå, i rätt fråga och med rätt ansvar. De konkreta beskrivningarna om hur detta appliceras finns i [dokumentarkivet](https://styrning.smaland.football/dokument) och skillnaden beskrivs i [dokumentarkitekturen](styrande-dokument/arkitektur.md).
 
 
 

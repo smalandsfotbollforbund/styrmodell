@@ -51,7 +51,7 @@ Men praktisk nytta skapar inte mandat i sig. Presidiets mandat måste komma frå
 
 ## Gränsen går vid styrelsens mandat
 
-Presidiet ska inte vara ett extra styrelsemöte, en operativ ledningsgrupp eller en informell beslutsväg. Frågor som ska avgöras av distriktsstyrelsen ska inte flyttas till presidiet för att det går snabbare.
+Presidiet ska inte vara ett extra styrelsesammanträde, en operativ ledningsgrupp eller en informell beslutsväg. Frågor som ska avgöras av distriktsstyrelsen ska inte flyttas till presidiet för att det går snabbare.
 
 Om presidiet får delegation ska den hanteras enligt principerna i [delegation](delegation.md) och den konkreta delegationsordningen i [dokumentarkivet](https://styrning.smaland.football/dokument).
 

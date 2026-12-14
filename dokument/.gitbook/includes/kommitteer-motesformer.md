@@ -2,12 +2,6 @@
 title: kommitteer-motesformer
 ---
 
-Kommittén sammanträder enligt sammanträdesplan eller när ordföranden anser att det behövs.
+Kommittén sammanträder enligt sin sammanträdesplan och när ordföranden anser att det behövs. Sammanträdena hålls så långt det går nära verksamheten, ute hos medlemsföreningarna.
 
-Kallelsen är skriftlig och skickas senast två veckor före sammanträdet. Ordföranden ansvarar för att kallelsen utfärdas. Kallelsen anger tid och plats och innehåller underlag för de ärenden som ska behandlas.
-
-Sammanträden ska så långt det går hållas nära verksamheten, ute hos medlemsföreningarna. Kommittén får sammanträda digitalt om det finns skäl.
-
-Ledamöterna har yttrande-, förslags- och rösträtt vid sammanträdet. Adjungerade har yttrande- och förslagsrätt, men inte rösträtt.
-
-Kommittén får bestämma att andra personer ska ha rätt att närvara vid sammanträdet. De har inte förslags- eller rösträtt. De har yttranderätt vid den punkt de är adjungerade till.
+Kallelse, deltagare, numrering och digitala sammanträden följer [Arbetsordning för sammanträden](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-sammantraden).

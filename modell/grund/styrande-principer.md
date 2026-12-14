@@ -32,7 +32,7 @@ layout:
 
 # Styrande principer
 
-Styrande principer hjälper distriktet att använda styrmodellen klokt när en fråga inte är självklar. De ska inte ersätta [normordningen](normordning.md), [dokumentarkitekturen](../styrande-dokument/arkitektur.md), [ansvarsmatrisen](../organisation/ansvarsmatris.md) eller beslutade [dokument](https://app.gitbook.com/o/TR51rgBV2VcNfsavrrCR/s/ENOAH9wAe9WidINWNBqc/). De ska hjälpa att hitta rätt kärnkälla.
+Styrande principer hjälper distriktet att använda styrmodellen klokt när en fråga inte är självklar. De ska inte ersätta [normordningen](normordning.md), [dokumentarkitekturen](../styrande-dokument/arkitektur.md), [ansvarsmatrisen](../organisation/ansvarsmatris.md) eller beslutade [dokument](https://styrning.smaland.football/dokument). De ska hjälpa att hitta rätt kärnkälla.
 
 {% hint style="info" %}
 Om dokument eller beslut pekar åt olika håll gäller [normordningen](normordning.md). Om frågan gäller dokumenttyp eller dokumentarkiv används [dokumentarkitekturen](../styrande-dokument/arkitektur.md). Om frågan gäller ansvar i en viss frågetyp används [ansvarsmatrisen](../organisation/ansvarsmatris.md).
@@ -96,7 +96,7 @@ Ansvarstyperna definieras i [begreppslistan](../readme/begreppslista.md), medan 
 
 <summary><strong>Gråzoner ska redas ut, inte vänjas in</strong></summary>
 
-Återkommande gråzoner ska inte lösas informellt. De ska prövas mot rätt sida i styrmodellen och därefter, vid behov, tydliggöras i uppdrag, [arbetsordning](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/arbetsordningar), [delegation](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/delegationsordningar), [instruktion](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/instruktioner), [process](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/processbeskrivningar) eller beslut på rätt nivå.
+Återkommande gråzoner ska inte lösas informellt. De ska prövas mot rätt sida i styrmodellen och därefter, vid behov, tydliggöras i uppdrag, [arbetsordning](https://styrning.smaland.football/dokument/arbetsordningar), [delegation](https://styrning.smaland.football/dokument/delegationsordningar), [instruktion](https://styrning.smaland.football/dokument/instruktioner), [process](https://styrning.smaland.football/dokument/processbeskrivningar) eller beslut på rätt nivå.
 
 </details>
 
@@ -106,7 +106,7 @@ Ansvarstyperna definieras i [begreppslistan](../readme/begreppslista.md), medan 
 
 <summary><strong>Dokumentation ska räcka för ansvar</strong></summary>
 
-Principerna för dokumentation, protokoll och spårbarhet finns i [dokumentation och protokoll](../arbetssatt/dokumentation-och-protokoll.md). Dokumenttyper, metadata, versioner och förvaltning finns i [dokumentarkitekturen](../styrande-dokument/arkitektur.md).
+Principerna för dokumentation, protokoll och spårbarhet finns i [dokumentation och protokoll](../arbetssatt/dokumentation-och-protokoll.md). Dokumenttyper, versioner och förvaltning finns i [dokumentarkitekturen](../styrande-dokument/arkitektur.md).
 
 </details>
 

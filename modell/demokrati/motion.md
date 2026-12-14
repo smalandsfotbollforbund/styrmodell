@@ -34,13 +34,13 @@ layout:
 
 Motioner är ett viktigt verktyg i en [folkrörelse](../grund/folkrorelse.md) eftersom initiativ inte bara ska komma uppifrån eller från den löpande organisationen. En motion är ett uttryck för att en förening anser att en fråga är tillräckligt viktig för att föreningarna gemensamt ska ta ställning.
 
-Exakta tidsgränser, formkrav och behörigheter följer av stadgarna för såväl årsmöte ([motion](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund#id-5-motioner)) som representantskap (kallas för [skrivelse](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund#id-3-sammantraden), men har samma funktion som motion).
+Exakta tidsgränser, formkrav och behörigheter följer av stadgarna för såväl årsmöte ([motion](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-5-motioner)) som representantskap (kallas för [skrivelse](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-3-sammantraden), men har samma funktion som motion).
 
 <figure><img src="../.gitbook/assets/diagram-motion.svg" alt="Från inlämnad motion till beslut i fyra steg"><figcaption></figcaption></figure>
 
 ## Vad är en motion?
 
-En motion är ett skriftligt förslag från en förening (eller annan behörig part enligt [stadgarna](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund)) som riktas till ett demokratiskt organ, [årsmötet](arsmote.md) eller [representantskapet](representantskap.md), för beslut. Det är inte ett klagomål, en fråga till [distriktsstyrelsen](../ledning/distriktsstyrelse.md) eller ett önskemål om förändring. Det är ett konkret förslag: _att Smålands Fotbollförbund beslutar att…_
+En motion är ett skriftligt förslag från en förening (eller annan behörig part enligt [stadgarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund)) som riktas till ett demokratiskt organ, [årsmötet](arsmote.md) eller [representantskapet](representantskap.md), för beslut. Det är inte ett klagomål, en fråga till [distriktsstyrelsen](../ledning/distriktsstyrelse.md) eller ett önskemål om förändring. Det är ett konkret förslag: _att Smålands Fotbollförbund beslutar att…_
 
 En motion ska innehålla:
 
@@ -52,7 +52,7 @@ Det behöver inte vara ett juridiskt dokument. Det behöver vara tillräckligt t
 
 ## Från inlämnad motion till beslut
 
-1. **Föreningen lämnar motionen** i enlighet med de tidsfrister och formkrav som framgår av [stadgarna](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund). En motion som lämnas för sent kan normalt inte behandlas.
+1. **Föreningen lämnar motionen** i enlighet med de tidsfrister och formkrav som framgår av [stadgarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund). En motion som lämnas för sent kan normalt inte behandlas.
 2. **Distriktsstyrelsen bereder motionen.** Det innebär att distriktsstyrelsen analyserar förslaget, bedömer konsekvenser och lämnar ett eget yttrande med rekommendation till mötet. Beredningen ska hjälpa föreningarna att förstå vad de tar ställning till, inte avgöra frågan å deras vägnar.
 3. **Motionen presenteras på mötet** tillsammans med distriktsstyrelsens yttrande. Motionären har rätt att presentera och försvara sin motion.
 4. **Föreningarna beslutar genom omröstning.** Mötet kan bifalla motionen, avslå den, bifalla den delvis eller överlämna frågan till distriktsstyrelsen för vidare beredning.

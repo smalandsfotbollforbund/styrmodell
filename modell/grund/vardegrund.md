@@ -38,13 +38,13 @@ Det räcker inte att värdegrunden syns i kommunikation eller utbildningsmateria
 
 ### Idrottens gemensamma värdegrund
 
-Riksidrottsförbundet beskriver [idrottsrörelsens värdegrund](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/externa-dokument/externa-dokument#idrotten-vill-idrottsrorelsens-ideprogram) genom fyra delar. Tillsammans beskriver de svensk idrotts grundlägande idé om att ge människor möjlighet att delta, växa, påverka, känna tillhörighet och möta varandra på schyssta villkor.
+Riksidrottsförbundet beskriver [idrottsrörelsens värdegrund](https://styrning.smaland.football/dokument/externa-dokument/externa-dokument#idrotten-vill-idrottsrorelsens-ideprogram) genom fyra delar. Tillsammans beskriver de svensk idrotts grundlägande idé om att ge människor möjlighet att delta, växa, påverka, känna tillhörighet och möta varandra på schyssta villkor.
 
 {% include "../.gitbook/includes/idrottens-karnvarden.md" %}
 
 ### Fotbollens värdegrund förstärker idrottens
 
-Fotbollen har sin egen tillämpning av idrottens värdegrund som uttrycks genom [Fotbollens spela, lek och lär](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/externa-dokument/externa-dokument). Där betonas fem riktlinjer om fotboll för alla, barns och ungdomars villkor, fokus på glädje, ansträngning och lärande, hållbart idrottande och fair play.
+Fotbollen har sin egen tillämpning av idrottens värdegrund som uttrycks genom [Fotbollens spela, lek och lär](https://styrning.smaland.football/dokument/externa-dokument/externa-dokument). Där betonas fem riktlinjer om fotboll för alla, barns och ungdomars villkor, fokus på glädje, ansträngning och lärande, hållbart idrottande och fair play.
 
 Det är fotbollens sätt att säga att spelet ska vara öppet nog för många, tryggt nog för barn och unga, utmanande nog för utveckling och schysst nog för att människor ska vilja vara kvar.
 
@@ -67,7 +67,7 @@ Hållbarhetsperspektivet är inte ett separat program. Det är en del av hur SmF
 
 En stor del av fotbollen berör barn och unga, därför är det extra viktigt att värdegrunden appliceras. De ska möta en fotboll där deras bästa beaktas, där de får möjlighet att komma till tals och där verksamheten är trygg, utvecklande och inkluderande. Det gäller inte bara i föreningarnas vardag, utan också i distriktets beslut, utbildningar, tävlingsformer och uppföljning.
 
-När frågor rör barn och unga ska värdegrund, barnrättperspektiv och tillämpliga regler prövas och hållas ihop extra. Från och med 1 januari 2020 är UNICEF[^1]:s barnkonvention [lag i Sverige](#user-content-fn-2)[^2] och det står i Riksidrottsförbundets stadgar att all idrott för barn ska utgå från just [barnkonventionen](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/externa-dokument/externa-dokument#unicef-barnkonventionen).
+När frågor rör barn och unga ska värdegrund, barnrättperspektiv och tillämpliga regler prövas och hållas ihop extra. Från och med 1 januari 2020 är UNICEF[^1]:s barnkonvention [lag i Sverige](#user-content-fn-2)[^2] och det står i Riksidrottsförbundets stadgar att all idrott för barn ska utgå från just [barnkonventionen](https://styrning.smaland.football/dokument/externa-dokument/externa-dokument#unicef-barnkonventionen).
 {% endhint %}
 
 ## När värdegrunden prövas
@@ -76,7 +76,7 @@ Värdegrunden blir särskilt viktig när något skaver. Det kan handla om oschys
 
 Alla sådana frågor ska inte hanteras på samma sätt. Vissa hör hemma i disciplinära processer. Andra kräver föreningsstöd, utbildning, dialog, arbetsmiljöarbete, trygghetsarbete eller intern uppföljning.
 
-När vägen är oklar ska frågan prövas mot [normordningen](normordning.md), [de styrande principerna](styrande-principer.md) och berörda [dokument](https://app.gitbook.com/o/TR51rgBV2VcNfsavrrCR/s/ENOAH9wAe9WidINWNBqc/) som är gällande.
+När vägen är oklar ska frågan prövas mot [normordningen](normordning.md), [de styrande principerna](styrande-principer.md) och berörda [dokument](https://styrning.smaland.football/dokument) som är gällande.
 
 [^1]: Förenta nationernas organ för barns grundläggande rättigheter, hälsa utbildning och trygghet
 

@@ -44,7 +44,7 @@ Kommittéerna verkar på den taktiska nivån i [styrarkitekturen](../organisatio
 
 En kommitté finns för att ett område behöver mer än löpande administration. Det kan krävas erfarenhet från föreningar, domare, ledare, tävling, utbildning eller andra delar av fotbollen.
 
-Men sakkunskap är inte samma sak som fritt mandat. Kommitténs arbete behöver vila på ett beslutat uppdrag, tydliga ramar och återrapportering till distriktsstyrelsen.
+Men sakkunskap är inte samma sak som fritt mandat. Kommitténs arbete behöver vila på ett beslutat uppdrag, tydliga ramar och återrapportering till distriktsstyrelsen. Varje kommitté har därför en kontaktperson i styrelsen, som håller ihop dialogen åt båda hållen.
 
 ## Vad kommittén tillför
 

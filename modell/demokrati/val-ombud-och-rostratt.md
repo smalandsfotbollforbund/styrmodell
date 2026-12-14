@@ -35,13 +35,13 @@ layout:
 
 Föreningarnas inflytande behöver vara både tydligt och möjligt att använda. Därför är val, ombud och rösträtt inte bara mötesteknik. Det är grunder för den demokratiska styrningen.
 
-Exakta regler om röstlängd, valbarhet, omröstning och valförfarande finns i [stadgarna](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar) och i andra gällande [dokument](https://app.gitbook.com/o/TR51rgBV2VcNfsavrrCR/s/ENOAH9wAe9WidINWNBqc/). Här beskrivs hur delarna ska förstås i styrmodellen.
+Exakta regler om röstlängd, valbarhet, omröstning och valförfarande finns i [stadgarna](https://styrning.smaland.football/dokument/stadgar) och i andra gällande [dokument](https://styrning.smaland.football/dokument). Här beskrivs hur delarna ska förstås i styrmodellen.
 
 ## Rösträtten tillhör föreningen
 
 Rösträtten är inte personlig, den tillhör föreningen. Det innebär att det alltid ska vara klart vilken förening som röstar, inte vem som råkar hålla i röstsedeln (kallas för [ombud](val-ombud-och-rostratt.md#ombudet-bar-foreningens-rost)).
 
-Rösträtten förutsätter normalt att föreningen uppfyller de krav som [stadgarna](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund#id-3-rostratt) ställer. Om en förenings rösträtt är oklar eller ifrågasatt avgörs det enligt stadgarnas ordning, innan mötet om möjligt.
+Rösträtten förutsätter normalt att föreningen uppfyller de krav som [stadgarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-3-rostratt) ställer. Om en förenings rösträtt är oklar eller ifrågasatt avgörs det enligt stadgarnas ordning, innan mötet om möjligt.
 
 Röstlängden, förteckningen över vilka föreningar som har rösträtt och hur många röster varje förening har, ska vara tillgänglig inför mötet. Det är ett grundläggande krav för att ett möte ska kunna genomföras med [demokratisk legitimitet](demokratisk-legitimitet-och-medlemsinflytande.md).
 
@@ -53,7 +53,7 @@ Det innebär i praktiken: ombudet talar för föreningen, röstar för förening
 
 Ett tydligt ombudsförfarande skyddar både föreningen och mötet. Det ska gå att fastställa vem som företräder vem innan beslut fattas. Frågor om ombuds behörighet avgörs enligt stadgarna och normalt av mötesordföranden i samråd med röstlängden.
 
-Skillnaden mellan [årsmöte](arsmote.md) och [representantskap](representantskap.md): reglerna för ombud är i grunden desamma, men antalet ombud per förening och övriga formkrav kan skilja sig åt. Kontrollera kallelsen och [stadgarna](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund) för det aktuella mötet.
+Skillnaden mellan [årsmöte](arsmote.md) och [representantskap](representantskap.md): reglerna för ombud är i grunden desamma, men antalet ombud per förening och övriga formkrav kan skilja sig åt. Kontrollera kallelsen och [stadgarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund) för det aktuella mötet.
 
 ## Val är ett förtroende med konsekvenser
 
@@ -65,6 +65,6 @@ En god valprocess har tre egenskaper: den är tillräckligt öppen för att för
 
 **Att ta ställning.** Föreningarna bör bilda sig en uppfattning om kandidaterna innan mötet. Valberedningens presentation av kandidater är ett stöd för det, inte ett facit. En aktiv valprocess förutsätter att ombuden är förberedda.
 
-**Valbarhet.** Den som väljs ska uppfylla valbarhetskraven i [stadgarna](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund#id-7-valbarhet). Men valbarhet är ett golv, inte ett tak. Distriktets styrförmåga påverkas av om de som väljs förstår uppdraget, har kapacitet att bära det och kan bidra till förtroende för distriktets styrning.
+**Valbarhet.** Den som väljs ska uppfylla valbarhetskraven i [stadgarna](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-7-valbarhet). Men valbarhet är ett golv, inte ett tak. Distriktets styrförmåga påverkas av om de som väljs förstår uppdraget, har kapacitet att bära det och kan bidra till förtroende för distriktets styrning.
 
 Valberedningens uppdrag och arbetsprocess beskrivs under [valberedning](../granskande/valberedning.md).

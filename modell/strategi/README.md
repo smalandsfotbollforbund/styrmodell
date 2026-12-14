@@ -71,7 +71,7 @@ Det är inte en aktivitetslista eller kommunikationskampanj, utan har till syfte
 
 Det operativa uppdraget är det distriktet är satt att göra: administrera, utveckla och främja fotbollen, futsalen och beach soccer i Småland, stötta föreningarna, genomföra tävlingsverksamhet, utbilda ledare och domare och fungera som länken mellan Svenska Fotbollförbundet och de föreningarna som har sitt hemsökte inom distriktets geografiska gränser.
 
-Uppdraget är inte fritt definierat; det följer av [stadgar](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund#id-1-uppgift), Svenska Fotbollförbundets uppdrag till distriktet och de förväntningar som föreningarna har rätt att ställa. Vad det innebär i praktiken beskrivs i [verksamhetsområden och basuppgifter](verksamhetsomraden-och-basuppgifter.md).
+Uppdraget är inte fritt definierat; det följer av [stadgar](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-1-uppgift), Svenska Fotbollförbundets uppdrag till distriktet och de förväntningar som föreningarna har rätt att ställa. Vad det innebär i praktiken beskrivs i [verksamhetsområden och basuppgifter](verksamhetsomraden-och-basuppgifter.md).
 
 [Ansvarsmatrisen](../organisation/ansvarsmatris.md) samlar en samlad bild av vem som ansvarar för vad i det löpande arbetet; ett praktiskt verktyg för att undvika oklarheter i vardagen.
 

@@ -217,21 +217,14 @@ Alla praktiska dokument passar inte perfekt in i huvudtyperna. Dokumentarkivet k
 Om en rutin, mall eller checklista börjar avgöra mandat, ansvar eller beslut ska den inte ligga kvar som enkelt stödmaterial. Då behöver dokumenttypen prövas.
 {% endhint %}
 
-## Metadata gör dokumentet begripligt direkt
+## Varje dokument visar var det hör hemma
 
-Varje dokument i dokumentarkivet bör ha en kort metadata-ruta högst upp. Den ska visa vilken funktion dokumentet har och hur det hänger ihop med styrmodellen.
+Ett dokument börjar med titeln och en inledande mening om vad det är och för vem. Det avslutas med två fasta avsnitt:
 
-```md
-> **Dokumenttyp:** Arbetsordning  
-> **Beslutas av:** Distriktsstyrelsen  
-> **Förvaltas av:** Distriktschef eller utsedd dokumentägare  
-> **Gäller för:** Tävlingskommittén  
-> **Kopplar till styrmodellen:** Kommittéer, delegation, ansvar och roller  
-> **Senast beslutad:** YYYY-MM-DD  
-> **Senast reviderad:** YYYY-MM-DD  
-```
+* **Hör ihop med** samlar länkarna: vad dokumentet vilar på, vad som konkretiserar det, vad det hör ihop med och var det förklaras i styrmodellen.
+* **Beslutshistorik** visar vilket beslut som fastställde eller ändrade dokumentet, och när.
 
-Metadata ska göra det lätt att se om dokumentet är rätt typ, rätt beslutat och rätt placerat.
+Då går det att se direkt om dokumentet är rätt typ, rätt beslutat och rätt placerat. Hur varje dokumenttyp är uppbyggd står på typens egen sida i [dokumentarkivet](https://styrning.smaland.football/dokument).
 
 ## GitHub visar ändringen, beslutet måste ändå vara tydligt
 

@@ -33,13 +33,13 @@ layout:
 
 # Representantskap
 
-Det är med andra ord ett medlemsorgan med tyngd, men också med ett avgränsat uppdrag. Det ska inte blandas ihop med ett allmänt [extra årsmöte](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/stadgar/stadgar-for-smalands-fotbollforbund#id-8-extra-arsmote) eller ett forum för dialog.
+Det är med andra ord ett medlemsorgan med tyngd, men också med ett avgränsat uppdrag. Det ska inte blandas ihop med ett allmänt [extra årsmöte](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-8-extra-arsmote) eller ett forum för dialog.
 
 Representantskapet är lösningen på ett konkret problem: tävlingsfrågor kan inte vänta till nästa årsmöte utan att det blir en stor fördröjning av besluten. Seriesammansättning, tävlingsregler och liknande frågor behöver avgöras tidigare under året och de behöver avgöras av föreningarna, inte av [distriktsstyrelse](../ledning/distriktsstyrelse.md) eller [tävlingskommitté](../underliggande-organ/kommitteer.md) ensamma.
 
 Representantskapet är därför konstruerat som ett mini-årsmöte, men enbart för tävlingsområdet. Det är föreningarnas organ, inte distriktets sätt att informera föreningarna. Skillnaden är avgörande: föreningarna beslutar här, de tar inte bara del av beslut.
 
-Det är just tävlingsfrågorna som gör representantskapet viktigt. Serieindelning, [representationsbestämmelser](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/reglemente/representationsbestammelser) och [tävlingsbestämmelser](https://app.gitbook.com/s/ENOAH9wAe9WidINWNBqc/reglemente/tavlingsbestammelser) påverkar varje förening direkt; hur många lag som spelar i vilken serie, vilka regler som gäller, hur tävlingssystemet är uppbyggt. Det är frågor med konkreta konsekvenser för träning, ekonomi och planering i varje förening. Att föreningarna har ett direkt ord med i laget i sådana frågor är inte en formalitet utan en förutsättning för att tävlingssystemet ska ha legitimitet.
+Det är just tävlingsfrågorna som gör representantskapet viktigt. Serieindelning, [representationsbestämmelser](https://styrning.smaland.football/dokument/reglemente/representationsbestammelser) och [tävlingsbestämmelser](https://styrning.smaland.football/dokument/reglemente/tavlingsbestammelser) påverkar varje förening direkt; hur många lag som spelar i vilken serie, vilka regler som gäller, hur tävlingssystemet är uppbyggt. Det är frågor med konkreta konsekvenser för träning, ekonomi och planering i varje förening. Att föreningarna har ett direkt ord med i laget i sådana frågor är inte en formalitet utan en förutsättning för att tävlingssystemet ska ha legitimitet.
 
 ## Föreningarnas möjlighet att påverka
 
@@ -53,7 +53,7 @@ Representantskapet fungerar i mångt och mycket som [årsmötet](./) inom sitt o
 
 ## Gränsen mot distriktsstyrelsen
 
-[Tävlingskommittén](../underliggande-organ/kommitteer.md) är det organ, som på delegation av [distriktsstyrelsen](../ledning/distriktsstyrelse.md), bereder och lämnar förslag i tävlingsfrågor. Den bidrar med sakkunskap, analys och praktisk förståelse för tävlingsverksamheten.
+Den [kommitté](../underliggande-organ/kommitteer.md) som ansvarar för tävlingsfrågor är det organ som, på delegation av [distriktsstyrelsen](../ledning/distriktsstyrelse.md), bereder och lämnar förslag i tävlingsfrågor. Den bidrar med sakkunskap, analys och praktisk förståelse för tävlingsverksamheten.
 
 Men det är representantskapet som bär medlemsmandatet i de tävlingsfrågor som stadgarna lägger där. Distriktsstyrelsen och tävlingskommittén ska därför inte fatta beslut i frågor som hör till representantskapet, om inte annat uttryckligen framgår av gällande regelverk eller delegation.
 

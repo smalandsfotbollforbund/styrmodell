@@ -158,9 +158,14 @@ Självständigt organ valt av årsmötet för att pröva disciplinära ärenden 
 | **Kommittéordförande**                 | Person som leder en kommittés arbete inom kommitténs uppdrag och mandat.                                                            |
 | **Kommittéledamot**                    | Ledamot i en kommitté. Bidrar med sakkunskap, erfarenhet och ansvar inom kommitténs område.                                         |
 | **Ombud**                              | Person som företräder en förening vid demokratiskt möte och bär föreningens rösträtt.                                               |
-| **Adjungerad**                         | Person som deltar i ett möte utan att vara formellt vald ledamot. Har inte rösträtt om inte annat följer av beslut eller reglering. |
+| **Adjungerad**                         | Person som deltar i ett sammanträde utan att vara vald ledamot. Har inte rösträtt om inte annat följer av beslut eller reglering. |
 | **Firmatecknare**                      | Person eller personer som har rätt att underteckna avtal och handlingar för distriktets räkning enligt beslut.                      |
 | **Hedersordförande och hedersledamot** | Hedersbetygelser inom Smålands Fotbollförbund. De ger inte i sig beslutsmandat.                                                     |
+| **Vice kommittéordförande** | Ledamot som ersätter kommittéordföranden vid förhinder. Utses av distriktsstyrelsen. |
+| **Kommittésekreterare** | Person som dokumenterar en kommittés sammanträden. Utses av distriktschefen och är adjungerad. |
+| **Kontaktperson** | Ledamot i distriktsstyrelsen som är länken mellan styrelsen och en kommitté. |
+| **Föredragande** | Den som presenterar ett ärende och dess underlag vid ett sammanträde. |
+| **Handläggare** | Tjänsteperson på kansliet som bereder och administrerar ärenden inom ett område. |
 
 {% hint style="warning" %}
 En person kan bära flera roller i fotbollen. I styrningen behöver det ändå vara tydligt vilken roll personen agerar i för stunden.
@@ -242,7 +247,26 @@ Strukturer och arbetssätt som ska säkerställa ordning, spårbarhet, riskhante
 | **Proposition**                     | Förslag från distriktsstyrelsen till årsmöte eller annat demokratiskt organ.                                   |
 | **Röstlängd**                       | Förteckning över röstberättigade föreningar och deras rösttal.                                                 |
 | **Ansvarsfrihet**                   | Årsmötets beslut om huruvida distriktsstyrelsen ska beviljas ansvarsfrihet för den tid som granskningen avser. |
-| **Per capsulam**                    | Beslut som fattas utan ordinarie sammanträde. Ska dokumenteras och anmälas enligt gällande ordning.            |
+| **Per capsulam**                    | Beslut som fattas mellan sammanträden genom att ledamöterna tillfrågas skriftligen och svarar var för sig. Anmäls och förs in i protokollet vid nästa sammanträde. |
+| **Beslutanderätt** | Rätten att fatta beslut i en viss fråga. Följer av stadgar, beslut eller delegationsordning. |
+| **Beslutsmässig** | Ett sammanträde är beslutsmässigt när tillräckligt många ledamöter är närvarande enligt stadgar eller arbetsordning. |
+| **Konstituerande sammanträde** | Det första sammanträdet efter val, där organet fördelar uppdrag och fattar de beslut som behövs för att kunna arbeta. |
+| **Föredragningslista** | Listan över ärenden som ska behandlas vid ett sammanträde. Kallas också dagordning. Följer en fast ordning med nio punkter. |
+| **Gäst** | Person utanför organet som deltar vid vissa punkter, till exempel som föredragande. Har yttranderätt vid de punkterna. |
+| **Sammanträdesnummer** | Verksamhetsår och löpnummer, till exempel 2027-03. Konstituerande och extra sammanträden numreras inte utan anges med datum. |
+| **Extra sammanträde** | Sammanträde som läggs in utöver sammanträdesplanen. |
+| **Informationsärende** | Ärende där organet tar del av information utan att fatta beslut. |
+| **Diskussionsärende** | Ärende där organet bearbetar en fråga och ger riktning innan den är mogen för beslut. |
+| **Beslutsärende** | Ärende där organet tar ställning till ett berett beslutsförslag. |
+| **Justerare** | Den som jämte ordföranden justerar protokollet. Utses av ordföranden. |
+| **Bordläggning** | Beslut att skjuta upp ett ärende till ett senare sammanträde. |
+| **Reservation** | En ledamots markering i protokollet att hon eller han inte står bakom ett beslut. |
+| **Utslagsröst** | Ordförandens röst avgör vid lika röstetal, om inte annat följer av stadgarna. |
+| **Beslutsformat** | Sättet att skriva beslut i protokoll. Se avsnittet Protokollspråk. |
+| **Justering** | Granskning och godkännande av protokollet, som visar att det stämmer med det som beslutades. |
+| **Expediera** | Skicka ett beslut eller en handling till dem som berörs, så att beslutet kan verkställas. |
+| **Verkställa** | Genomföra ett fattat beslut. |
+| **Delegat** | Den som har fått beslutanderätt genom delegation. |
 | **Dialogmöte, forum eller rådslag** | Icke-beslutande mötesplatser för dialog, förankring eller kunskapsinhämtning.                                  |
 
 ## Dokumenttyper
@@ -267,6 +291,36 @@ Dokumenttyperna definieras samlat i [dokumentarkitekturen](../styrande-dokument/
 | **Förtjänsttecken**                    | Utmärkelse för långvariga insatser för fotbollen.                                                  |
 | **Årets profiler**                     | Årliga utmärkelser inom områden som spelare, ledare, domare, domartalang, förening och anläggning. |
 | **Hedersordförande och hedersledamot** | Smålands Fotbollförbunds högsta hedersbetygelser.                                                  |
+| **Nominering**                         | Förslag på en mottagare. Kan komma från föreningar, allmänheten, RF-SISU Småland eller kommittén själv. |
+| **Beredande kommitté**                 | Den kommitté som samlar in nomineringar i en kategori, tar fram egna och lämnar ett förslag.        |
+| **Jury**                               | Utmärkelseutskottets roll: att pröva förslagen och lämna ett samlat förslag till distriktsstyrelsen, som beslutar. |
+
+## Protokollspråk
+
+Orden används på samma sätt i alla protokoll. I protokollet markeras det organet eller en person gör med fetstil och understrykning. Reglerna står i [Arbetsordning för sammanträden](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-sammantraden).
+
+| Begrepp | Betydelse |
+| --- | --- |
+| **Beslutar** | Organet fattar ett formellt beslut. Används i beslutsärenden. |
+| **Beslutade per capsulam** | Organet fattade beslutet skriftligt före sammanträdet. Den enda formen i dåtid. |
+| **Noterar** | Organet tar del av något och lägger det till handlingarna, utan att ta ställning. |
+| **Diskuterar** | Organet bearbetar en fråga som inte är mogen för beslut. |
+| **Uppdrar** | Organet ger någon i uppgift att göra något, med tidpunkt. |
+| **Utser** | Ordföranden eller organet bestämmer vem som har en uppgift, till exempel justerare. |
+| **Förklarar** | Ordföranden öppnar eller avslutar sammanträdet. |
+| **Fastställer** | Organet beslutar att något gäller, till exempel en föredragningslista eller en budget. |
+| **Godkänner** | Organet beslutar att något stämmer, till exempel föregående protokoll. |
+| **Lägger till handlingarna** | Ärendet är behandlat och arkiveras utan vidare åtgärd. |
+| **Bifaller** | Organet säger ja till ett förslag. |
+| **Avslår** | Organet säger nej till ett förslag. |
+| **Återremitterar** | Organet skickar tillbaka ett ärende för mer beredning. |
+| **Yrkar** | En ledamot lägger ett eget förslag till beslut under sammanträdet. Förslaget kallas yrkande. |
+| **Reserverar sig** | En ledamot visar att hon eller han inte står bakom beslutet. |
+| **Anmäler jäv** | En ledamot meddelar att hon eller han inte deltar i ett ärende på grund av jäv. |
+| **Att-sats** | En del av ett beslut som börjar med *att* på en ny rad. Varje att-sats ska gå att verkställa. |
+| **Presens** | Nutid. Protokoll skrivs i presens, utom beslut per capsulam. |
+| **Beslutslogg** | Listan över uppdrag från tidigare sammanträden, i Hippoly. Gås igenom vid punkt 4. |
+| **Protokollbilaga** | Underlag som hör till protokollet men inte är offentligt. |
 
 ## Mötesbegrepp
 
@@ -276,7 +330,8 @@ Dokumenttyperna definieras samlat i [dokumentarkitekturen](../styrande-dokument/
 | **Extra årsmöte**                   | Extra demokratiskt möte enligt stadgarna                                                                                              |
 | **Representantskap**                | Medlemsorgan för särskilt angivna tävlingsfrågor                                                                                      |
 | **Extra representantskap**          | Extra möte med representantskapet enligt stadgarna                                                                                    |
-| **Sammanträde**                     | När distriktsstyrelsen, kommitté, disciplinnämnd, valberedning eller annat organ samlas för beredning, ställningstagande eller beslut |
+| **Möte** | De stora mötena, som årsmöte och representantskapsmöte, och forum där beslut inte fattas |
+| **Sammanträde** | När ledamöterna i ett organ, till exempel distriktsstyrelsen eller en kommitté, träder samman för att ta ställning och besluta |
 | **Dialogmöte, forum eller rådslag** | Icke-beslutande mötesplatser                                                                                                          |
 
 {% hint style="warning" %}

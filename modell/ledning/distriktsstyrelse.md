@@ -98,7 +98,7 @@ Distriktsstyrelsen kan tillsätta [arbetsutskott](../underliggande-organ/arbetsu
 
 ## Arbetsordningen gör styrelsearbetet praktiskt
 
-Den konkreta arbetsformen hör hemma i styrelsens arbetsordning och andra gällande dokument i [dokumentarkivet](https://styrning.smaland.football/dokument).
+Den konkreta arbetsformen står i stadgarna, i [Arbetsordning för sammanträden](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-sammantraden) och i [Delegationsordning för distriktsstyrelsen](https://styrning.smaland.football/dokument/delegationsordningar/delegationsordning-for-distriktsstyrelsen).
 
 Där bör det framgå hur sammanträden planeras, hur ärenden bereds, hur beslut dokumenteras, hur uppdrag följs upp och hur styrelsen utvärderar sitt eget arbete och distriktschefens uppdrag.
 
@@ -134,4 +134,4 @@ Distriktsstyrelsen beslutar inte om sina egna arvoden. Det är en grundläggande
 
 Distriktschefen och övrig personal är anställd personal vars villkor regleras av anställningsavtal och gällande kollektivavtal, inte av styrmodellen.
 
-Principerna för hur arvoden fastställs, revideras och redovisas finns i arvodespolicyn i [dokumentarkivet](https://styrning.smaland.football/dokument).
+Årsmötet beslutar om principerna för arvoden till styrelsens och disciplinnämndens ledamöter ([stadgarna 2 kap. 6 §](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-6-arenden-vid-arsmotet)). Valberedningen beslutar om fördelningen ([5 kap. 3 §](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-3-valberedningens-aligganden)).

@@ -76,7 +76,7 @@ Kommittéordföranden leder kommitténs arbete. Distriktschefen leder den person
 
 ## Instruktion och uppföljning gör rollen stadig
 
-Distriktschefens uppdrag bör vara skriftligt reglerat i instruktion eller motsvarande dokument i [dokumentarkivet](https://styrning.smaland.football/dokument).
+Distriktschefens uppdrag är skriftligt reglerat i [Instruktion för distriktschef](https://styrning.smaland.football/dokument/instruktioner/instruktion-for-distriktschef).
 
 Distriktsstyrelsen bör regelbundet följa upp uppdraget. Det ska göras sakligt och kopplas till beslutad riktning, ansvar, verksamhetens behov och de förväntningar som satts upp.
 

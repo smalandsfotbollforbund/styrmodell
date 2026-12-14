@@ -2,6 +2,28 @@
 description: >-
   Externa dokument är dokument som påverkar distriktet men som inte beslutas av
   Smålands Fotbollförbund.
+layout:
+  width: default
+  cover:
+    visible: false
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Externa dokument

@@ -43,7 +43,7 @@ Ett arbetsutskott är inte ett beslutsorgan. Det bereder frågor inför distrikt
 
 ## Styrelsenära beredning med eget uppdrag
 
-Arbetsutskott tillsätts av distriktsstyrelsen och rapporterar till densamma. Det är denna placering som skiljer arbetsutskott från [arbetsgrupper](../underliggande-organ/arbetsgrupper.md): arbetsgrupper arbetar inom och för en kommitté, medan arbetsutskott arbetar direkt i styrelsens intresse och bereder frågor som hör hemma på den strategiska nivån.
+Arbetsutskott tillsätts av distriktsstyrelsen och rapporterar till presidiet eller distriktsordföranden, som för frågorna vidare till styrelsen. Det är denna placering som skiljer arbetsutskott från [arbetsgrupper](../underliggande-organ/arbetsgrupper.md): arbetsgrupper arbetar inom och för en kommitté, medan arbetsutskott arbetar direkt i styrelsens intresse och bereder frågor som hör hemma på den strategiska nivån.
 
 Uppdraget kan ha en längre tidshorisont än en arbetsgrupp, men arbetsutskottet ska ändå inte vara permanent. Det ska finnas ett tydligt syfte och ett naturligt slut.
 
@@ -76,7 +76,7 @@ När ska uppdraget vara klart, eller vid vilken tidpunkt prövas det aktivt på 
 
 {% step %}
 **Återrapportering**\
-Hur och i vilken form ska utskottet rapportera till distriktsstyrelsen?
+Hur och i vilken form ska utskottet rapportera till presidiet eller distriktsordföranden?
 {% endstep %}
 {% endstepper %}
 

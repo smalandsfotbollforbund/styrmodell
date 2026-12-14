@@ -13,7 +13,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -45,11 +45,11 @@ En person är jävig i ett ärende om det finns omständigheter som kan rubba f�
 
 Den som bedömer sig vara jävig ska:
 
-1. Anmäla jävet till mötesledaren **innan** ärendet börjar behandlas
+1. Anmäla jävet till ordföranden **innan** ärendet börjar behandlas
 2. Lämna sammanträdet under handläggningen av ärendet
 3. Inte delta i diskussion eller beslut om ärendet
 
-Om en ledamot är osäker på om jäv föreligger ska frågan lyftas öppet i organet. Mötesledaren kan inhämta synpunkter, men den slutliga bedömningen görs av den enskilde ledamoten.
+Om en ledamot är osäker på om jäv föreligger ska frågan lyftas öppet i organet. Ordföranden kan inhämta synpunkter, men den slutliga bedömningen görs av den enskilde ledamoten.
 
 ## Protokollföring
 
@@ -65,7 +65,7 @@ Policyn gäller ledamöter i distriktsstyrelse, presidium, kommittéer och arbet
 
 ## Ansvar
 
-Mötesordföranden ansvarar för att jävsfrågor hanteras korrekt under mötet. Sekreteraren ansvarar för att jävsanmälningar protokollförs.
+Ordföranden ansvarar för att jävsfrågor hanteras korrekt under sammanträdet. Sekreteraren ansvarar för att jävsanmälningar protokollförs.
 
 ## Fastställd av
 
