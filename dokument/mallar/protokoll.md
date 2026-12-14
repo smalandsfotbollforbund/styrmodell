@@ -38,7 +38,9 @@ Mallen ger alla sammanträden samma ordning. Distriktsstyrelsen, presidiet, komm
 * Protokollet följer ärendetypen. Organet **noterar** vid information, **noterar** eller **uppdrar** vid diskussion och **beslutar** vid beslut. Skriv vem som ansvarar och när det ska vara klart.
 * Ordföranden utser justerare enligt ett rullande schema i bokstavsordning efter fullständigt namn.
 * Protokollet skrivs och justeras digitalt i protokollverktyget Hippoly. Hur det justeras och arkiveras står i organets arbetsordning, avsnittet Protokoll och dokumentation.
-* Delegationsbeslut anmäls som informationsärende, med delegat, ärende, datum och diarienummer enligt [delegationsordningen, avsnitt 6](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#id-6.-dokumentation-och-aterrapportering).
+* Vid punkt 4 läser sekreteraren igenom föregående protokoll. Samtidigt går organet igenom beslutsloggen, att göra-listan i Hippoly, och ser om uppdragen är gjorda i tid och vilken status de har.
+* Punkt 5 finns alltid med, men tas bara upp när organet har fattat beslut per capsulam sedan förra sammanträdet. Annars noteras att inga sådana beslut har fattats.
+* Informationsärendena inleds som regel med två stående punkter: anmälan av delegationsbeslut och lägesrapporter från ledamöterna. Delegationsbesluten är en kort rapport om vilka beslut andra har fattat i organets ställe, med delegat, ärende, datum och diarienummer enligt [delegationsordningen, avsnitt 6](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#id-6.-dokumentation-och-aterrapportering). I lägesrapporterna berättar ledamöterna vad som har hänt och vad de har arbetat med sedan förra sammanträdet.
 
 ## Den fasta ordningen
 
@@ -47,9 +49,9 @@ Mallen ger alla sammanträden samma ordning. Distriktsstyrelsen, presidiet, komm
 | 1. Öppnande | Ordföranden hälsar välkommen och öppnar sammanträdet. |
 | 2. Justering av protokoll | Ordföranden utser justerare enligt det rullande schemat. |
 | 3. Fastställande av föredragningslista | Organet fastställer föredragningslistan. Ändringar görs här. |
-| 4. Genomgång av föregående protokoll | Organet går igenom föregående protokoll, godkänner det och lägger det till handlingarna. |
-| 5. Beslut tagna per capsulam | Beslut som fattats sedan förra sammanträdet förs in i protokollet. |
-| 6. Informationsärenden | Organet tar del av information. Inget beslut fattas. |
+| 4. Genomgång av föregående protokoll | Sekreteraren läser igenom föregående protokoll och organet går igenom beslutsloggen. Protokollet godkänns och läggs till handlingarna. |
+| 5. Beslut tagna per capsulam | Eventuella beslut som fattats sedan förra sammanträdet förs in i protokollet. |
+| 6. Informationsärenden | Organet tar del av information. Inget beslut fattas. Inleds med delegationsbeslut och lägesrapporter från ledamöterna. |
 | 7. Diskussionsärenden | Organet bearbetar en fråga innan den är mogen för beslut. |
 | 8. Beslutsärenden | Organet fattar formella beslut. |
 | 9. Avslutande | Ordföranden avslutar sammanträdet och nästa sammanträde noteras. |
@@ -60,7 +62,7 @@ Mallen ger alla sammanträden samma ordning. Distriktsstyrelsen, presidiet, komm
 
 Beslut som fattas mellan ordinarie sammanträden, utan fysiskt eller digitalt möte. Ledamöterna tillfrågas skriftligen, till exempel via mejl, och svarar var för sig.
 
-Används för brådskande eller okomplicerade frågor som inte kan vänta till nästa möte. Alla ledamöter ska ha fått tillfälle att ta ställning, och så många ska ha svarat att organet hade varit beslutsmässigt. Beslutet dokumenteras och anmäls vid nästa ordinarie sammanträde, och blir då en del av det formella protokollet. För distriktsstyrelsen gäller [stadgarna 4 kap. 1 §](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet).
+Används sällan, för brådskande eller okomplicerade frågor som inte kan vänta till nästa möte. Alla ledamöter ska ha fått tillfälle att ta ställning, och så många ska ha svarat att organet hade varit beslutsmässigt. Beslutet dokumenteras och anmäls vid nästa ordinarie sammanträde, och blir då en del av det formella protokollet. För distriktsstyrelsen gäller [stadgarna 4 kap. 1 §](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet).
 
 ### Informationsärende
 
@@ -100,20 +102,26 @@ Organet bifaller, avslår, bordlägger eller justerar förslaget genom ett forme
 > [Organet] beslutar att fastställa utskickad föredragningslista [i befintligt skick / med följande ändringar].
 >
 > **4. Genomgång av föregående protokoll**\
+> Sekreteraren läser igenom föregående protokoll och [organet] går igenom beslutsloggen i Hippoly. [Uppdrag som är försenade och deras status.]\
 > [Organet] beslutar att efter genomgång godkänna föregående protokoll [löpnummer], från den [datum], samt att lägga detta till handlingarna.
 >
 > **5. Beslut tagna per capsulam**\
+> [Om inga beslut har fattats: [Organet] noterar att inga beslut har fattats per capsulam sedan förra sammanträdet.]\
 > **5.1 [Ärende]**\
 > [Organet] noterar att beslut fattades per capsulam den [datum] att [beslut], och för in beslutet i protokollet.
 >
 > **6. Informationsärenden**\
-> **6.1 [Ärende]**\
+> **6.1 Anmälan av delegationsbeslut**\
+> [Organet] noterar anmälda delegationsbeslut enligt bilaga.
+>
+> **6.2 Lägesrapporter från ledamöterna**\
+> [Kort sammanfattning per ledamot.]\
+> [Organet] noterar lägesrapporterna.
+>
+> **6.3 [Ärende]**\
 > Föredragande: [namn]. Underlag: [handling].\
 > [Kort sammanfattning.]\
 > [Organet] noterar informationen.
->
-> **6.2 Anmälan av delegationsbeslut**\
-> [Organet] noterar anmälda delegationsbeslut enligt bilaga.
 >
 > **7. Diskussionsärenden**\
 > **7.1 [Ärende]**\
