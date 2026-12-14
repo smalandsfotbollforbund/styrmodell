@@ -34,7 +34,7 @@ Stadgar är distriktets högsta interna regler. De fastställer ändamål, medle
 ## Beslut och förvaltning
 
 - Beslutas av årsmötet. Ändring kräver beslut på årsmötet enligt stadgarnas egna regler för stadgeändring.
-- Förvaltas av distriktsstyrelsen.
+- Ändringar bereds av distriktsstyrelsen.
 - Ändringsförslag förbereds i en gren och levereras som förslag till årsmötet. Redigera aldrig beslutad text direkt.
 
 ## Så skriver du

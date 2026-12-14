@@ -34,7 +34,7 @@ En riktlinje konkretiserar en policy. Den visar hur policyns principer tillämpa
 ## Beslut och förvaltning
 
 - Beslutas av distriktsstyrelsen, distriktschefen eller ansvarigt organ, beroende på fråga.
-- Förvaltas av policyns dokumentägare, om inte annat beslutats.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Översyn tillsammans med den policy den hänger på.
 
 ## Så skriver du
@@ -51,7 +51,6 @@ Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokum
 | Kriterier | Tabeller eller punkter med de krav som bedöms. Avsteg och vem som beslutar om dem | Steg och frister (processbeskrivning) |
 | Övriga avsnitt | Bara när innehållet behöver det, till exempel hur ett förtjänsttecken bärs | Upprepning av andra dokument |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 

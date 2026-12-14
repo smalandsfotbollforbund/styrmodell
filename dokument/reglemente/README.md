@@ -36,7 +36,7 @@ Reglemente är tävlingsregler som beslutas av representantskapet. Representants
 - Tävlingsbestämmelser och representationsbestämmelser beslutas av representantskapet. Distriktsstyrelsen, kommittéer och kansli kan inte ändra dem.
 - Tävlingsföreskrifter beslutas generellt av tävlingskommittén, inom ramen för tävlingsbestämmelserna. De får inte strida mot dem.
 - Ändringsförslag förbereds i en gren och levereras som förslag till representantskapet.
-- Förvaltas av dokumentägare enligt beslut. Normalt den funktion som ansvarar för tävling.
+- Ändringar bereds av tävlingskommittén.
 - Tillämpningsanvisningar skrivs som riktlinje eller bilaga, inte som ändring av reglementet. Verifiera om tävlingsansvarig funktion får meddela anvisningar utan nytt beslut.
 
 ## Så skriver du

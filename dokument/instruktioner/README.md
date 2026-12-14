@@ -34,7 +34,7 @@ En instruktion beskriver uppdrag, ansvar, mandat och förväntningar för en per
 ## Beslut och förvaltning
 
 - Beslutas av distriktsstyrelsen eller distriktschefen inom given ram.
-- Förvaltas av dokumentägare enligt beslut, normalt den som rollen rapporterar till.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Översyn vid varje mandatperiodsskifte och när rollen förändras.
 
 ## Så skriver du
@@ -52,7 +52,6 @@ Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokum
 | Ditt mandat | Bara när rollen har mandat: kort, med länk till delegationsordningen | Nytt mandat. Aldrig |
 | Det här gör du inte | Bara när gränsen behöver sägas | Allmänna regler för alla (arbetsordning för sammanträden) |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 

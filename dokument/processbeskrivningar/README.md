@@ -34,7 +34,7 @@ En processbeskrivning beskriver hur ett återkommande arbetsflöde går till fr�
 ## Beslut och förvaltning
 
 - Beslutas av distriktschefen, distriktsstyrelsen eller ansvarigt organ, beroende på betydelse. Processer som berör föreningarnas rättigheter eller demokratiska beslut beslutas av distriktsstyrelsen.
-- Förvaltas av en processägare, en roll som ansvarar för att processen fungerar och hålls aktuell.
+- Varje process har en processägare, normalt distriktschefen, som håller den aktuell och föreslår ändringar.
 - Översyn årligen i årscykeln, och efter varje genomförd cykel där något gick fel.
 
 ## Så skriver du
@@ -54,7 +54,6 @@ Alla processbeskrivningar har samma rubriker i samma ordning. Börja med en elle
 | Tidplan | De tidsgränser som följer av stadgarna, som delat block från bilagan. Bara när processen har sådana | Samma datum skrivna en gång till |
 | Bra att veta | Regler, praxis och sådant som är lätt att missa, med länk till var regeln står | Egna mandat. Principer (policy) |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 

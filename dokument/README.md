@@ -28,7 +28,7 @@ layout:
 
 ## Hitta allt om ett organ
 
-Distriktets organ är distriktsstyrelsen med presidiet, kommittéerna, arbetsutskotten och arbetsgrupperna. Det finns en arbetsordning per organtyp: [distriktsstyrelsen](arbetsordningar/arbetsordning-for-distriktsstyrelsen.md), [kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md) och [arbetsutskott och arbetsgrupper](arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md). Valberedningen, revisorerna och disciplinnämnden väljs av årsmötet och regleras bara av [stadgarna](stadgar/stadgar-for-smalands-fotbollforbund.md). Styrelsen och kommittéerna sammanträder enligt [Arbetsordning för sammanträden](arbetsordningar/arbetsordning-for-sammantraden.md).
+Distriktets organ är distriktsstyrelsen med presidiet, arbetsutskotten, kommittéerna och kommittéernas arbetsgrupper och referensgrupper. Arbetsordningarna följer det: [distriktsstyrelsen](arbetsordningar/arbetsordning-for-distriktsstyrelsen.md), [arbetsutskotten](arbetsordningar/arbetsordning-for-arbetsutskott.md) och [kommittéerna med deras grupper](arbetsordningar/arbetsordning-for-kommitteerna.md). Valberedningen, revisorerna och disciplinnämnden väljs av årsmötet och regleras bara av [stadgarna](stadgar/stadgar-for-smalands-fotbollforbund.md). Styrelsen och kommittéerna sammanträder enligt [Arbetsordning för sammanträden](arbetsordningar/arbetsordning-for-sammantraden.md).
 
 | Organ | Börja här | Roller |
 |---|---|---|
@@ -39,7 +39,8 @@ Distriktets organ är distriktsstyrelsen med presidiet, kommittéerna, arbetsuts
 | Föreningskommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#foreningskommitten) | Som för anläggningskommittén |
 | Tävlingskommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#tavlingskommitten) | Som för anläggningskommittén |
 | Utvecklingskommittén | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#utvecklingskommitten) | Som för anläggningskommittén |
-| Utmärkelseutskottet | [Arbetsordning för arbetsutskott och arbetsgrupper](arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet) | |
+| Arbetsgrupper och referensgrupper | [Arbetsordning för kommittéerna](arbetsordningar/arbetsordning-for-kommitteerna.md#arbetsgrupper-och-referensgrupper) | [Sekreterare](instruktioner/instruktion-for-sekreterare.md) |
+| Utmärkelseutskottet | [Arbetsordning för arbetsutskott](arbetsordningar/arbetsordning-for-arbetsutskott.md#utmarkelseutskottet) | |
 
 Vad varje dokumenttyp är, hur den skrivs och vilka dokument som finns står på typens egen sida, till exempel [Policyer](policyer/README.md). Återkommande tidpunkter under året finns samlade i [Bilaga 1 till stadgarna: Återkommande tidpunkter](bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md).
 
@@ -49,5 +50,4 @@ Vad varje dokumenttyp är, hur den skrivs och vilka dokument som finns står på
 * **Kärnfullt och konkret.** Skriv det läsaren behöver för att göra rätt, inget mer. Sammanhang och bakgrund finns i [styrmodellen](https://styrning.smaland.football) och länkas.
 * **Rubriker med syfte.** En rubrik finns bara när den hjälper läsaren att hitta något. Ingen egen innehållsförteckning; sidans meny visar den.
 * **Rätt dokumenttyp.** Fråga vilken fråga texten svarar på. Svaret avgör typen. Typens sida visar rubrikerna och språket.
-* **Fasta avslut.** Varje dokument slutar med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-
+* **Fasta avslut.** Varje dokument slutar med Hör ihop med. När dokumentet fastställs skrivs beslutet in sist: "Fastställd av distriktsstyrelsen 2027-03, ärende 8.1". Distriktsstyrelsen ansvarar för alla styrdokument, och ändringshistoriken finns i GitHub.

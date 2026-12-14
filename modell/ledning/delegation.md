@@ -84,9 +84,17 @@ Om det är oklart om en fråga får delegeras ska frågan prövas mot [normordni
 
 ## Delegation kan gå till olika funktioner
 
-<table data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><strong>Presidium</strong><br>Kan få delegation i tydligt avgränsade frågor mellan styrelsesammanträden.</td></tr><tr><td><strong>Kommitté</strong><br>Kan få delegation inom sitt sakområde och inom de ramar distriktsstyrelsen beslutat.</td></tr><tr><td><strong>Distriktschef</strong><br>Kan få delegation för löpande förvaltning, operativ ledning och genomförande.</td></tr><tr><td><strong>Särskild funktion</strong><br>Kan få delegation om uppdraget är tydligt, avgränsat och möjligt att följa upp.</td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><strong>Presidium</strong><br>Kan få delegation i tydligt avgränsade frågor mellan styrelsesammanträden.</td></tr><tr><td><strong>Kommitté</strong><br>Kan få delegation inom sitt sakområde och inom de ramar distriktsstyrelsen beslutat.</td></tr><tr><td><strong>Enskild ledamot</strong><br>Kan få delegation om uppdraget är tydligt, avgränsat och möjligt att följa upp.</td></tr></tbody></table>
 
-Delegation ska ge kraft åt den nivå som är närmast frågan, men aldrig göra mandatet oklart.
+Delegation ska ge kraft åt den nivå som är närmast frågan, men aldrig göra mandatet oklart. Stadgarna tillåter delegation till enskild styrelseledamot, kommitté eller annat organ. Anställda får inte delegation.
+
+## Beslut eller verkställighet
+
+Det finns två sorters ärenden. Ett **beslut** kräver en bedömning: det finns flera möjliga utfall, och någon måste väga dem. Det fattas av ett organ, själv eller på delegation. **Verkställighet** kräver ingen egen bedömning, eftersom ramarna redan är beslutade: kriterier, belopp, regler eller en plan. Den sköts av kansliet.
+
+Ju tydligare ramarna är i ett styrdokument, desto mer kan verkställas utan särskilt beslut. Ett diplom som bara kräver ett visst antal år är verkställighet. Ett förtjänsttecken som kräver betydande arbete är ett beslut, eftersom någon måste bedöma insatsen.
+
+Delegationsordningen tar därför bara upp beslut. Kansliets verkställighet styrs av [Instruktion för distriktschef](https://styrning.smaland.football/dokument/instruktioner/instruktion-for-distriktschef) och av de rutiner som kansliet tar fram.
 
 ## Brådska får inte bli genväg
 

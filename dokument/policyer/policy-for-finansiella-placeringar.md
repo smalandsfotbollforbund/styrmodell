@@ -39,17 +39,12 @@ Distriktets medel tillhör i grunden rörelsen och föreningarna. Därför place
 ## Ansvar och uppföljning
 
 * Distriktsstyrelsen ansvarar för att policyn följs.
-* Firmatecknarna placerar inom policyn och [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#bankfullmakt-och-betalningar).
+* Firmatecknarna placerar inom policyn och [Instruktion för bankfullmakt och betalningar](../instruktioner/instruktion-for-bankfullmakt-och-betalningar.md).
 * Ekonomiskt ansvarig tjänsteperson redovisar varje år till styrelsen saldo per 31 december, ränteintäkter och eventuella avvikelser. Styrelsen följer upp i samband med bokslutet.
 * Revisorerna granskar varje år att medlen hanteras enligt policyn.
 
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund](../stadgar/stadgar-for-smalands-fotbollforbund.md)
-* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#bankfullmakt-och-betalningar)
+* **Hör ihop med:** [Instruktion för bankfullmakt och betalningar](../instruktioner/instruktion-for-bankfullmakt-och-betalningar.md)
 * **Förklaras i styrmodellen:** [Intern kontroll och attest](https://styrning.smaland.football/ledning/intern-kontroll-och-attest)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

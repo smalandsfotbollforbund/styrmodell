@@ -67,8 +67,3 @@ Verksamhetsplanen och budgeten tas fram tillsammans med kommittéerna under hös
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund](../stadgar/stadgar-for-smalands-fotbollforbund.md)
 * **Hör ihop med:** [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#presidiet), [Process för årsmötet](process-for-arsmotet.md), [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
 * **Förklaras i styrmodellen:** [Planering, uppföljning och årscykel](https://styrning.smaland.football/strategi/planering-uppfoljning-och-arscykel)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

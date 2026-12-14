@@ -40,7 +40,7 @@ Kommittéerna driver distriktets verksamhet inom sina områden, på uppdrag av d
 
 **Rapportering.** Kommittén rapporterar till distriktsstyrelsen genom kontaktpersonen och genom protokollen, som delas med styrelsen i Hippoly. Kommittéordförandena träffar distriktschefen och en representant för styrelsen två gånger per år i ett tvärfunktionellt samarbetsmöte (TFG).
 
-**Arbetsgrupper.** Kommittén får tillsätta arbetsgrupper som bereder frågor åt den, enligt [Arbetsordning för arbetsutskott och arbetsgrupper](arbetsordning-for-arbetsutskott-och-arbetsgrupper.md).
+**Arbetsgrupper och referensgrupper.** Kommittén får tillsätta dem enligt avsnittet [Arbetsgrupper och referensgrupper](#arbetsgrupper-och-referensgrupper) nedan.
 
 **Mandat.** Kommittén beslutar bara det som står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md). Det här får alla kommittéer besluta:
 
@@ -105,13 +105,22 @@ Leder och samordnar utbildningsverksamheten. Består av ordförande och 4–6 le
 
 {% include "../.gitbook/includes/delegation-utvecklingskommitten.md" %}
 
+## Arbetsgrupper och referensgrupper
+
+En kommitté får tillsätta arbetsgrupper och referensgrupper inom sitt område ([delegationsordningen, K3](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer)). De är tillfälliga, har en avgränsad uppgift och rapporterar till kommittén. De fattar inga beslut.
+
+| | Arbetsgrupp | Referensgrupp |
+|---|---|---|
+| Uppgift | Arbetar fram förslag till kommittén | Ger kommittén specialistkunskap i ett särskilt ämne |
+| Ledamöter | Minst hälften sitter i kommittén. Gruppen får inte vara större än kommittén | Specialister, som inte behöver sitta i kommittén |
+| Tid | Avgränsad, normalt högst tre till sex månader | Bestämd tid |
+
+* Kommittén ger gruppen ett skriftligt uppdrag och utser ordförande. Distriktschefen utser en adjungerad sekreterare.
+* Ordföranden leder gruppens arbete och lämnar resultatet till kommittén i tid.
+* Sammanträdena dokumenteras med minnesanteckningar: deltagare, vad som togs fram och vilka förslag som lämnas. Jäv hanteras enligt [Jävspolicy](../policyer/jav-och-intressekonflikter.md).
+
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.)
 * **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md), [Arbetsordning för distriktsstyrelsen](arbetsordning-for-distriktsstyrelsen.md)
-* **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |
+* **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer), [Arbetsgrupper](https://styrning.smaland.football/underliggande-organ/arbetsgrupper), [Referensgrupper](https://styrning.smaland.football/underliggande-organ/referensgrupper)

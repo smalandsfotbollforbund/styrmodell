@@ -27,7 +27,7 @@ layout:
 
 # Riktlinje för förtjänsttecken
 
-Förtjänsttecken ges för en persons betydande arbete över tid för fotbollen. Riktlinjen anger kraven och konkretiserar [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Hur ansökan, beslut och utdelning går till står i [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md).
+Förtjänsttecken ges för en persons betydande arbete över tid för fotbollen. Där kravet bara är tid och roll, som för ungdomsledardiplomet, verkställer kansliet. Där kravet innehåller en bedömning av insatsen prövar utmärkelseutskottet och distriktsstyrelsen beslutar. Riktlinjen anger kraven och konkretiserar [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Hur ansökan, beslut och utdelning går till står i [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md).
 
 ## Vem kan få förtjänsttecken
 
@@ -74,9 +74,4 @@ SvFF:s förbundsstyrelse beslutar om sina utmärkelser och kan göra avsteg frå
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md), [Arbetsordning för arbetsutskott och arbetsgrupper](../arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |
+* **Hör ihop med:** [Process för förtjänsttecken](../processbeskrivningar/process-for-fortjansttecken.md), [Arbetsordning för arbetsutskott](../arbetsordningar/arbetsordning-for-arbetsutskott.md#utmarkelseutskottet)

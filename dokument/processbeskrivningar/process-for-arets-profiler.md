@@ -66,9 +66,4 @@ Här ser du hur årets profiler nomineras, bereds och utses. Vilka kategorier oc
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md), [Arbetsordning för arbetsutskott och arbetsgrupper](../arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |
+* **Hör ihop med:** [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md), [Arbetsordning för arbetsutskott](../arbetsordningar/arbetsordning-for-arbetsutskott.md#utmarkelseutskottet)

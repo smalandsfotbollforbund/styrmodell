@@ -34,8 +34,7 @@ En arbetsordning beskriver hur ett organ arbetar inom sitt uppdrag, vad uppdrage
 ## Beslut och förvaltning
 
 - Beslutas av distriktsstyrelsen, om inte annat följer av stadgar eller särskilt beslut.
-- Förvaltas av det berörda organet eller en utsedd dokumentägare.
-- En ändring i ett delat block är en ändring i alla dokument som använder det. Den beslutas av distriktsstyrelsen och anges i beslutshistoriken i varje dokument.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 
 ## Så skriver du
 
@@ -53,7 +52,6 @@ Det finns en arbetsordning per organtyp. Det som gäller alla organ av typen st�
 | Det här gäller alla | Uppdrag, sammansättning, sammanträden, rapportering och mandat som är gemensamma | Regler för kallelse, beslut och protokoll (Arbetsordning för sammanträden). Rollernas uppgifter (instruktion) |
 | Ett avsnitt per organ | Organets ansvar, storlek, antal sammanträden, det som är särskilt och dess delegationstabell | Mandat som inte står i delegationsordningen |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 

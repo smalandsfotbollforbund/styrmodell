@@ -50,7 +50,7 @@ Dagen efter årsmötet håller styrelsen sitt konstituerande sammanträde. Det n
 * presidiet,
 * firmatecknare och bankfullmakter,
 * kommittéernas ordförande, vice ordförande och ledamöter, och en kontaktperson i styrelsen för varje kommitté ([4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.)),
-* arbetsutskott och arbetsgrupper som styrelsen tillsätter,
+* arbetsutskottens uppdrag, ordförande och ledamöter, enligt [Arbetsordning för arbetsutskott](arbetsordning-for-arbetsutskott.md),
 * arbetsordningarna och delegationsordningen, efter översyn.
 
 ## Roller i styrelsen
@@ -120,10 +120,5 @@ Styrelsen utvärderar sitt eget arbete och kommittéernas arbete varje år. Resu
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap.](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet)
-* **Hör ihop med:** [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md), [Arbetsordning för kommittéerna](arbetsordning-for-kommitteerna.md), [Arbetsordning för arbetsutskott och arbetsgrupper](arbetsordning-for-arbetsutskott-och-arbetsgrupper.md)
+* **Hör ihop med:** [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md), [Arbetsordning för kommittéerna](arbetsordning-for-kommitteerna.md), [Arbetsordning för arbetsutskott](arbetsordning-for-arbetsutskott.md)
 * **Förklaras i styrmodellen:** [Distriktsstyrelse](https://styrning.smaland.football/ledning/distriktsstyrelse), [Presidium](https://styrning.smaland.football/ledning/presidium)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

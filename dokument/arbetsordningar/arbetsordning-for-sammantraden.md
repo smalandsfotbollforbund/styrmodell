@@ -27,7 +27,7 @@ layout:
 ---
 # Arbetsordning för sammanträden
 
-Alla distriktets organ sammanträder, beslutar och för protokoll på samma sätt. Då går besluten att följa och hänvisa till, och protokollen håller juridiskt och kan vara offentliga. Arbetsordningen gäller distriktsstyrelsen, presidiet och kommittéerna, utöver organets egen arbetsordning. Arbetsutskott och arbetsgrupper har en enklare form, som står i [Arbetsordning för arbetsutskott och arbetsgrupper](arbetsordning-for-arbetsutskott-och-arbetsgrupper.md). Stadgarna går alltid före. Årsmötet och representantskapsmötet regleras av stadgarna.
+Alla distriktets organ sammanträder, beslutar och för protokoll på samma sätt. Då går besluten att följa och hänvisa till, och protokollen håller juridiskt och kan vara offentliga. Arbetsordningen gäller distriktsstyrelsen, presidiet och kommittéerna, utöver organets egen arbetsordning. Arbetsutskott, arbetsgrupper och referensgrupper har en enklare form, som står i [Arbetsordning för arbetsutskott](arbetsordning-for-arbetsutskott.md) och [Arbetsordning för kommittéerna](arbetsordning-for-kommitteerna.md#arbetsgrupper-och-referensgrupper). Stadgarna går alltid före. Årsmötet och representantskapsmötet regleras av stadgarna.
 
 ## Deltagare
 
@@ -80,7 +80,7 @@ Föredragningslistan och protokollet följer alltid samma nio punkter:
 
 ## Protokoll
 
-Justerade protokoll är offentliga. Bilagorna är det inte. Protokollet ska därför gå att förstå på egen hand och hålla juridiskt.
+Medlemmarna kan begära att få ta del av justerade protokoll. Därför ska protokollet gå att förstå på egen hand och hålla juridiskt. Bilagor med känsliga uppgifter lämnas inte ut.
 
 **Innehåll.** Organ och sammanträdesnummer. Datum, tid och plats, som hämtas från Hippoly. Närvarande ledamöter med namn och roll i organet, adjungerade med roll, gäster med i vilken egenskap och vid vilka punkter, och frånvarande. Att sammanträdet är beslutsmässigt. Yrkanden, omröstningar, reservationer och jäv när de förekommer.
 
@@ -93,7 +93,7 @@ Justerade protokoll är offentliga. Bilagorna är det inte. Protokollet ska där
 
 **Det som inte står i protokollet.** Personuppgifter och känsliga uppgifter, till exempel om personal, disciplinärenden, hälsa eller enskildas ekonomi, läggs i en bilaga. Besked som inte är offentliga än, som utmärkelser, formuleras så att mottagaren inte framgår. Omdömen om enskilda personer skrivs inte in.
 
-**Justering.** Sekreteraren för protokollet. Ordföranden och justeraren justerar det digitalt i Hippoly inom två veckor. Protokollet gäller när det är justerat och arkiveras i Hippoly. Så ser det ut: [Mall: Föredragningslista och protokoll](../mallar/protokoll.md).
+**Justering.** Sekreteraren för protokollet. Ordföranden och justeraren justerar det digitalt i Hippoly inom två veckor. Protokollet gäller när det är justerat och arkiveras i Hippoly. Efter justeringen skickar sekreteraren besluten till dem som berörs. Så ser det ut: [Mall: Föredragningslista och protokoll](../mallar/protokoll.md).
 
 Distriktsstyrelsen ser över arbetsordningen vid det konstituerande sammanträdet.
 
@@ -102,8 +102,3 @@ Distriktsstyrelsen ser över arbetsordningen vid det konstituerande sammanträde
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 1 och 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-1-sammansattning-sammantraden-kallelse-och-beslutsmassighet)
 * **Hör ihop med:** [Mall: Föredragningslista och protokoll](../mallar/protokoll.md), [Jävspolicy](../policyer/jav-och-intressekonflikter.md), [Instruktioner](../instruktioner/README.md)
 * **Förklaras i styrmodellen:** [Möteshantering](https://styrning.smaland.football/arbetssatt/moteshantering), [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

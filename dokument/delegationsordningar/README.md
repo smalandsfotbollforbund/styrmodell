@@ -34,7 +34,7 @@ En delegationsordning anger vem som får fatta beslut i vilka typer av ärenden.
 ## Beslut och förvaltning
 
 - Beslutas av distriktsstyrelsen. Vidaredelegering beslutas av distriktschefen inom given ram.
-- Förvaltas av distriktschefen eller en utsedd dokumentägare.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Ses över årligen och när organisation eller stadgar ändras.
 
 ## Så skriver du
@@ -52,7 +52,6 @@ Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokum
 | Det som inte delegeras | Beslut som ligger hos andra organ eller inte får delegeras |  |
 | Återrapportering | Hur delegationsbeslut dokumenteras och anmäls |  |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 

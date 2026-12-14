@@ -116,8 +116,3 @@ Det står i [stadgarna 3 kap. 1–4 §](../stadgar/stadgar-for-smalands-fotbollf
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 3 kap.](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kap-representantskap)
 * **Hör ihop med:** [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md#tavlingskommitten), [Tävlingsbestämmelser](../reglemente/tavlingsbestammelser/README.md), [Representationsbestämmelser](../reglemente/representationsbestammelser.md), [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
 * **Förklaras i styrmodellen:** [Representantskap](https://styrning.smaland.football/demokrati/representantskap)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

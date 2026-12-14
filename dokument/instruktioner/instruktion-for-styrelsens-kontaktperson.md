@@ -47,8 +47,3 @@ Du är länken mellan distriktsstyrelsen och en kommitté. Distriktsstyrelsen ut
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.)
 * **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

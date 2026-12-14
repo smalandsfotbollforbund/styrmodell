@@ -320,7 +320,7 @@ Orden används på samma sätt i alla protokoll. I protokollet markeras det orga
 | **Att-sats** | En del av ett beslut som börjar med *att* på en ny rad. Varje att-sats ska gå att verkställa. |
 | **Presens** | Nutid. Protokoll skrivs i presens, utom beslut per capsulam. |
 | **Beslutslogg** | Listan över uppdrag från tidigare sammanträden, i Hippoly. Gås igenom vid punkt 4. |
-| **Protokollbilaga** | Underlag som hör till protokollet men inte är offentligt. |
+| **Protokollbilaga** | Underlag som hör till protokollet. Bilagor med känsliga uppgifter lämnas inte ut. |
 
 ## Mötesbegrepp
 

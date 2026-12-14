@@ -34,7 +34,7 @@ En mall visar hur ett återkommande dokument ska se ut, så att det blir lika oc
 ## Beslut och förvaltning
 
 - Beslutas av den som beslutar det styrdokument mallen hör till.
-- Förvaltas av distriktschefen.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Ses över när det styrdokument den hör till ändras.
 
 ## Så är en mall uppbyggd

@@ -34,7 +34,7 @@ En policy anger distriktets övergripande viljeinriktning, principer och förhå
 ## Beslut och förvaltning
 
 - Beslutas av distriktsstyrelsen, om inte frågan enligt stadgarna ska beslutas av årsmötet.
-- Förvaltas av distriktschefen eller en utsedd dokumentägare.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Översyn minst en gång per mandatperiod, och när stadgar, organisation eller externa krav ändras.
 
 ## Så skriver du
@@ -51,7 +51,6 @@ Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokum
 | Ställningstaganden | Tre till sex numrerade ställningstaganden, det viktigaste i fetstil först | Kriterier och gränsfall (riktlinje). Steg (processbeskrivning) |
 | Ansvar och uppföljning | Vem som ansvarar och hur det följs upp, på rollnivå | Nytt mandat (delegationsordning) |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 

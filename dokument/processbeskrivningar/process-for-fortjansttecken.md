@@ -34,9 +34,9 @@ Här ser du hur en ansökan om förtjänsttecken eller diplom går från försla
 | Vem | Gör |
 |---|---|
 | Föreningar, kommittéer och styrelsens ledamöter | Lämnar förslag. |
-| Kansliet | Tar emot och kontrollerar ansökan, beställer och skickar vidare. |
+| Kansliet | Tar emot och kontrollerar ansökan. Verkställer utan särskilt beslut där kriterierna är entydiga. Beställer och skickar vidare. |
 | Utmärkelseutskottet | Är jury. Prövar ansökan och lämnar förslag. |
-| Distriktsstyrelsen | Beslutar om distriktets förtjänsttecken och diplom och om förslag till SvFF. |
+| Distriktsstyrelsen | Beslutar där en bedömning krävs, och om förslag till SvFF. |
 | Distriktschefen | Äger processen. |
 
 ## Steg för steg
@@ -45,6 +45,7 @@ Här ser du hur en ansökan om förtjänsttecken eller diplom går från försla
 |---|---|---|
 | Enligt tidplanen | Förslagsställaren | Fyller i formuläret på distriktets hemsida och uppdaterar personens roller och årtal i FOGIS. |
 | Löpande | Kansliet | Tar emot ansökan. Kontroll: uppgifterna i FOGIS är uppdaterade. |
+| Efter ansökan | Kansliet | Uppfyller ansökan entydiga kriterier verkställs den direkt. Annars går den till utskottet. |
 | Efter ansökan | Utmärkelseutskottet | Prövar ansökan mot kraven och lämnar förslag. |
 | Nästa sammanträde, före utdelningen | Distriktsstyrelsen | **Beslut** om utmärkelsen eller om förslag till SvFF. |
 | Efter beslut | Kansliet | Skickar förslag till SvFF, eller beställer utmärkelsen och, för guld och silver, legitimationskortet. |
@@ -66,9 +67,4 @@ Här delas utmärkelserna som regel ut:
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Arbetsordning för arbetsutskott och arbetsgrupper](../arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet), [Process för årsmötet](process-for-arsmotet.md)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |
+* **Hör ihop med:** [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Arbetsordning för arbetsutskott](../arbetsordningar/arbetsordning-for-arbetsutskott.md#utmarkelseutskottet), [Process för årsmötet](process-for-arsmotet.md)

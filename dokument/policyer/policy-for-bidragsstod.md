@@ -48,8 +48,3 @@ Kansliet redovisar regelbundet till presidiet och distriktsstyrelsen: beviljade 
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 2 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-2-aligganden)
 * **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#presidiet)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

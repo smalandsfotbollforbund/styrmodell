@@ -34,8 +34,8 @@ En bilaga är stödmaterial som hjälper läsaren att förstå, använda eller t
 ## Beslut och förvaltning
 
 - Beslutsbilaga: följer huvuddokumentet.
-- Stödbilaga: beslutas av dokumentägaren.
-- Förvaltas av huvuddokumentets dokumentägare.
+- Stödbilaga: beslutas med huvuddokumentet.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 
 ## Så skriver du
 
@@ -50,7 +50,6 @@ Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokum
 | Inledning | Vilket dokument bilagan hör till och hur den används | Egna regler. Aldrig |
 | Innehåll | Det stöd bilagan ger, till exempel tabeller med tidpunkter, med hänvisning per rad | Regler som inte finns i huvuddokumentet |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 

@@ -52,11 +52,9 @@ Protokoll ska dokumentera beslut och ansvar. De behöver inte vara ordagranna re
 
 Protokollet ska visa vem som deltog och i vilken roll, vad som behandlades och vad som beslutades. Sammanträdena numreras per verksamhetsår, till exempel 2027-03, så att varje beslut går att hänvisa till: ärende 8.1 vid sammanträde 2027-03. Vad ett protokoll ska innehålla står i [Arbetsordning för sammanträden](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-sammantraden#protokoll).
 
-## Protokollen är offentliga
+## Protokollen ska tåla insyn
 
-Distriktets protokoll ska kunna delas med föreningar, medlemmar och allmänheten. Det är en del av den demokratiska insynen: den som har gett distriktet förtroendet ska kunna se hur det används. Bilagorna är inte offentliga.
-
-Det ställer krav på hur protokollen skrivs. Ett protokoll ska gå att förstå på egen hand, utan att läsaren var med på sammanträdet. Personuppgifter och känsliga uppgifter ligger i bilagor, och ingen enskild person ska pekas ut i onödan.
+Medlemmarna kan begära att få ta del av distriktets protokoll. Det är en del av den demokratiska insynen: den som har gett distriktet förtroendet ska kunna se hur det används. Därför ska ett protokoll gå att förstå utan att läsaren var med på sammanträdet. Personuppgifter och känsliga uppgifter läggs i bilagor, som inte lämnas ut.
 
 ## Protokollen ska hålla juridiskt
 

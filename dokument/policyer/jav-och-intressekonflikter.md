@@ -45,8 +45,3 @@ Ordföranden ansvarar för att jäv hanteras rätt under sammanträdet. Sekreter
 
 * **Hör ihop med:** [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md)
 * **Förklaras i styrmodellen:** [Beredning, beslut och verkställighet](https://styrning.smaland.football/arbetssatt/beredning-beslut-och-verkstallighet)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

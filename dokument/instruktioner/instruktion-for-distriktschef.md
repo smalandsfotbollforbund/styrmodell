@@ -45,6 +45,7 @@ Du leder kansliet och ansvarar för den löpande förvaltningen enligt distrikts
 **Kansli och personal**
 
 * Du leder och fördelar kansliets arbete och ser till att varje verksamhet har mål som följs upp.
+* Du tar fram de rutiner som kansliet behöver för att verkställa inom ramarna.
 * Du har personalansvar: medarbetarsamtal, lönesamtal, lönerevision, MBL och avtalsfrågor.
 * Du har det övergripande arbetsmiljöansvaret.
 
@@ -56,7 +57,7 @@ Du leder kansliet och ansvarar för den löpande förvaltningen enligt distrikts
 
 ## Ditt mandat
 
-Du och kansliet verkställer distriktsstyrelsens beslut. Ramarna för verkställigheten står i [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), särskilt [Bankfullmakt och betalningar](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#bankfullmakt-och-betalningar) och [Attest](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#attest).
+Du och kansliet verkställer det som är beslutat, inom de ramar som styrdokumenten sätter. Där en bedömning krävs beslutar ett organ, enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md). Ekonomin hanteras enligt [Instruktion för attest](instruktion-for-attest.md) och [Instruktion för bankfullmakt och betalningar](instruktion-for-bankfullmakt-och-betalningar.md).
 
 ## Det här gör du inte
 
@@ -70,8 +71,3 @@ Anställningsvillkor och lön står i anställningsavtalet. Utvecklings- och lö
 * **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md)
 * **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för sekreterare](instruktion-for-sekreterare.md)
 * **Förklaras i styrmodellen:** [Distriktschef](https://styrning.smaland.football/ledning/distriktschef), [Ansvarsmatris](https://styrning.smaland.football/organisation/ansvarsmatris)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

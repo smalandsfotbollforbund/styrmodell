@@ -54,8 +54,3 @@ Du får besluta i ärenden som är för brådskande för att vänta på kommitt�
 * **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Arbetsordning för kommittéerna](../arbetsordningar/arbetsordning-for-kommitteerna.md)
 * **Hör ihop med:** [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för sekreterare](instruktion-for-sekreterare.md), [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

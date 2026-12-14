@@ -72,8 +72,3 @@ layout:
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 2 kap.](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-2-kap-arsmote)
 * **Hör ihop med:** [Process för verksamhetsplan och budget](process-for-verksamhetsplan-och-budget.md), [Process för förtjänsttecken](process-for-fortjansttecken.md), [Bilaga 1 till stadgarna: Återkommande tidpunkter](../bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md)
 * **Förklaras i styrmodellen:** [Årsmöte](https://styrning.smaland.football/demokrati/arsmote), [Motion](https://styrning.smaland.football/demokrati/motion), [Valberedning](https://styrning.smaland.football/granskande/valberedning), [Revision och lekmannarevision](https://styrning.smaland.football/granskande/revision)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |

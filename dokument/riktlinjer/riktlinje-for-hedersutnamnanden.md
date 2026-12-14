@@ -48,9 +48,4 @@ Kriterierna är vägledande. Årsmötet kan, efter förslag från distriktsstyre
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Process för årsmötet](../processbeskrivningar/process-for-arsmotet.md), [Arbetsordning för arbetsutskott och arbetsgrupper](../arbetsordningar/arbetsordning-for-arbetsutskott-och-arbetsgrupper.md#utmarkelseutskottet)
-
-## Beslutshistorik
-
-| Datum | Beslut | Vad ändrades |
-| ----- | ------ | ------------ |
+* **Hör ihop med:** [Process för årsmötet](../processbeskrivningar/process-for-arsmotet.md), [Arbetsordning för arbetsutskott](../arbetsordningar/arbetsordning-for-arbetsutskott.md#utmarkelseutskottet)
