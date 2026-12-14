@@ -50,7 +50,7 @@ Dokumentation behövs för att beslut, ansvar och ändringar ska kunna följas �
 
 Protokoll ska dokumentera beslut och ansvar. De behöver inte vara ordagranna referat av diskussioner.
 
-Protokollet ska visa vem som deltog och i vilken roll, vad som behandlades och vad som beslutades. Sammanträdena numreras per verksamhetsår, till exempel 2027-03, så att varje beslut går att hänvisa till: ärende 8.1 vid sammanträde 2027-03. Vad ett protokoll ska innehålla står i [Arbetsordning för sammanträden](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-sammantraden#id-7.-protokoll-och-dokumentation).
+Protokollet ska visa vem som deltog och i vilken roll, vad som behandlades och vad som beslutades. Sammanträdena numreras per verksamhetsår, till exempel 2027-03, så att varje beslut går att hänvisa till: ärende 8.1 vid sammanträde 2027-03. Vad ett protokoll ska innehålla står i [Arbetsordning för sammanträden](https://styrning.smaland.football/dokument/arbetsordningar/arbetsordning-for-sammantraden#protokoll).
 
 ## Protokollen är offentliga
 

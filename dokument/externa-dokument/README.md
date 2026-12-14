@@ -37,17 +37,11 @@ Externa dokument påverkar distriktet men beslutas av någon annan. Det kan vara
 - Bevakas av en utsedd funktion inom distriktet. Funktionen ansvarar för att kortet är aktuellt.
 - Kontrolleras mot originalet minst en gång per år, och när den externa parten meddelar en ändring.
 
-
 ## Så skriver du
 
-**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel från Småland och skalan ska, bör och kan.
+Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokument).
 
-* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
-* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
-* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
-* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
-* Skalan: **ska** är ett krav, **bör** är en rekommendation som du kan avvika från med motivering, **kan** är en möjlighet.
+**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel. **Ska** är ett krav, **bör** en rekommendation som du kan avvika från med motivering och **kan** en möjlighet.
 
 ## Så är dokumentet uppbyggt
 
@@ -60,12 +54,6 @@ Alla dokument av den här typen har samma rubriker i samma ordning.
 | Var originalet finns | Länk till utgivarens egen sida | Själva dokumentet |
 | Det här påverkar | Länkar till distriktets dokument som vilar på det |  |
 | Bevakning | Vem som följer ändringar och när det senast kontrollerades |  |
-
-## Hör inte hemma här
-
-- Distriktets egna beslutade styrdokument: rätt egen dokumenttyp.
-- Distriktets egna tävlingsregler: reglemente.
-- Kopior av originalet: länka i stället.
 
 ## Att se upp för
 
@@ -89,11 +77,6 @@ Alla dokument av den här typen har samma rubriker i samma ordning.
 > Det betyder för oss: rekommendationen hjälper oss att vårda demokratin genom tydliga roller, öppenhet och uppföljning. Den ersätter inte stadgar eller beslut.
 > Original: (länk till RF).
 
-
 *Illustration av formen.*
-
-## Dokumenten
-
-Alla externa dokument i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

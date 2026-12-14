@@ -1,6 +1,6 @@
 ---
 description: >-
-  Vad som förväntas av dig som är vice ordförande i en av distriktets kommittéer.
+  Vice kommittéordförandens ansvar och mandat.
 layout:
   width: default
   cover:
@@ -27,53 +27,25 @@ layout:
 
 # Instruktion för vice kommittéordförande
 
-Den här instruktionen beskriver vad som förväntas av dig som är vice ordförande i en av distriktets kommittéer. Den gäller i alla kommittéer.
+Du stödjer ordföranden och ersätter ordföranden vid förhinder. Distriktsstyrelsen utser dig. Du är ledamot, så [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md) gäller även dig. När du ersätter ordföranden gäller [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md).
 
-## 1. Uppdraget
+## Ditt ansvar
 
-Du stödjer kommittéordföranden och ersätter ordföranden vid förhinder.
+* Du är så insatt i kommitténs ärenden att du kan ta över när ordföranden har förhinder.
+* Du stämmer av regelbundet med ordföranden.
+* Du hjälper ordföranden att bereda ärenden och introducera nya ledamöter.
 
-## 2. Din plats i organisationen
+## Ditt mandat
 
-Distriktsstyrelsen utser dig. Du är ledamot i kommittén, så allt i [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md) gäller även dig. När du ersätter ordföranden gäller [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md).
+Vid ordförandens förhinder får du besluta i brådskande ärenden enligt [delegationsordningen, Alla kommittéer](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer). Du anmäler beslutet vid nästa sammanträde och informerar ordföranden. I övrigt har du samma mandat som övriga ledamöter.
 
-{% include "../.gitbook/includes/kommitteer-arbetsordningar.md" %}
+## Hör ihop med
 
-## 3. Ditt ansvar
-
-* Du leder kommitténs sammanträden och arbete när ordföranden har förhinder.
-* Du stödjer ordföranden i att bereda ärenden och hålla ihop kommitténs arbete.
-* Du hjälper till med introduktionen av nya ledamöter.
-* Du håller dig så insatt i kommitténs pågående ärenden att du kan ta över när det behövs.
-
-## 4. Ditt mandat
-
-När ordföranden har förhinder får du besluta i brådskande ärenden enligt [delegationsordningen, avsnittet Alla kommittéer](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer). I övrigt har du samma mandat som övriga ledamöter.
-
-## 5. Vad vi förväntar oss
-
-* Du och ordföranden stämmer av regelbundet så att kommitténs arbete inte stannar upp vid förhinder.
-* Du följer de policyer och den värdegrund som Smålands Fotbollförbund står för.
-
-## 6. Det här gör du inte
-
-* Du tar inte över ordförandens uppgifter när ordföranden inte har förhinder, om ni inte har kommit överens om det.
-
-## 7. Samverkan och rapportering
-
-Du samarbetar med ordföranden, sekreteraren och handläggaren. Beslut som du fattar i brådskande ärenden anmäler du vid distriktsstyrelsens nästa sammanträde och informerar ordföranden om.
-
-## 8. Stöd och villkor
-
-Du får stöd av kommittéordföranden och kommitténs handläggare. Ersättning till kommittéernas ledamöter beslutas av distriktsstyrelsen.
-
-## 9. Hör ihop med
-
-* **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), arbetsordningen för din kommitté
-* **Hör ihop med:** [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md), [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
+* **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [arbetsordningen för din kommitté](../arbetsordningar/README.md)
+* **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
 
-## 10. Beslutshistorik
+## Beslutshistorik
 
 | Datum | Beslut | Vad ändrades |
 | ----- | ------ | ------------ |

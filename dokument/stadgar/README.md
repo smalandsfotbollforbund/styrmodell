@@ -39,13 +39,9 @@ Stadgar är distriktets högsta interna regler. De fastställer ändamål, medle
 
 ## Så skriver du
 
-**Språk:** Normativt. Skriv i numrerade paragrafer med "ska" och "får". Använd definierade begrepp och samma ord för samma sak hela vägen. Passiv form är tillåten när den juridiska precisionen kräver det. Inga berättelser och inga bildspråk.
+Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokument).
 
-* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
-* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
-* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
-* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
+**Språk:** Normativt. Skriv i numrerade paragrafer med "ska" och "får". Använd definierade begrepp och samma ord för samma sak hela vägen. Passiv form är tillåten när den juridiska precisionen kräver det. Inga berättelser och inga bildspråk.
 
 ## Så är dokumentet uppbyggt
 
@@ -61,15 +57,6 @@ Stadgarna följer Svenska Fotbollförbundets normalstadgar för distriktsförbun
 
 En ändring skrivs med nuvarande och föreslagen lydelse bredvid varandra.
 
-## Hör inte hemma här
-
-- Rutiner och arbetssätt: arbetsordning eller processbeskrivning.
-- Beslutsmandat och belopp: delegationsordning.
-- Tävlingsregler: reglemente.
-- Roller i detalj: instruktion.
-- Principer och förhållningssätt: policy.
-- Förklaringar: styrmodellen.
-
 ## Att se upp för
 
 Stadgarna fylls med rutiner och detaljer som borde ligga i arbetsordning eller process.
@@ -81,10 +68,5 @@ Stadgarna fylls med rutiner och detaljer som borde ligga i arbetsordning eller p
 - [ ] Inga belopp, inga namngivna personer.
 - [ ] Begrepp definieras en gång och används lika överallt.
 - [ ] Ändringen levereras som förslag till årsmötet, med nuvarande och föreslagen lydelse bredvid varandra.
-
-
-## Dokumenten
-
-Alla stadgar i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

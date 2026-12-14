@@ -37,44 +37,23 @@ En arbetsordning beskriver hur ett organ arbetar inom sitt uppdrag, vad uppdrage
 - Förvaltas av det berörda organet eller en utsedd dokumentägare.
 - En ändring i ett delat block är en ändring i alla dokument som använder det. Den beslutas av distriktsstyrelsen och anges i beslutshistoriken i varje dokument.
 
-
 ## Så skriver du
+
+Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokument).
 
 **Språk:** Styrande. Skriv "ska". Korta meningar, aktiva verb och konkreta ord. Inga abstraktioner som svävar.
 
-* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
-* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
-* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
-* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
-
 ## Så är dokumentet uppbyggt
-
-Alla dokument av den här typen har samma rubriker i samma ordning.
 
 | Rubrik | Ska innehålla | Hör inte hemma här |
 |---|---|---|
-| Uppdrag | Vad organet gör och varifrån uppdraget kommer. Länk till stadgar eller beslut | Mandat och belopp (delegationsordning). Förklaring av organets roll i principen (styrmodellen) |
-| Ansvar och gränser | Vad organet ansvarar för, och vad det inte gör. Gränser mot andra organ | Steg (processbeskrivning). Rollers uppdrag (instruktion) |
-| Sammansättning | Vilka ingår, hur de utses, mandatperiod, ordförande, adjungerade | Det stadgarna redan anger (länka). Valet i sig (stadgar) |
-| Mötesformer | Frekvens, hur kallelse går till, digitala sammanträden | Kallelsetid, beslutsmässighet och utslagsröst som stadgarna anger (länka och utveckla, upprepa inte). Mötesdatum (bilaga: mötesplan) |
-| Beredning och ärenden | Hur ärenden väcks, bereds och sätts på dagordningen | Detaljerade steg (processbeskrivning) |
-| Beslut | Hur beslut fattas, reservation | Vad organet får besluta (delegationsordning). Röstregler som stadgarna anger (länka) |
-| Protokoll och dokumentation | Vem som för protokoll, justering, delning. Länk till styrmodellens sida | Mallar (bilaga) |
-| Jäv och oberoende | Hur jäv hanteras | Principer om oberoende (policy) |
-| Rapportering | Till vem, när och vad | Rapportens innehåll (bilaga: mall) |
-| Koppling till delegation | Länk till organets avsnitt i delegationsordningen | Egna mandat. Aldrig |
-| Översyn | När och hur |  |
+| Inledning | Organets uppdrag och grund i stadgarna, i några meningar | Bakgrund (styrmodellen) |
+| Ansvar | Organets ansvarsområden och gränser i punktform | Enskilda beslut och belopp (delegationsordning) |
+| Sammansättning | Antal, vem som utser, krav på ledamöterna | Rollernas uppgifter (instruktion) |
+| Sammanträden och rapportering | Hur ofta, var och till vem organet rapporterar | Regler för kallelse, beslut och protokoll (Arbetsordning för sammanträden) |
+| Mandat | Länk och tabell hämtade från delegationsordningen | Eget mandat. Aldrig |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades. Ändring i delat block anges här |  |
-
-## Hör inte hemma här
-
-- Beslutsmandat och belopp: delegationsordning.
-- Rollbeskrivningar och förväntningar på enskilda personer: instruktion.
-- Steg i ett flöde: processbeskrivning.
-- Principer och värderingar: policy.
-- Tävlingsregler: reglemente.
+| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 
@@ -90,22 +69,17 @@ Alla dokument av den här typen har samma rubriker i samma ordning.
 - [ ] Länkar till organets avsnitt i delegationsordningen.
 - [ ] Det gemensamma kommer från de delade blocken och är inte omskrivet i filen.
 - [ ] Det särskilda står bara i organets egen text och inte i blocken.
-- [ ] Uppdrag, ansvar och gränser, sammansättning, mötesformer, beredning, beslut, protokoll, jäv och rapportering finns med.
+- [ ] Ansvar, sammansättning, sammanträden och mandat finns med. Kallelse, beslut, protokoll och jäv länkas till Arbetsordning för sammanträden.
 - [ ] Inga rutiner som hör hemma i processbeskrivning.
 
 ## Exempel
 
-> **1. Uppdrag**
-> Tävlingskommittén ansvarar för att serier och tävlingar genomförs enligt reglementet. Uppdraget kommer från 4 kap. 3 § i stadgarna.
+> **Arbetsordning för tävlingskommittén**
+> Tävlingskommittén leder och samordnar tävlingsverksamheten i distriktet.
 >
-> **4. Mötesformer**
-> (infogat block: `kommitteer-motesformer.md`)
-
+> **Sammanträden och rapportering**
+> Kommittén sammanträder 4–6 gånger per år. Kallelse, beslut och protokoll följer Arbetsordning för sammanträden.
 
 *Illustration av formen. Uppdrag och frister fastställs av den som beslutar arbetsordningen.*
-
-## Dokumenten
-
-Alla arbetsordningar i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

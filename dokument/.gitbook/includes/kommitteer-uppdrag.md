@@ -2,6 +2,4 @@
 title: kommitteer-uppdrag
 ---
 
-Kommittén ansvarar för den löpande verksamheten inom sitt ansvarsområde. Kommittén ska prioritera frågor av övergripande och fotbollspolitisk karaktär inom ramen för beslutad strategi och verksamhetsinriktning.
-
-Kommittén ska följa det som distriktsstyrelsen har beslutat. Kommittén ska fullgöra och verka för att fastställda mål nås, och i övrigt följa givna uppdrag och angivna riktlinjer. Det sker genom överenskommen verksamhetsplan och budget.
+Kommittén driver den löpande verksamheten inom sitt område och arbetar mot de mål som distriktsstyrelsen har satt, genom beslutad verksamhetsplan och budget. Den prioriterar övergripande och fotbollspolitiska frågor. Distriktsstyrelsen ger uppdraget med stöd av [stadgarna 4 kap. 3 §](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-3-kommitteer-m.m.).

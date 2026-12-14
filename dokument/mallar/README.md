@@ -45,8 +45,4 @@ En mall visar hur ett återkommande dokument ska se ut, så att det blir lika oc
 | Så använder du mallen | Två till fem rader, och länk till de regler mallen bygger på |
 | Mallen | Rubriker, fält och exempeltext i hakparentes |
 
-## Dokumenten
-
-Alla mallar i dokumentarkivet finns som undersidor till den här sidan.
-
 Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

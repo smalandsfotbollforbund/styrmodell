@@ -2,8 +2,7 @@
 title: kommitteer-arbetsgrupper
 ---
 
-Kommittén kan tillsätta en arbetsgrupp eller en referensgrupp inom sin verksamhet. Rätten att tillsätta gruppen står i [delegationsordningen](https://styrning.smaland.football/dokument/delegationsordningar/delegationsordning-for-distriktsstyrelsen).
+Kommittén får tillsätta arbetsgrupper och referensgrupper enligt delegationsordningen.
 
-En arbetsgrupp är en undergrupp till kommittén. Minst hälften av arbetsgruppens ledamöter ska vara ledamöter i kommittén. Arbetsgruppen får inte ha fler ledamöter än kommittén. Arbetsgruppen fattar inga beslut. Den bereder frågor till kommittén. Instruktion för arbetsgruppen ska utfärdas.
-
-En referensgrupp är en förstärkning med mer detaljerad kunskap i ett särskilt ämnesområde. Medlemmarna bör därför vara specialister. En referensgrupp bör ha fler deltagare än kommittén, men kan ha färre. Referensgruppen arbetar på ett tidsbestämt uppdrag.
+* **Arbetsgrupp:** bereder frågor till kommittén och fattar inga beslut. Minst hälften av ledamöterna ska sitta i kommittén, och gruppen får inte vara större än kommittén. Kommittén ger gruppen en skriftlig instruktion.
+* **Referensgrupp:** specialister som förstärker kommittén i ett särskilt ämne, under en bestämd tid.

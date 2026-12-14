@@ -30,8 +30,6 @@ layout:
 
 Årsmötet är distriktets högsta beslutande organ. Här ser du vem som gör vad, och när, från att föreningarna informeras om motionsrätten på hösten till att den nya styrelsen har konstituerat sig.
 
-Årsmötet hålls första lördagen i mars. Platsen roterar mellan Kronobergs, Kalmar och Jönköpings län.
-
 ## Vem gör vad
 
 | Vem | Gör |

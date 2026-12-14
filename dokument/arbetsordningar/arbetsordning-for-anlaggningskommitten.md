@@ -1,6 +1,6 @@
 ---
 description: >-
-  Anläggningskommitténs uppdrag, sammansättning, arbetsformer och beslutanderätt.
+  Anläggningskommitténs ansvar, sammansättning, sammanträden och mandat.
 layout:
   width: default
   cover:
@@ -27,71 +27,34 @@ layout:
 
 # Arbetsordning för anläggningskommittén
 
-Den här arbetsordningen beskriver hur anläggningskommittén i Smålands Fotbollförbund arbetar. Den är till för kommitténs ledamöter, ordförande och sekreterare.
-
-## 1. Uppdrag
-
-Anläggningskommittén leder och samordnar anläggningsverksamheten i distriktet. Uppdraget kommer från [4 kap. 3 § i stadgarna](../stadgar/stadgar-for-smalands-fotbollforbund.md).
+Anläggningskommittén leder och samordnar anläggningsverksamheten i distriktet. Distriktsstyrelsen ser över arbetsordningen varje år, efter kommittéutvärderingen.
 
 {% include "../.gitbook/includes/kommitteer-uppdrag.md" %}
 
-## 2. Ansvar och gränser
+## Ansvar
 
-Kommittén ansvarar särskilt för:
-
-* Utbildning inom skötsel av anläggningar och grönytor
-* Att bevaka, utveckla och stötta anläggningstillgången
-* Dialog och träffar med anläggningsaktörer
-* Energi- och miljöfrågor inom anläggningsområdet
-
-Underlag saknas för gränser mot andra organ.
+* Utbildning i skötsel av anläggningar och grönytor.
+* Bevakning och utveckling av tillgången på anläggningar.
+* Dialog med anläggningsaktörer.
+* Energi- och miljöfrågor för anläggningar.
 
 {% include "../.gitbook/includes/kommitteer-arbetsgrupper.md" %}
 
-## 3. Sammansättning
+## Sammansättning
 
-Kommittén består av 4 till 6 ledamöter utöver ordföranden. Distriktsstyrelsen utser ordförande och kommitténs övriga ledamöter varje år vid sitt konstituerande sammanträde. Det följer av [4 kap. 3 § i stadgarna](../stadgar/stadgar-for-smalands-fotbollforbund.md).
+Ordförande och 4–6 ledamöter. Ledamöterna ska vara medlemmar i en förening i distriktet. Tillsammans bör deras föreningar spegla hela seriepyramiden.
 
-Sammansättningen ska präglas av mångfald och jämställdhet enligt [1 kap. 6 § i stadgarna](../stadgar/stadgar-for-smalands-fotbollforbund.md). Varje län inom distriktets verksamhetsområde ska vara representerat.
+{% include "../.gitbook/includes/kommitteer-sammansattning.md" %}
 
-Det är önskvärt att ledamöternas föreningar tillsammans representerar hela seriepyramiden och att ledamöternas erfarenheter och bakgrunder kompletterar varandra.
+## Sammanträden och rapportering
 
-Endast den som är medlem i en förening som tillhör distriktet får väljas som ledamot.
-
-
-{% include "../.gitbook/includes/kommitteer-roller.md" %}
-
-## 4. Mötesformer
-
-Kommittén ska sammanträda 4 till 6 gånger per verksamhetsår.
-
-{% include "../.gitbook/includes/kommitteer-motesformer.md" %}
-
-## 5. Beredning och ärenden
-
-{% include "../.gitbook/includes/kommitteer-beredning.md" %}
-
-## 6. Beslut
-
-{% include "../.gitbook/includes/kommitteer-beslut.md" %}
-
-## 7. Protokoll och dokumentation
-
-{% include "../.gitbook/includes/kommitteer-protokoll.md" %}
-
-## 8. Jäv och oberoende
-
-{% include "../.gitbook/includes/kommitteer-jav.md" %}
-
-## 9. Rapportering
+Kommittén sammanträder 4–6 gånger per år, så långt det går ute hos föreningarna. Kallelse, ärenden, beslut, protokoll och jäv följer [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md) och [Jävspolicy](../policyer/jav-och-intressekonflikter.md).
 
 {% include "../.gitbook/includes/kommitteer-rapportering.md" %}
 
-## 10. Koppling till delegation
+## Mandat
 
-Kommitténs beslutsmandat står i [Delegationsordning för distriktsstyrelsen, avsnittet Anläggningskommittén](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#anlaggningskommitten). Mandat som gäller alla kommittéer står i avsnittet [Alla kommittéer](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer). Den här arbetsordningen ger kommittén inget mandat.
-
-Tabellerna nedan hämtas direkt från delegationsordningen och uppdateras bara där.
+Kommittén beslutar bara det som står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#anlaggningskommitten). Tabellerna nedan hämtas därifrån.
 
 **Alla kommittéer**
 
@@ -101,18 +64,13 @@ Tabellerna nedan hämtas direkt från delegationsordningen och uppdateras bara d
 
 {% include "../.gitbook/includes/delegation-anlaggningskommitten.md" %}
 
-## 11. Översyn
+## Hör ihop med
 
-{% include "../.gitbook/includes/kommitteer-oversyn.md" %}
+* **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-3-kommitteer-m.m.)
+* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Arbetsordning för sammanträden](arbetsordning-for-sammantraden.md)
+* **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
 
-## 12. Hör ihop med
-
-* **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 3 §](../stadgar/stadgar-for-smalands-fotbollforbund.md)
-* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Instruktion för kommittéordförande](../instruktioner/instruktion-for-kommitteordforande.md), [Instruktion för kommittéledamot](../instruktioner/instruktion-for-kommitteledamot.md), [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md)
-* **Ersätter:** Arbets- och delegationsordning för anläggningskommittén (Word-dokument, delen om uppdrag, sammansättning och sammanträden)
-* **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer), [Arbetsgrupper](https://styrning.smaland.football/underliggande-organ/arbetsgrupper), [Referensgrupper](https://styrning.smaland.football/underliggande-organ/referensgrupper), [Möteshantering](https://styrning.smaland.football/arbetssatt/moteshantering), [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
-
-## 13. Beslutshistorik
+## Beslutshistorik
 
 | Datum | Beslut | Vad ändrades |
 | ----- | ------ | ------------ |

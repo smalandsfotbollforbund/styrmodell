@@ -37,34 +37,20 @@ En bilaga är stödmaterial som hjälper läsaren att förstå, använda eller t
 - Stödbilaga: beslutas av dokumentägaren.
 - Förvaltas av huvuddokumentets dokumentägare.
 
-
 ## Så skriver du
 
-**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel från Småland och skalan ska, bör och kan.
+Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokument).
 
-* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
-* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
-* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
-* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
-* Skalan: **ska** är ett krav, **bör** är en rekommendation som du kan avvika från med motivering, **kan** är en möjlighet.
+**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel. **Ska** är ett krav, **bör** en rekommendation som du kan avvika från med motivering och **kan** en möjlighet.
 
 ## Så är dokumentet uppbyggt
 
-Alla dokument av den här typen har samma rubriker i samma ordning.
-
 | Rubrik | Ska innehålla | Hör inte hemma här |
 |---|---|---|
-| Titel | "Bilaga N till [Huvuddokument]: [Innehåll]" |  |
-| Syfte | Vad bilagan hjälper dig med, i en mening |  |
-| Innehåll | Tabell, checklista, mall eller bild | Regler (policy, riktlinje, reglemente). Mandat (delegationsordning). Steg som styr (processbeskrivning) |
-| Så använder du den | Två till fem rader |  |
-| Hör ihop med | Huvuddokumentet och relaterade dokument |  |
-
-## Hör inte hemma här
-
-- Egna regler, normer eller mandat: rätt dokumenttyp enligt beslutsträdet.
-- Beslut: protokoll och dokumenten ovan.
+| Inledning | Vilket dokument bilagan hör till och hur den används | Egna regler. Aldrig |
+| Innehåll | Det stöd bilagan ger, till exempel tabeller med tidpunkter, med hänvisning per rad | Regler som inte finns i huvuddokumentet |
+| Hör ihop med | Länkar |  |
+| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
 
 ## Att se upp för
 
@@ -79,17 +65,12 @@ Alla dokument av den här typen har samma rubriker i samma ordning.
 
 ## Exempel
 
-> **Bilaga 1 till Arbetsordning för kommittéerna: Mötesplan**
-> Den här bilagan visar kommittéernas mötesdatum under året.
+> **Bilaga 1 till Arbetsordning för sammanträden: Sammanträdesplan**
+> Bilagan visar kommittéernas sammanträden under året.
 >
-> | Möte | Datum | Plats |
+> | Sammanträde | Datum | Plats |
 > |---|---|---|
 
-
 *Illustration av formen.*
-
-## Dokumenten
-
-Alla bilagor i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

@@ -30,7 +30,7 @@ layout:
 
 Representantskapsmötet är föreningarnas möte om distriktets tävlingsregler och seriesammansättning för seniorer. Här ser du vem som gör vad, och när, från att styrelsen bestämmer mötesform på hösten till att rapporten till årsmötet är skriven.
 
-Mötet hålls första söndagen i februari, som regel digitalt.
+Mötet hålls som regel digitalt.
 
 ## Vem gör vad
 

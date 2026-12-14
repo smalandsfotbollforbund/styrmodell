@@ -37,17 +37,11 @@ En processbeskrivning beskriver hur ett återkommande arbetsflöde går till fr�
 - Förvaltas av en processägare, en roll som ansvarar för att processen fungerar och hålls aktuell.
 - Översyn årligen i årscykeln, och efter varje genomförd cykel där något gick fel.
 
-
 ## Så skriver du
 
-**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel från Småland och skalan ska, bör och kan.
+Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokument).
 
-* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
-* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
-* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
-* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
-* Skalan: **ska** är ett krav, **bör** är en rekommendation som du kan avvika från med motivering, **kan** är en möjlighet.
+**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel. **Ska** är ett krav, **bör** en rekommendation som du kan avvika från med motivering och **kan** en möjlighet.
 
 ## Så är dokumentet uppbyggt
 
@@ -61,14 +55,6 @@ Alla processbeskrivningar har samma rubriker i samma ordning. Börja med en elle
 | Bra att veta | Regler, praxis och sådant som är lätt att missa, med länk till var regeln står | Egna mandat. Principer (policy) |
 | Hör ihop med | Länkar |  |
 | Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
-
-## Hör inte hemma här
-
-- Formellt mandat: stadgar eller delegationsordning.
-- Principer: policy.
-- Bedömning och tolkning: riktlinje.
-- Hur ett organ arbetar i allmänhet: arbetsordning.
-- Mallar och blanketter: bilaga.
 
 ## Att se upp för
 
@@ -97,9 +83,5 @@ Processen blir en praktisk sanning som i verkligheten står över arbetsordning 
 > | Årsmötet | Årsmötet | **Beslut** om motionen. |
 
 *Illustration av formen. Frister fastställs i de dokument som styr processen.*
-
-## Dokumenten
-
-Alla processbeskrivningar i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

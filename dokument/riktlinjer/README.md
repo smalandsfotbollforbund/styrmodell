@@ -37,40 +37,21 @@ En riktlinje konkretiserar en policy. Den visar hur policyns principer tillämpa
 - Förvaltas av policyns dokumentägare, om inte annat beslutats.
 - Översyn tillsammans med den policy den hänger på.
 
-
 ## Så skriver du
 
-**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel från Småland och skalan ska, bör och kan.
+Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokument).
 
-* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
-* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
-* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
-* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
-* Skalan: **ska** är ett krav, **bör** är en rekommendation som du kan avvika från med motivering, **kan** är en möjlighet.
+**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel. **Ska** är ett krav, **bör** en rekommendation som du kan avvika från med motivering och **kan** en möjlighet.
 
 ## Så är dokumentet uppbyggt
 
-Alla dokument av den här typen har samma rubriker i samma ordning.
-
 | Rubrik | Ska innehålla | Hör inte hemma här |
 |---|---|---|
-| Ingress | Vad riktlinjen hjälper dig att göra, i en mening |  |
-| Utgångspunkt | Policyn i en mening och en länk | Policyns text (länka, upprepa inte) |
-| Så tillämpar vi | Konkreta regler och rekommendationer, märkta ska, bör eller kan | Nya principer (policy). Beslutsmandat och belopp (delegationsordning). Steg för steg (processbeskrivning) |
-| Så bedömer vi | Kriterier för gränsfall och vad som väger tyngst | Vem som avgör (delegationsordning) |
-| Exempel | Tre till sex vardagssituationer och hur riktlinjen läses |  |
-| Undantag och frågor | Vem du frågar vid osäkerhet, med länk | Beslut om undantag (delegationsordning) |
-| Hör ihop med | Policyn, relaterade riktlinjer, processer, bilagor |  |
+| Inledning | Vad riktlinjen gäller och vilken policy den konkretiserar | Principerna själva (policy) |
+| Kriterier | Tabeller eller punkter med de krav som bedöms. Avsteg och vem som beslutar om dem | Steg och frister (processbeskrivning) |
+| Övriga avsnitt | Bara när innehållet behöver det, till exempel hur ett förtjänsttecken bärs | Upprepning av andra dokument |
+| Hör ihop med | Länkar |  |
 | Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
-
-## Hör inte hemma här
-
-- Bindande beslutsmandat: delegationsordning.
-- Fullständiga arbetsflöden: processbeskrivning.
-- Nya principer: policy.
-- Roller: instruktion.
-- Mallar och blanketter: bilaga.
 
 ## Att se upp för
 
@@ -92,16 +73,11 @@ Alla dokument av den här typen har samma rubriker i samma ordning.
 > **Riktlinje för trygga möten med barn**
 > Den här riktlinjen hjälper dig som leder barn att tillämpa Policy för trygghet.
 >
-> **Så tillämpar vi**
+> **Kriterier**
 > - Du ska aldrig vara ensam vuxen med ett enskilt barn i ett stängt rum.
 > - Du bör ha en andra ledare på plats vid träning och match.
 > - Du kan använda omklädningsrummets dörr som öppen samlingspunkt efter träningen.
 
-
 *Illustration av formen och tonen. Innehållet beslutas av den som äger policyn.*
-
-## Dokumenten
-
-Alla riktlinjer i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

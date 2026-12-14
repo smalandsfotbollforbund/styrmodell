@@ -1,6 +1,7 @@
 ---
 description: >-
-  Principer för hur distriktet hanterar, beslutar om och följer upp bidrag och projektmedel, med ansvar, transparens och god intern kontroll.
+  Distriktets ställningstaganden om bidrag och projektmedel: ändamål, beslut och
+  uppföljning.
 layout:
   width: default
   cover:
@@ -27,37 +28,26 @@ layout:
 
 # Policy för bidragsstöd
 
-Smålands Fotbollförbund hanterar bidragsmedel strukturerat, transparent och med tydlig uppföljning, eftersom pengarna i grunden tillhör rörelsen och föreningarna.
+Bidragsmedel tillhör i grunden rörelsen och föreningarna. Därför hanterar Smålands Fotbollförbund dem öppet, med budgetdisciplin och tydlig uppföljning. Policyn gäller alla bidrag och projektmedel som distriktet fördelar eller tar emot.
 
-## Därför har vi policyn
+## Ställningstaganden
 
-Distriktet fördelar och tar emot betydande bidragsmedel varje år för att utveckla den småländska fotbollen. Policyn anger ramar och principer för bidrag och projekt, tydliggör ansvaret mellan distriktsstyrelsen, presidiet, kommittéerna och kansliet och ska ge bättre uppföljning, budgetkontroll och måluppfyllelse. Arbetssättet ersätter den tidigare projektstödsgruppen.
+1. **Bidrag och projekt följer distriktets strategi, verksamhetsplan och budget.**
+2. **Varje bidrag används till det det beviljades för.**
+3. **Presidiet beslutar i bidrags- och projektärenden** enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#presidiet), och fastställer projektplanen för varje projekt.
+4. **Uppföljningen gäller både pengar och resultat** och ingår i den löpande budgetuppföljningen.
+5. **Avvikelser från projektplan eller budget rapporteras till presidiet,** som vid behov fattar nytt beslut.
 
-## Det här gäller
+## Ansvar och uppföljning
 
-1. Bidrag hanteras med respekt, transparens och budgetdisciplin.
-2. Bidrag och projekt ska ligga i linje med distriktets strategiska mål, verksamhetsplan och budget.
-3. Varje bidrag används för det ändamål det har beviljats för.
-4. Uppföljningen omfattar både det ekonomiska utfallet och det verksamhetsmässiga resultatet, och ingår i den löpande budgetuppföljningen.
-5. Avvikelser från projektplan eller ekonomiska ramar rapporteras till presidiet, som vid behov fattar nya beslut.
+Distriktsstyrelsen har det yttersta ansvaret. Distriktschefen leder hanteringen, enligt [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md).
 
-## Omfattning
-
-Policyn gäller alla bidrag och projektmedel som distriktet fördelar eller tar emot.
-
-## Ansvar
-
-Distriktsstyrelsen har det yttersta ansvaret och ansvarar för att bidragsverksamheten följer policyn. Presidiet beslutar i bidrags- och projektärenden enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#presidiet). Distriktschefen arbetsleder hanteringen, enligt [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md).
-
-## Så följer vi upp
-
-Kansliet redovisar regelbundet till presidiet och distriktsstyrelsen: beviljade bidrag och status, budgetutfall och prognos, pågående och avslutade projekt samt avvikelser från beslut eller policy. En årlig sammanställning görs i samband med verksamhetsberättelsen och årsbokslutet, och när ett projektbidrag slutrapporteras.
+Kansliet redovisar regelbundet till presidiet och distriktsstyrelsen: beviljade bidrag, budgetutfall och prognos, projektens status och avvikelser. En årlig sammanställning görs till verksamhetsberättelsen och bokslutet.
 
 ## Hör ihop med
 
 * **Vilar på:** [Stadgar för Smålands Fotbollförbund, 4 kap. 2 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-2-aligganden)
-* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md), [Instruktion för distriktschef](../instruktioner/instruktion-for-distriktschef.md)
-* **Ersätter:** Projektstödsgruppen
+* **Hör ihop med:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Arbetsordning för presidiet](../arbetsordningar/arbetsordning-for-presidiet.md)
 
 ## Beslutshistorik
 

@@ -1,6 +1,6 @@
 ---
 description: >-
-  Vad som förväntas av dig som är ordförande i en av distriktets kommittéer.
+  Kommittéordförandens ansvar och mandat.
 layout:
   width: default
   cover:
@@ -27,65 +27,35 @@ layout:
 
 # Instruktion för kommittéordförande
 
-Den här instruktionen beskriver vad som förväntas av dig som är ordförande i en av distriktets kommittéer. Den gäller i alla kommittéer.
+Du leder kommitténs arbete så att uppdraget från distriktsstyrelsen blir gjort. Distriktsstyrelsen utser dig. Du är också ledamot, så [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md) gäller även dig.
 
-## 1. Uppdraget
+## Ditt ansvar
 
-Du leder kommitténs arbete så att uppdraget från distriktsstyrelsen blir gjort.
+* Du kallar till och leder sammanträdena enligt [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md), och utser justerare.
+* Du ser till att ärenden är beredda och att kallelse och protokoll görs, tillsammans med sekreteraren.
+* Du bevakar att besluten verkställs.
+* Du tar fram kommitténs del av verksamhetsplan och budget, enligt [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md).
+* Du ser till att nya ledamöter får introduktion och att ledamöterna får utbildning.
+* Du håller styrelsens kontaktperson informerad och deltar i kommittéordförandenas samarbetsmöten (TFG) två gånger per år.
+* Du representerar distriktet när distriktsstyrelsen har beslutat det.
+* Du leder med öppenhet, så att avvikande uppfattningar kommer fram, och håller arbetet inom strategi, verksamhetsplan och budget.
 
-## 2. Din plats i organisationen
+## Ditt mandat
 
-Distriktsstyrelsen utser dig och är din uppdragsgivare. Du är också ledamot i kommittén, så allt i [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md) gäller även dig. Vice ordföranden ersätter dig när du har förhinder.
+Du får besluta i ärenden som är för brådskande för att vänta på kommittén, enligt [delegationsordningen, Alla kommittéer](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer). Du anmäler beslutet vid nästa sammanträde. Vid förhinder ersätter vice ordföranden dig.
 
-{% include "../.gitbook/includes/kommitteer-arbetsordningar.md" %}
+## Det här gör du inte
 
-## 3. Ditt ansvar
-
-* Du leder kommitténs arbete och sammanträden så att alla kommer till tals och besluten blir tydliga. Sammanträdena följer [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md), där det också står hur du utser justerare.
-* Du kallar till sammanträde enligt kommitténs sammanträdesplan.
-* Du ser till att ärenden och underlag är beredda i god tid före sammanträdet.
-* Du ser tillsammans med sekreteraren till att kallelse och protokoll upprättas inför och efter varje sammanträde.
-* Du bevakar att kommitténs beslut verkställs.
-* Du ansvarar tillsammans med handläggaren för att kommitténs del av verksamhetsplan och budget tas fram enligt [Process för verksamhetsplan och budget](../processbeskrivningar/process-for-verksamhetsplan-och-budget.md).
-* Du ser till att nya ledamöter får en introduktion och att ledamöterna får relevant utbildning inom kommitténs område.
-* Du representerar distriktet vid konferenser och sammanträden när distriktsstyrelsen har beslutat det.
-* Du deltar i de möten som distriktsstyrelsen kallar till.
-
-## 4. Ditt mandat
-
-Du får besluta i ärenden som är så brådskande att distriktsstyrelsens beslut inte kan avvaktas, enligt [delegationsordningen, avsnittet Alla kommittéer](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#alla-kommitteer). Övriga beslut fattar kommittén gemensamt.
-
-## 5. Vad vi förväntar oss
-
-* Du är ett föredöme för Smålands Fotbollförbund och verkar för att utveckla den småländska fotbollen.
-* Du leder med öppenhet och ser till att avvikande uppfattningar kommer fram.
-* Du håller kommitténs arbete inom beslutad strategi, verksamhetsplan och budget.
-
-## 6. Det här gör du inte
-
-* Du fattar inte beslut på egen hand utöver mandatet i brådskande ärenden.
-* Du ger inte kansliets personal uppdrag vid sidan av distriktschefens arbetsledning. Behov tar du upp med handläggaren eller distriktschefen.
+* Du ger inte kansliets personal uppdrag. Behov tar du upp med handläggaren eller distriktschefen.
 * Du tar inte över frågor som hör till en annan kommitté eller till distriktsstyrelsen.
 
-## 7. Samverkan och rapportering
+## Hör ihop med
 
-* Du samarbetar med kommitténs handläggare, sekreterare och vice ordförande, och med styrelsens kontaktperson för kommittén.
-* Du håller styrelsens kontaktperson informerad. Kommitténs protokoll är distriktsstyrelsens löpande insyn i kommittén.
-* Du deltar i kommittéordförandenas samarbetsmöten (TFG) med distriktschefen och en representant för distriktsstyrelsen två gånger per år.
-* Beslut i brådskande ärenden anmäler du vid distriktsstyrelsens nästa sammanträde.
+* **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [arbetsordningen för din kommitté](../arbetsordningar/README.md)
+* **Hör ihop med:** [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md)
+* **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
 
-## 8. Stöd och villkor
-
-Du får stöd av kommitténs handläggare och av distriktschefen. Ersättning till kommittéernas ledamöter beslutas av distriktsstyrelsen.
-
-## 9. Hör ihop med
-
-* **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), arbetsordningen för din kommitté
-* **Hör ihop med:** [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md), [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md), [Instruktion för distriktschef](instruktion-for-distriktschef.md)
-* **Ersätter:** Befattningsbeskrivning för kommittéordförande (Word-dokument) och delen om ordförande i arbets- och delegationsordningarna för kommittéerna
-* **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer), [Ansvar och roller](https://styrning.smaland.football/organisation/ansvar-och-roller)
-
-## 10. Beslutshistorik
+## Beslutshistorik
 
 | Datum | Beslut | Vad ändrades |
 | ----- | ------ | ------------ |

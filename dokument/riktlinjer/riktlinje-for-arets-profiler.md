@@ -1,6 +1,6 @@
 ---
 description: >-
-  Kategorier och kriterier för distriktets årliga utnämningar av årets profiler.
+  Kategorier och kriterier för årets profiler.
 layout:
   width: default
   cover:
@@ -27,17 +27,9 @@ layout:
 
 # Riktlinje för årets profiler
 
-Riktlinjen hjälper dig att nominera, bedöma och utse årets profiler.
+Årets profil är en person, grupp, förening eller anläggning som har utmärkt sig extra under säsongen. Mottagaren ska tillhöra en förening i distriktet, och varje utnämning har en motivering. Riktlinjen konkretiserar [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md).
 
-## Utgångspunkt
-
-Utmärkelser delas ut på tydliga grunder och prövas av utmärkelseutskottet innan distriktsstyrelsen beslutar, enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md).
-
-## Så tillämpar vi
-
-Årets profil tilldelas en person, en grupp personer, en förening eller en anläggning som utmärkt sig extra under säsongen. Mottagaren ska tillhöra en förening som är ansluten till Smålands Fotbollförbund. Varje utnämning ska ha en motivering.
-
-### Kategorier och kriterier
+## Kategorier och kriterier
 
 | Kategori | Kriterier |
 |---|---|
@@ -48,20 +40,12 @@ Utmärkelser delas ut på tydliga grunder och prövas av utmärkelseutskottet in
 | Årets domartalang | Är en god representant för fotbollens värdegrund och fair play. Har dömt minst ett år som distriktsdomare i sin domarklubb och är under 25 år. Utbildar och utvecklar sig och är en positiv resurs i domarklubben. Domarklubben bedömer att personen har potential som både huvuddomare och assisterande domare. |
 | Årets anläggning | Har byggts eller byggts om under säsongen. Är hållbar, bland annat i fråga om energi, klimat och miljö, och skapar en trygg miljö. Uppmuntrar och underlättar fotbollsspel och skapar engagemang. Är en betydande mötesplats för flera målgrupper. |
 
-Vem som nominerar, bereder och beslutar, och när och var utmärkelserna delas ut, står i [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md).
-
-## Så bedömer vi
-
-Distriktsstyrelsen får i undantagsfall göra avsteg från kravet att mottagaren ska tillhöra en ansluten förening, för extraordinära insatser.
-
-## Undantag och frågor
-
-Frågor om nomineringar besvaras av kansliet.
+Distriktsstyrelsen får i undantagsfall utse en mottagare utanför distriktets föreningar, för extraordinära insatser. Hur nominering, beredning och beslut går till står i [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md).
 
 ## Hör ihop med
 
 * **Vilar på:** [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md)
-* **Hör ihop med:** [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md)
+* **Hör ihop med:** [Process för årets profiler](../processbeskrivningar/process-for-arets-profiler.md), [Arbetsordning för utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md)
 
 ## Beslutshistorik
 

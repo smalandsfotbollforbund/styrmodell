@@ -1,6 +1,6 @@
 ---
 description: >-
-  Ramar och principer för hur distriktets likvida medel får placeras och hur ansvaret fördelas mellan årsmöte, styrelse och firmatecknare.
+  Distriktets ställningstaganden om hur likvida medel får placeras.
 layout:
   width: default
   cover:
@@ -27,36 +27,21 @@ layout:
 
 # Policy för finansiella placeringar
 
-Smålands Fotbollförbund förvaltar sina tillgångar tryggt, långsiktigt och utan onödiga risker, eftersom medlen i grunden tillhör rörelsen och föreningarna.
+Distriktets medel tillhör i grunden rörelsen och föreningarna. Därför placeras de tryggt och utan risktagande. Policyn gäller alla distriktets likvida medel och kompletterar stadgarna om firmateckning ([1 kap. 7 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-7-firmateckning)) och styrelsens ansvar för medlen ([4 kap. 2 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-2-aligganden)).
 
-## Därför har vi policyn
+## Ställningstaganden
 
-Distriktets tillgångar ska trygga en långsiktig ekonomi och göra det möjligt att fortsätta utveckla den småländska fotbollen. Policyn anger ramar för hur likvida medel får placeras och kompletterar stadgarna om firmateckning ([1 kap. 7 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-7-firmateckning)) och styrelsens ansvar för distriktets medel ([4 kap. 2 §](../stadgar/stadgar-for-smalands-fotbollforbund.md#id-2-aligganden)).
+1. **Säkerhet går före avkastning.** Kapitalets värde ska bevaras över tid.
+2. **Medel placeras bara som bankmedel hos svensk bank med statlig insättningsgaranti:** på fasträntekonto och på transaktionskonto för den löpande verksamheten.
+3. **Andra placeringar är inte tillåtna,** till exempel aktier, fonder, strukturerade produkter, utländsk valuta, lån eller krediter. Ska det ändras, ändrar distriktsstyrelsen först den här policyn.
+4. **Ränteintäkterna går till den ordinarie verksamheten.**
 
-## Det här gäller
+## Ansvar och uppföljning
 
-1. Kapitalets värde bevaras över tid. Säkerhet går före avkastning, och distriktet tar inga större finansiella risker.
-2. Medel placeras på ett sätt som stödjer fotbollens värdegrund och distriktets ändamål. Distriktet spekulerar inte i värdepapper, fonder, aktier eller andra riskbärande tillgångar.
-3. Medel får placeras som bankmedel hos svensk bank med statlig insättningsgaranti, på fasträntekonto (rörelsekapitalkonto) och på transaktionskonto för den löpande verksamheten.
-4. Andra placeringsformer, som aktier, fonder, strukturerade produkter, utländsk valuta, lån eller krediter, är inte tillåtna. Ändras placeringsformerna ska distriktsstyrelsen först ändra den här policyn.
-5. Ränteintäkter går till den ordinarie verksamheten.
-
-## Omfattning
-
-Policyn gäller all hantering och placering av distriktets ekonomiska medel.
-
-## Ansvar
-
-* Årsmötet fastställer principerna för den ekonomiska förvaltningen genom stadgarna och budgeten.
-* Distriktsstyrelsen ansvarar för att policyn följs och beslutar om tillämpningen, om ändrade placeringsformer och om rapporteringen.
-* Firmatecknarna verkställer placeringar inom policyn och [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#bankfullmakt-och-betalningar). De beslutar inte om nya placeringsformer utan distriktsstyrelsens godkännande.
-* Ekonomiskt ansvarig tjänsteperson följer upp, kontrollerar och redovisar tillgångarna.
-
-## Så följer vi upp
-
-* Ekonomiskt ansvarig redovisar varje år till distriktsstyrelsen placeringar och saldo per 31 december, ränteintäkter under året och eventuella avvikelser från policyn.
-* Distriktsstyrelsen följer upp placeringarna i samband med årsbokslutet, och prövar omplacering när marknadsförutsättningar eller bankvillkor ändras.
-* Revisorerna granskar varje år att medlen hanteras enligt policyn och stadgarna. Avvikelser rapporteras till distriktsstyrelsen och årsmötet.
+* Distriktsstyrelsen ansvarar för att policyn följs.
+* Firmatecknarna placerar inom policyn och [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#bankfullmakt-och-betalningar).
+* Ekonomiskt ansvarig tjänsteperson redovisar varje år till styrelsen saldo per 31 december, ränteintäkter och eventuella avvikelser. Styrelsen följer upp i samband med bokslutet.
+* Revisorerna granskar varje år att medlen hanteras enligt policyn.
 
 ## Hör ihop med
 

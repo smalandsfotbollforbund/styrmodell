@@ -37,41 +37,22 @@ En instruktion beskriver uppdrag, ansvar, mandat och förväntningar för en per
 - Förvaltas av dokumentägare enligt beslut, normalt den som rollen rapporterar till.
 - Översyn vid varje mandatperiodsskifte och när rollen förändras.
 
-
 ## Så skriver du
 
-**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel från Småland och skalan ska, bör och kan.
+Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokument).
 
-* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
-* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
-* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
-* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
-* Skalan: **ska** är ett krav, **bör** är en rekommendation som du kan avvika från med motivering, **kan** är en möjlighet.
+**Språk:** Vägledande och operativt. Skriv till läsaren med du. Använd konkreta exempel. **Ska** är ett krav, **bör** en rekommendation som du kan avvika från med motivering och **kan** en möjlighet.
 
 ## Så är dokumentet uppbyggt
 
-Alla dokument av den här typen har samma rubriker i samma ordning.
-
 | Rubrik | Ska innehålla | Hör inte hemma här |
 |---|---|---|
-| Uppdraget | En mening om vad rollen finns till för |  |
-| Din plats i organisationen | Vem du rapporterar till och samarbetar med. Länk till styrarkitekturen | Organisationens struktur i detalj (styrmodellen). Organets arbetsformer (arbetsordning) |
-| Ditt ansvar | Vad du ansvarar för. Punktlista, konkreta verb | Steg (processbeskrivning) |
-| Ditt mandat | Länk till rätt avsnitt i delegationsordningen | Egna mandat och belopp (delegationsordning) |
-| Vad vi förväntar oss | Hur du arbetar, värdegrund och förhållningssätt | Principer i sig (policy). Bedömningar (riktlinje) |
-| Det här gör du inte | Tydliga gränser mot andra roller |  |
-| Samverkan och rapportering | Vem, när och hur | Organets arbetsformer (arbetsordning) |
-| Stöd och villkor | Vilket stöd du får. Länkar till beslut om ersättning | Anställningsvillkor (anställningsavtal). Belopp (beslut eller delegationsordning) |
-| Hör ihop med | Arbetsordning för organet, delegationsordning, relevanta policyer |  |
+| Inledning | Rollens uppdrag i en mening, vem som utser och var rollen finns | Organets uppdrag (arbetsordning) |
+| Ditt ansvar | Konkreta uppgifter i punktform, skrivna till rollen med du | Steg i ett flöde (processbeskrivning) |
+| Ditt mandat | Bara när rollen har mandat: kort, med länk till delegationsordningen | Nytt mandat. Aldrig |
+| Det här gör du inte | Bara när gränsen behöver sägas | Allmänna regler för alla (arbetsordning för sammanträden) |
+| Hör ihop med | Länkar |  |
 | Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
-
-## Hör inte hemma här
-
-- Organets uppdrag, sammansättning och arbetssätt: arbetsordning.
-- Nytt beslutsmandat: delegationsordning.
-- Steg i ett flöde: processbeskrivning.
-- Anställningsvillkor: anställningsavtal.
 
 ## Att se upp för
 
@@ -82,7 +63,7 @@ Befattningsbeskrivningen börjar användas som mandatdokument utan koppling till
 - [ ] Rollen beskrivs, inte personen.
 - [ ] Det handlar om en roll eller funktion, inte ett organ.
 - [ ] Mandatavsnittet länkar till delegationsordningens avsnitt och innehåller inga egna mandat.
-- [ ] Det finns ett avsnitt om vad rollen inte gör.
+- [ ] Gränserna för rollen är tydliga.
 - [ ] Rapporteringsvägen stämmer med styrarkitekturen och ansvarsmatrisen.
 - [ ] Inga anställningsvillkor.
 - [ ] Du-tilltal genom hela dokumentet.
@@ -95,11 +76,6 @@ Befattningsbeskrivningen börjar användas som mandatdokument utan koppling till
 > **Ditt mandat**
 > Dina beslutsrättigheter står i Delegationsordning för distriktsstyrelsen. Här står bara hur du använder dem.
 
-
 *Illustration av formen och tonen.*
-
-## Dokumenten
-
-Alla instruktioner i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

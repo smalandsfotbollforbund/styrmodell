@@ -1,6 +1,6 @@
 ---
 description: >-
-  Vad som förväntas av dig som är sekreterare i en av distriktets kommittéer.
+  Kommittésekreterarens ansvar.
 layout:
   width: default
   cover:
@@ -27,55 +27,28 @@ layout:
 
 # Instruktion för kommittésekreterare
 
-Den här instruktionen beskriver vad som förväntas av dig som är sekreterare i en av distriktets kommittéer. Den gäller i alla kommittéer.
+Du dokumenterar kommitténs sammanträden så att besluten går att följa. Distriktschefen utser dig. Du är adjungerad i kommittén, med yttrande- och förslagsrätt men utan rösträtt.
 
-## 1. Uppdraget
+## Ditt ansvar
 
-Du dokumenterar kommitténs arbete och sammanträden så att besluten går att följa.
-
-## 2. Din plats i organisationen
-
-Distriktschefen utser dig. Du är adjungerad i kommittén, vilket betyder att du har yttrande- och förslagsrätt men inte rösträtt. Du arbetar nära kommittéordföranden.
-
-{% include "../.gitbook/includes/kommitteer-arbetsordningar.md" %}
-
-## 3. Ditt ansvar
-
-* Du skriver protokoll från kommitténs sammanträden enligt [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md) och med [Mall: Föredragningslista och protokoll](../mallar/protokoll.md).
+* Du hjälper ordföranden med kallelse, lokal och det praktiska kring sammanträdet.
+* Du skriver protokollet enligt [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md) och [Mall: Föredragningslista och protokoll](../mallar/protokoll.md), och har det klart för justering i tid.
 * Du läser igenom föregående protokoll vid punkt 4 och håller beslutsloggen i Hippoly aktuell.
-* Du informerar kansliet om kommitténs beslut.
-* Du arkiverar protokoll och handlingar så att de är lätta att hitta för distriktets förtroendevalda och anställda.
-* Du hjälper ordföranden före, under och efter sammanträdena, till exempel med kallelse, lokal och det praktiska kring sammanträdet.
+* Du informerar kansliet om besluten och arkiverar protokoll och handlingar.
 
-## 4. Ditt mandat
+I sekreteraruppdraget rapporterar du till ordföranden, i övrigt till distriktschefen.
 
-Du har inget eget beslutsmandat och ingen rösträtt i kommittén.
-
-## 5. Vad vi förväntar oss
-
-* Protokollet är tydligt och visar vad som beslutats, vem som ansvarar och vad som ska följas upp.
-* Protokollet är klart för justering i så god tid att justeringen hinner ske inom den tid arbetsordningen anger.
-
-## 6. Det här gör du inte
+## Det här gör du inte
 
 * Du ändrar inte innebörden i ett beslut när du skriver protokollet. Är något oklart frågar du ordföranden.
 
-## 7. Samverkan och rapportering
+## Hör ihop med
 
-Du samarbetar med kommittéordföranden. I sekreteraruppdraget rapporterar du till ordföranden, och i ditt arbete i övrigt till distriktschefen.
+* **Vilar på:** [arbetsordningen för din kommitté](../arbetsordningar/README.md)
+* **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md)
+* **Förklaras i styrmodellen:** [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
 
-## 8. Stöd och villkor
-
-Du får tillgång till protokollverktyget och stöd av distriktschefen.
-
-## 9. Hör ihop med
-
-* **Vilar på:** arbetsordningen för din kommitté
-* **Hör ihop med:** [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md), [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
-* **Ersätter:** Delen om sekreterare i arbets- och delegationsordningarna för kommittéerna (Word-dokument)
-* **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer), [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
-
-## 10. Beslutshistorik
+## Beslutshistorik
 
 | Datum | Beslut | Vad ändrades |
 | ----- | ------ | ------------ |
