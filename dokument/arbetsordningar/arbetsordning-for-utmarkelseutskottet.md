@@ -40,10 +40,9 @@ Utmärkelseutskottet ska
 
 * ta emot förslag från de beredande kommittéerna, föreningarna och kansliet,
 * pröva förslagen mot kriterierna i [Riktlinje för förtjänsttecken](../riktlinjer/riktlinje-for-fortjansttecken.md), [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) och [Riktlinje för hedersutnämnanden](../riktlinjer/riktlinje-for-hedersutnamnanden.md),
-* besluta i de ärenden som är delegerade till utskottet,
 * lämna ett samlat och motiverat förslag till distriktsstyrelsen.
 
-Kommittéerna bereder nomineringarna inom sina verksamhetsområden enligt delegationsordningen. De samlar in nomineringar från föreningar, allmänheten och RF-SISU Småland, tar fram egna och lämnar ett förslag till utskottet. Utskottet beslutar bara i de ärenden som står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet). Övriga utmärkelser beslutar distriktsstyrelsen om, och hedersutnämnanden beslutar årsmötet om.
+Kommittéerna bereder nomineringarna inom sina verksamhetsområden enligt delegationsordningen. De samlar in nomineringar från föreningar, allmänheten och RF-SISU Småland, tar fram egna och lämnar ett förslag till utskottet. Utskottet fattar inga egna beslut om utmärkelser. Distriktsstyrelsen beslutar, och hedersutnämnanden beslutar årsmötet om.
 
 ## 3. Sammansättning
 
@@ -59,7 +58,7 @@ Utmärkelseutskottet meddelar kommittéerna och kansliet när förslagen ska var
 
 ## 6. Beslut
 
-Utmärkelseutskottet lämnar förslag till distriktsstyrelsen. I delegerade ärenden beslutar utskottet och anmäler besluten vid styrelsens nästa sammanträde enligt [delegationsordningen, avsnitt 6](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#id-6.-dokumentation-och-aterrapportering).
+Utmärkelseutskottet lämnar förslag. Distriktsstyrelsen beslutar.
 
 ## 7. Protokoll och dokumentation
 
@@ -71,15 +70,11 @@ En ledamot som har en nära relation till en föreslagen person eller förening 
 
 ## 9. Rapportering
 
-Utmärkelseutskottet rapporterar till presidiet, som för utskottets förslag vidare till distriktsstyrelsen. Delegerade beslut anmäls vid styrelsens nästa sammanträde.
+Utmärkelseutskottet rapporterar till presidiet, som för utskottets förslag vidare till distriktsstyrelsen.
 
 ## 10. Koppling till delegation
 
-Utskottets beslutanderätt står i [Delegationsordning för distriktsstyrelsen, avsnittet Utmärkelseutskottet](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet). Där står också kommittéernas förslag till nomineringar.
-
-Tabellen nedan hämtas direkt från delegationsordningen och uppdateras bara där.
-
-{% include "../.gitbook/includes/delegation-utmarkelseutskottet.md" %}
+Utmärkelseutskottet har ingen delegerad beslutanderätt. Distriktsstyrelsen beslutar om distriktets utmärkelser, enligt [Policy för utmärkelser](../policyer/policy-for-utmarkelser.md). Vilken kommitté som bereder vilken kategori står i [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md).
 
 ## 11. Översyn
 

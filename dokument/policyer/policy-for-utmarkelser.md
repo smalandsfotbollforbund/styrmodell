@@ -37,7 +37,7 @@ Utmärkelser är ett sätt att visa uppskattning för ett arbete som ofta görs 
 
 1. Utmärkelser delas ut för betydande insatser för fotbollen och för den som är en god representant för fotbollens värdegrund och fair play.
 2. Alla förslag och nomineringar prövas av [utmärkelseutskottet](../arbetsordningar/arbetsordning-for-utmarkelseutskottet.md), som är jury, innan beslut fattas. Beredningen görs i regel av en kommitté.
-3. Distriktsstyrelsen beslutar om distriktets utmärkelser och om distriktets förslag till Svenska Fotbollförbundet. Beslut som är delegerade står i [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md#utmarkelseutskottet).
+3. Distriktsstyrelsen beslutar om distriktets utmärkelser och om distriktets förslag till Svenska Fotbollförbundet.
 4. Årsmötet beslutar om utnämnande till hedersordförande och hedersledamot, efter förslag från distriktsstyrelsen.
 5. Varje utmärkelse har en motivering.
 6. Distriktsstyrelsen får i undantagsfall göra avsteg från kriterierna för den som gjort betydande eller extraordinära insatser.
@@ -48,7 +48,7 @@ Policyn gäller distriktets förtjänsttecken och diplom, årets profiler, heder
 
 ## Ansvar
 
-Distriktsstyrelsen ansvarar för att policyn följs och beslutar om riktlinjerna som hör till den. Utmärkelseutskottet ansvarar för beredningen. Distriktschefen ansvarar för att ansökningar tas emot och att utmärkelserna administreras.
+Distriktsstyrelsen ansvarar för att policyn följs och beslutar om riktlinjerna som hör till den. Utmärkelseutskottet är jury. Distriktschefen ansvarar för att ansökningar tas emot och att utmärkelserna administreras.
 
 ## Så följer vi upp
 

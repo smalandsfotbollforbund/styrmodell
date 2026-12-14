@@ -6,9 +6,9 @@ title: tidplan-arets-profiler
 
 | Vad | När |
 |---|---|
-| Tävlingskommitténs förslag till utmärkelseutskottet, framtaget tillsammans med Sportjournalisternas Klubb Småland | Senast 1 oktober |
-| Utmärkelseutskottets förslag till distriktsstyrelsen | Så snart utskottet har prövat förslaget |
-| Distriktsstyrelsens beslut | Senast 20 oktober, per capsulam eller vid ett sammanträde |
+| Kansliets förslag till utmärkelseutskottet, framtaget tillsammans med Sportjournalisternas Klubb Småland | Senast 1 oktober |
+| Utmärkelseutskottets förslag till presidiet | Senast två veckor före distriktsstyrelsens beslut |
+| Distriktsstyrelsens beslut | Vid ett sammanträde i oktober, före de högsta seriernas sista hemmaomgång |
 | Utdelning | Vid de högsta seriernas sista hemmamatcher och tillsammans med Sportjournalisternas Klubb Småland |
 
 **Övriga kategorier**

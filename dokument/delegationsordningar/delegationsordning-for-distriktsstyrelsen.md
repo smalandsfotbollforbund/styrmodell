@@ -87,7 +87,7 @@ Distriktsstyrelsen får delegera sin beslutanderätt i närmare angivna ärenden
 
 ### Utmärkelseutskottet
 
-{% include "../.gitbook/includes/delegation-utmarkelseutskottet.md" %}
+Utmärkelseutskottet har ingen delegerad beslutanderätt. Utskottet är jury och lämnar förslag. Distriktsstyrelsen beslutar om distriktets utmärkelser och om distriktets förslag till Svenska Fotbollförbundet. Årsmötet beslutar om hedersutnämnanden.
 
 
 ### Bankfullmakt och betalningar
