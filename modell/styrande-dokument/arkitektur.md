@@ -59,14 +59,14 @@ Ett dokument ska börja med rätt dokumenttyp. Annars blir det svårt att veta o
 | Dokumenttyp            | Används till                                                              | Beslutas normalt av                                                           | Förvaltas normalt av                       |
 | ---------------------- | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------ |
 | **Stadgar**            | Grundstruktur, medlemsdemokrati, organ och mandat                         | Årsmötet                                                                      | Distriktsstyrelsen                         |
-| **Policy**             | Övergripande principer och viljeinriktning inom ett område                | Distriktsstyrelsen, om inte frågan bör beslutas av årsmötet                   | Distriktschef eller utsedd dokumentägare   |
-| **Arbetsordning**      | Hur ett organ arbetar inom sitt uppdrag                                   | Distriktsstyrelsen, om inte annat följer av stadgar eller särskilt beslut     | Berört organ eller utsedd dokumentägare    |
-| **Delegationsordning** | Vem som får fatta beslut i vilka ärenden                                  | Distriktsstyrelsen                                                            | Distriktschef eller utsedd dokumentägare   |
-| **Instruktion**        | Ansvar, mandat och förväntningar för roll eller funktion                  | Distriktsstyrelsen eller distriktschef inom given ram                         | Dokumentägare enligt beslut                |
-| **Riktlinje**          | Vägledning för tillämpning och bedömning                                  | Distriktsstyrelsen, distriktschef eller ansvarigt organ beroende på fråga     | Dokumentägare enligt beslut                |
-| **Processbeskrivning** | Hur ett återkommande arbetsflöde genomförs steg för steg                  | Distriktschef, distriktsstyrelsen eller ansvarigt organ beroende på betydelse | Processägare eller dokumentägare           |
-| **Reglemente**         | Mer fasta regler för ett organ, en funktion eller ett område              | Beslutande nivå enligt fråga och mandat                                       | Dokumentägare enligt beslut                |
-| **Bilaga**             | Stödmaterial, översikter, mallar, checklistor och kompletterande underlag | Följer huvuddokumentet eller beslutas av dokumentägare                        | Dokumentägare                              |
+| **Policy**             | Övergripande principer och viljeinriktning inom ett område                | Distriktsstyrelsen, om inte frågan bör beslutas av årsmötet                   | Distriktschefen håller aktuell |
+| **Arbetsordning**      | Hur ett organ arbetar inom sitt uppdrag                                   | Distriktsstyrelsen, om inte annat följer av stadgar eller särskilt beslut     | Distriktschefen håller aktuell |
+| **Delegationsordning** | Vem som får fatta beslut i vilka ärenden                                  | Distriktsstyrelsen                                                            | Distriktschefen håller aktuell |
+| **Instruktion**        | Ansvar, mandat och förväntningar för roll eller funktion                  | Distriktsstyrelsen | Distriktschefen håller aktuell |
+| **Riktlinje**          | Vägledning för tillämpning och bedömning                                  | Distriktsstyrelsen | Distriktschefen håller aktuell |
+| **Processbeskrivning** | Hur ett återkommande arbetsflöde genomförs steg för steg                  | Distriktsstyrelsen | Distriktschefen håller aktuell |
+| **Reglemente**         | Tävlings- och representationsbestämmelser | Representantskapet | Distriktschefen håller aktuell |
+| **Bilaga**             | Stödmaterial, översikter, mallar, checklistor och kompletterande underlag | Följer huvuddokumentet | Distriktschefen håller aktuell |
 | **Externt dokument**   | Dokument som påverkar distriktet men beslutas av annan aktör              | Extern part                                                                   | Bevakas av utsedd funktion inom distriktet |
 
 {% hint style="warning" %}
@@ -135,6 +135,8 @@ Policy passar när distriktet behöver tala om vad som ska gälla på principiel
 
 En arbetsordning beskriver hur ett organ arbetar inom sitt uppdrag. Den kan reglera uppdrag, sammansättning, mötesformer, beredning, protokoll, jäv, återrapportering och koppling till delegation.
 
+Distriktet har en arbetsordning per organtyp: för distriktsstyrelsen med presidiet, för kommittéerna och för arbetsutskotten. Det som är gemensamt för organtypen står en gång, och därefter det som är särskilt för varje organ. Regler som gäller alla sammanträden står i en gemensam arbetsordning för sammanträden.
+
 En arbetsordning ska inte ge ett organ större mandat än vad stadgar, årsmöte, representantskap eller distriktsstyrelse medger.
 
 </details>
@@ -181,11 +183,13 @@ Den bör ange syfte, startpunkt, slutpunkt, huvudsteg, roller, ansvar, beslutspu
 
 <details>
 
-<summary><strong>Reglemente används när reglerna behöver vara fastare</strong></summary>
+<summary><strong>Reglemente är tävlingsreglerna, rutiner ligger under styrdokumenten</strong></summary>
 
-Reglemente kan användas när ett organ, en funktion eller ett område behöver mer fasta regler än vad en arbetsordning, instruktion eller riktlinje ger.
+Hos oss är reglementen tävlings- och representationsbestämmelserna, som representantskapsmötet beslutar. De utgår från SvFF:s gemensamma mall.
 
-Reglemente ska användas med eftertanke. Om dokumentet främst beskriver hur ett organ arbetar är arbetsordning ofta rätt dokumenttyp. Om dokumentet främst anger beslutanderätt är delegationsordning rätt dokumenttyp.
+Ett organs uppdrag och arbetsform står i en arbetsordning, inte i ett reglemente. Beslutanderätt står i delegationsordningen.
+
+**Rutiner** är nivån under styrdokumenten. De beskriver hur kansliet gör rent praktiskt för att verkställa inom ramarna. Distriktschefen ansvarar för dem, och de ligger inte i dokumentarkivet.
 
 </details>
 
@@ -219,10 +223,9 @@ Om en rutin, mall eller checklista börjar avgöra mandat, ansvar eller beslut s
 
 ## Varje dokument visar var det hör hemma
 
-Ett dokument börjar med titeln och en inledande mening om vad det är och för vem. Det avslutas med två fasta avsnitt:
+Ett dokument börjar med titeln och en inledande mening om vad det är och för vem. Det avslutas med **Hör ihop med**, som samlar länkarna: vad dokumentet vilar på, vad som konkretiserar det, vad det hör ihop med och var det förklaras i styrmodellen.
 
-* **Hör ihop med** samlar länkarna: vad dokumentet vilar på, vad som konkretiserar det, vad det hör ihop med och var det förklaras i styrmodellen.
-* **Beslutshistorik** visar vilket beslut som fastställde eller ändrade dokumentet, och när.
+När dokumentet fastställs eller ändras skrivs beslutet in sist, som en hänvisning till sammanträde och ärende, till exempel "Fastställd av distriktsstyrelsen 2027-03, ärende 8.1". Distriktsstyrelsen beslutar och ansvarar för alla styrdokument. Distriktschefen håller dem aktuella och föreslår ändringar. Hela ändringshistoriken finns i GitHub.
 
 Då går det att se direkt om dokumentet är rätt typ, rätt beslutat och rätt placerat. Hur varje dokumenttyp är uppbyggd står på typens egen sida i [dokumentarkivet](https://styrning.smaland.football/dokument).
 
@@ -248,7 +251,7 @@ Ett dokument ska inte bara skapas. Det ska också kunna hållas aktuellt.
 
 {% columns %}
 {% column %}
-#### Dokumentägaren ska veta
+#### Den som håller dokumentet aktuellt ska veta
 
 vad dokumentet reglerar,
 

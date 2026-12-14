@@ -28,11 +28,9 @@ layout:
 
 # Krishanteringsplan
 
-## Syfte
+Planen beskriver hur Smålands Fotbollförbund aktiverar och genomför krishantering. Den ska vara känd av presidiet och distriktschefen och hållas uppdaterad.
 
-Den här planen beskriver hur Smålands Fotbollförbund aktiverar och genomför krishantering. Den ska vara känd av presidiet och distriktschefen och hållas uppdaterad.
-
-Principerna för krishantering finns i styrmodellen under Processer och arbetssätt.
+Principerna förklaras i styrmodellen under [Krishantering](https://styrning.smaland.football/arbetssatt/krishantering). Presidiets roll står i [Arbetsordning för distriktsstyrelsen](../arbetsordningar/arbetsordning-for-distriktsstyrelsen.md#presidiet).
 
 ## Krishändelsekategorier och trösklar
 

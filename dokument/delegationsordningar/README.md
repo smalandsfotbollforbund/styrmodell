@@ -33,44 +33,25 @@ En delegationsordning anger vem som får fatta beslut i vilka typer av ärenden.
 
 ## Beslut och förvaltning
 
-- Beslutas av distriktsstyrelsen. Vidaredelegering beslutas av distriktschefen inom given ram.
-- Förvaltas av distriktschefen eller en utsedd dokumentägare.
+- Beslutas av distriktsstyrelsen. Vidaredelegering är inte tillåten.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 - Ses över årligen och när organisation eller stadgar ändras.
-
 
 ## Så skriver du
 
-**Språk:** Styrande. Skriv "ska". Korta meningar, aktiva verb och konkreta ord. Inga abstraktioner som svävar.
+Läs först [Så skriver vi alla dokument](../README.md#sa-skriver-vi-alla-dokument).
 
-* Skriv i distriktets röst: klart, varmt och konkret. En mening, en tanke.
-* Skriv bara det som hör till dokumenttypen. Det som hör hemma i ett annat dokument länkar du till, i stället för att skriva det igen.
-* Följ rubrikerna nedan i samma ordning. Skriv ingen egen innehållsförteckning. Sidans meny visar den.
-* Avsluta alltid med Hör ihop med och Beslutshistorik. Beslutshistoriken fylls i när beslutet är fattat.
-* Är du osäker på var något hör hemma, fråga dig vilken fråga texten svarar på. Svaret avgör dokumenttypen.
+**Språk:** Styrande. Skriv "ska". Korta meningar, aktiva verb och konkreta ord. Inga abstraktioner som svävar.
 
 ## Så är dokumentet uppbyggt
 
-Alla dokument av den här typen har samma rubriker i samma ordning.
-
 | Rubrik | Ska innehålla | Hör inte hemma här |
 |---|---|---|
-| Grund och principer | Vad delegation är, kort. Länk till styrmodellens sida Delegation | Principerna i sin helhet (styrmodellen) |
-| Så läser du tabellerna | Förklaring av begreppen beslutar, bereder, yttrar sig, och vad en gräns betyder | Rollbeskrivningar (instruktion) |
-| Delegationstabeller | Ett avsnitt per delegat. Tabell med kolumnerna Ärende, Beslutar, Gräns, Återrapportering, Grund | Hur beslutet fattas i praktiken (processbeskrivning). Arbetsformer (arbetsordning). Principer (policy) |
-| Det som inte får delegeras | Sådant som följer av stadgarna eller är förbehållet årsmöte, representantskap eller distriktsstyrelsen | Förklaringar av stadgarna (styrmodellen) |
-| Vidaredelegering | När den är tillåten och hur den dokumenteras | Distriktschefens egen delegation (eget dokument) |
-| Dokumentation och återrapportering | Hur delegerade beslut loggas och rapporteras till distriktsstyrelsen | Protokollrutiner (arbetsordning, processbeskrivning) |
-| Giltighet och ändring | När den gäller och vem som kan ändra den |  |
+| Inledning | Vad delegationsordningen gäller, grunden i stadgarna och hur tabellerna läses | Principer om delegation (styrmodellen) |
+| Ett avsnitt per organ | Tabell: nummer, ärende, beslutar, gräns, återrapportering, grund | Hur organet arbetar (arbetsordning) |
+| Det som inte delegeras | Beslut som ligger hos andra organ eller inte får delegeras |  |
+| Återrapportering | Hur delegationsbeslut dokumenteras och anmäls |  |
 | Hör ihop med | Länkar |  |
-| Beslutshistorik | Tabell: datum, beslut, vad ändrades |  |
-
-## Hör inte hemma här
-
-- Arbetsbeskrivning och förväntningar: instruktion.
-- Rutiner och steg: processbeskrivning.
-- Hur ett organ sammanträder: arbetsordning.
-- Principer om vad vi vill: policy.
-- Bedömningar och gränsfall: riktlinje.
 
 ## Att se upp för
 
@@ -90,13 +71,8 @@ Delegation sprids över många dokument och blir omöjlig att överblicka. All d
 
 | Ärende | Beslutar | Gräns | Återrapportering | Grund |
 |---|---|---|---|---|
-| Inköp inom beslutad budget | Distriktschef | Belopp enligt styrelsens beslut | Kvartalsvis till distriktsstyrelsen | Styrelsebeslut § (nr) |
-
+| Inköp inom beslutad budget | Distriktschef | Belopp enligt styrelsens beslut | Kvartalsvis till distriktsstyrelsen | Sammanträde 2027-03, ärende 8.1 |
 
 *Illustration av formen. Belopp och paragrafer hämtas ur beslutade dokument.*
-
-## Dokumenten
-
-Alla delegationsordningar i dokumentarkivet finns som undersidor till den här sidan.
 
 Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

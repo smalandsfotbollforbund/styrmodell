@@ -1,7 +1,7 @@
 ---
 description: >-
-  Regler för hur jäv och intressekonflikter hanteras i Smålands
-  Fotbollförbunds styrelse och underliggande organ.
+  Distriktets ställningstagande om jäv: när någon är jävig och hur jäv hanteras
+  och protokollförs.
 layout:
   width: default
   cover:
@@ -28,45 +28,20 @@ layout:
 
 # Jävspolicy
 
-## Syfte
+Beslut i Smålands Fotbollförbund fattas sakligt och utan personliga intressen, så att förtroendet för distriktets organ består. Policyn gäller ledamöter i distriktsstyrelsen, presidiet, kommittéerna och utskotten.
 
-Den här policyn syftar till att säkra att beslut i Smålands Fotbollförbund fattas objektivt och att förtroendet för styrelse, kommittéer och andra organ upprätthålls.
+## Ställningstaganden
 
-## Vad är jäv?
+1. **Den som kan misstänkas vara partisk är jävig.** Det gäller till exempel när ledamoten eller en närstående är part i ärendet, har ett ekonomiskt intresse i utgången, eller är engagerad i en berörd förening på ett sätt som ger ett personligt intresse.
+2. **Den som är jävig anmäler det innan ärendet börjar behandlas,** lämnar sammanträdet och deltar varken i diskussion eller beslut.
+3. **Är ledamoten osäker tas frågan upp öppet.** Ordföranden kan be om synpunkter, men ledamoten gör själv den slutliga bedömningen.
+4. **Jäv syns i protokollet:** att jäv anmäldes, av vem och i vilket ärende.
 
-En person är jävig i ett ärende om det finns omständigheter som kan rubba förtroendet för personens opartiskhet. Det gäller till exempel om:
+## Ansvar och uppföljning
 
-- Ärendet rör en förening där ledamoten är engagerad på ett sätt som ger ett personligt intresse i utgången
-- Ledamoten eller en närstående person är part i ärendet
-- Ledamoten har ett ekonomiskt intresse i utgången
-- Det finns andra omständigheter som ger anledning att ifrågasätta opartiskheten
+Ordföranden ansvarar för att jäv hanteras rätt under sammanträdet. Sekreteraren protokollför. Distriktsstyrelsen ser över policyn minst vart tredje år.
 
-## Anmälningsskyldighet
+## Hör ihop med
 
-Den som bedömer sig vara jävig ska:
-
-1. Anmäla jävet till ordföranden **innan** ärendet börjar behandlas
-2. Lämna sammanträdet under handläggningen av ärendet
-3. Inte delta i diskussion eller beslut om ärendet
-
-Om en ledamot är osäker på om jäv föreligger ska frågan lyftas öppet i organet. Ordföranden kan inhämta synpunkter, men den slutliga bedömningen görs av den enskilde ledamoten.
-
-## Protokollföring
-
-Av protokollet ska framgå:
-
-- Att jäv anmälts
-- Vem som lämnat sammanträdet
-- I vilket ärende
-
-## Gäller för
-
-Policyn gäller ledamöter i distriktsstyrelse, presidium, kommittéer och arbetsutskott.
-
-## Ansvar
-
-Ordföranden ansvarar för att jävsfrågor hanteras korrekt under sammanträdet. Sekreteraren ansvarar för att jävsanmälningar protokollförs.
-
-## Fastställd av
-
-Distriktsstyrelsen. Revideras vid behov och minst var tredje år.
+* **Hör ihop med:** [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md)
+* **Förklaras i styrmodellen:** [Beredning, beslut och verkställighet](https://styrning.smaland.football/arbetssatt/beredning-beslut-och-verkstallighet)

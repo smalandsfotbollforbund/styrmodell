@@ -34,10 +34,6 @@ En plan beskriver hur distriktet ska agera i en viss situation, till exempel vid
 ## Beslut och förvaltning
 
 - Beslutas av distriktsstyrelsen.
-- Förvaltas av distriktschefen.
-
-## Dokumenten
-
-Alla planer i dokumentarkivet finns som undersidor till den här sidan.
+- Hålls aktuell av distriktschefen, som föreslår ändringar till distriktsstyrelsen.
 
 Hur stödmaterial förhåller sig till styrdokumenten förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur#stodmaterial-far-inte-bli-dold-styrning). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

@@ -30,7 +30,7 @@ layout:
 ## Så använder du mallen
 
 * Mallen gäller sammanträden i distriktsstyrelsen, presidiet, kommittéerna och utskotten. Föredragningslistan har samma punkter och numrering som protokollet.
-* Reglerna för ordningen, ärendetyperna, numreringen, skrivreglerna och offentligheten står i [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md). Mallen visar hur det ser ut när reglerna följs.
+* Reglerna för ordningen, ärendetyperna, numreringen, skrivreglerna och vad som inte står i protokollet står i [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md). Mallen visar hur det ser ut när reglerna följs.
 * Orden som markeras förklaras i [begreppslistan, avsnittet Protokollspråk](https://styrning.smaland.football/readme/begreppslista#protokollsprak).
 
 ## Mallen
@@ -123,5 +123,5 @@ Hakparenteser ersätts med rätt uppgift. Står det [organet] skriver du organet
 ## Hör ihop med
 
 * **Bygger på:** [Arbetsordning för sammanträden](../arbetsordningar/arbetsordning-for-sammantraden.md)
-* **Hör ihop med:** [Jävspolicy](../policyer/jav-och-intressekonflikter.md), [Instruktion för kommittésekreterare](../instruktioner/instruktion-for-kommittesekreterare.md), [Mall: Styrningsrapport](styrningsrapport.md)
+* **Hör ihop med:** [Jävspolicy](../policyer/jav-och-intressekonflikter.md), [Instruktion för sekreterare](../instruktioner/instruktion-for-sekreterare.md), [Mall: Styrningsrapport](styrningsrapport.md)
 * **Förklaras i styrmodellen:** [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
