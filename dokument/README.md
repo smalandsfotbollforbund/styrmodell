@@ -34,11 +34,11 @@ Varje organ har en arbetsordning som samlar allt om organet: uppdrag, sammansät
 |---|---|---|
 | Distriktsstyrelsen | [Delegationsordning för distriktsstyrelsen](delegationsordningar/delegationsordning-for-distriktsstyrelsen.md) | [Distriktschef](instruktioner/instruktion-for-distriktschef.md) |
 | Presidiet | [Arbetsordning för presidiet](arbetsordningar/arbetsordning-for-presidiet.md) | |
-| Anläggningskommittén | [Arbetsordning för anläggningskommittén](arbetsordningar/arbetsordning-for-anlaggningskommitten.md) | [Kommittéordförande](instruktioner/instruktion-for-kommitteordforande.md), [vice kommittéordförande](instruktioner/instruktion-for-vice-kommitteordforande.md), [kommittésekreterare](instruktioner/instruktion-for-kommittesekreterare.md), [kommittéledamot](instruktioner/instruktion-for-kommitteledamot.md) |
+| Anläggningskommittén | [Arbetsordning för anläggningskommittén](arbetsordningar/arbetsordning-for-anlaggningskommitten.md) | [Kommittéordförande](instruktioner/instruktion-for-kommitteordforande.md), [vice kommittéordförande](instruktioner/instruktion-for-vice-kommitteordforande.md), [kommittésekreterare](instruktioner/instruktion-for-kommittesekreterare.md), [kommittéledamot](instruktioner/instruktion-for-kommitteledamot.md), [styrelsens kontaktperson](instruktioner/instruktion-for-styrelsens-kontaktperson.md) |
 | Domarkommittén | [Arbetsordning för domarkommittén](arbetsordningar/arbetsordning-for-domarkommitten.md) | Som ovan, och [samordnare i domarkommittén](instruktioner/instruktion-for-samordnare-i-domarkommitten.md) |
 | Föreningskommittén | [Arbetsordning för föreningskommittén](arbetsordningar/arbetsordning-for-foreningskommitten.md) | Som för anläggningskommittén |
 | Tävlingskommittén | [Arbetsordning för tävlingskommittén](arbetsordningar/arbetsordning-for-tavlingskommitten.md) | Som för anläggningskommittén |
 | Utvecklingskommittén | [Arbetsordning för utvecklingskommittén](arbetsordningar/arbetsordning-for-utvecklingskommitten.md) | Som för anläggningskommittén |
 | Utmärkelseutskottet | [Arbetsordning för utmärkelseutskottet](arbetsordningar/arbetsordning-for-utmarkelseutskottet.md) | |
 
-Återkommande tidpunkter under året finns samlade i [Bilaga 1 till stadgarna: Återkommande tidpunkter](bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md).
+Vad varje dokumenttyp är och innehåller står på typens egen introsida, till exempel [Om policyer](policyer/page-6.md). Återkommande tidpunkter under året finns samlade i [Bilaga 1 till stadgarna: Återkommande tidpunkter](bilagor/bilaga-stadgar-for-smalands-fotbollforbund-arscykel.md).

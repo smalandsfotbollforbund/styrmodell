@@ -35,7 +35,7 @@ Du stödjer kommittéordföranden och ersätter ordföranden vid förhinder.
 
 ## 2. Din plats i organisationen
 
-Kommittén utser dig inom sig. Du är ledamot i kommittén, så allt i [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md) gäller även dig. När du ersätter ordföranden gäller [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md).
+Distriktsstyrelsen utser dig. Du är ledamot i kommittén, så allt i [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md) gäller även dig. När du ersätter ordföranden gäller [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md).
 
 {% include "../.gitbook/includes/kommitteer-arbetsordningar.md" %}
 
@@ -70,7 +70,7 @@ Du får stöd av kommittéordföranden och kommitténs handläggare. Ersättning
 ## 9. Hör ihop med
 
 * **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), arbetsordningen för din kommitté
-* **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
+* **Hör ihop med:** [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md), [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer)
 
 ## 10. Beslutshistorik

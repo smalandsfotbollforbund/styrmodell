@@ -76,7 +76,7 @@ Du får en introduktion till kommittén och till hur Smålands Fotbollförbund a
 ## 9. Hör ihop med
 
 * **Vilar på:** arbetsordningen för din kommitté
-* **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Jävspolicy](../policyer/jav-och-intressekonflikter.md)
+* **Hör ihop med:** [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md), [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Jävspolicy](../policyer/jav-och-intressekonflikter.md)
 * **Ersätter:** Befattningsbeskrivning för kommittéledamot (Word-dokument)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer), [Ansvar och roller](https://styrning.smaland.football/organisation/ansvar-och-roller)
 

@@ -161,6 +161,11 @@ Självständigt organ valt av årsmötet för att pröva disciplinära ärenden 
 | **Adjungerad**                         | Person som deltar i ett möte utan att vara formellt vald ledamot. Har inte rösträtt om inte annat följer av beslut eller reglering. |
 | **Firmatecknare**                      | Person eller personer som har rätt att underteckna avtal och handlingar för distriktets räkning enligt beslut.                      |
 | **Hedersordförande och hedersledamot** | Hedersbetygelser inom Smålands Fotbollförbund. De ger inte i sig beslutsmandat.                                                     |
+| **Vice kommittéordförande** | Ledamot som ersätter kommittéordföranden vid förhinder. Utses av distriktsstyrelsen. |
+| **Kommittésekreterare** | Person som dokumenterar en kommittés sammanträden. Utses av distriktschefen och är adjungerad. |
+| **Kontaktperson** | Ledamot i distriktsstyrelsen som är länken mellan styrelsen och en kommitté. |
+| **Föredragande** | Den som presenterar ett ärende och dess underlag vid ett sammanträde. |
+| **Handläggare** | Tjänsteperson på kansliet som bereder och administrerar ärenden inom ett område. |
 
 {% hint style="warning" %}
 En person kan bära flera roller i fotbollen. I styrningen behöver det ändå vara tydligt vilken roll personen agerar i för stunden.
@@ -243,6 +248,18 @@ Strukturer och arbetssätt som ska säkerställa ordning, spårbarhet, riskhante
 | **Röstlängd**                       | Förteckning över röstberättigade föreningar och deras rösttal.                                                 |
 | **Ansvarsfrihet**                   | Årsmötets beslut om huruvida distriktsstyrelsen ska beviljas ansvarsfrihet för den tid som granskningen avser. |
 | **Per capsulam**                    | Beslut som fattas utan ordinarie sammanträde. Ska dokumenteras och anmälas enligt gällande ordning.            |
+| **Beslutanderätt** | Rätten att fatta beslut i en viss fråga. Följer av stadgar, beslut eller delegationsordning. |
+| **Beslutsmässig** | Ett sammanträde är beslutsmässigt när tillräckligt många ledamöter är närvarande enligt stadgar eller arbetsordning. |
+| **Konstituerande sammanträde** | Det första sammanträdet efter val, där organet fördelar uppdrag och fattar de beslut som behövs för att kunna arbeta. |
+| **Föredragningslista** | Listan över ärenden som ska behandlas vid ett sammanträde. Kallas också dagordning. |
+| **Bordläggning** | Beslut att skjuta upp ett ärende till ett senare sammanträde. |
+| **Reservation** | En ledamots markering i protokollet att hon eller han inte står bakom ett beslut. |
+| **Utslagsröst** | Ordförandens röst avgör vid lika röstetal, om inte annat följer av stadgarna. |
+| **Beslutsformat** | Sättet att skriva beslut i protokoll: beslutar, uppdrar eller noterar. |
+| **Justering** | Granskning och godkännande av protokollet, som visar att det stämmer med det som beslutades. |
+| **Expediera** | Skicka ett beslut eller en handling till dem som berörs, så att beslutet kan verkställas. |
+| **Verkställa** | Genomföra ett fattat beslut. |
+| **Delegat** | Den som har fått beslutanderätt genom delegation. |
 | **Dialogmöte, forum eller rådslag** | Icke-beslutande mötesplatser för dialog, förankring eller kunskapsinhämtning.                                  |
 
 ## Dokumenttyper

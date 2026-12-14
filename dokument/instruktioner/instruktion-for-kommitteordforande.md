@@ -69,8 +69,8 @@ Du får besluta i ärenden som är så brådskande att distriktsstyrelsens beslu
 
 ## 7. Samverkan och rapportering
 
-* Du samarbetar med kommitténs handläggare, sekreterare och vice ordförande.
-* Kommitténs protokoll är distriktsstyrelsens löpande insyn i kommittén.
+* Du samarbetar med kommitténs handläggare, sekreterare och vice ordförande, och med styrelsens kontaktperson för kommittén.
+* Du håller styrelsens kontaktperson informerad. Kommitténs protokoll är distriktsstyrelsens löpande insyn i kommittén.
 * Du deltar i kommittéordförandenas samarbetsmöten (TFG) med distriktschefen och en representant för distriktsstyrelsen två gånger per år.
 * Beslut i brådskande ärenden anmäler du vid distriktsstyrelsens nästa sammanträde.
 
@@ -81,7 +81,7 @@ Du får stöd av kommitténs handläggare och av distriktschefen. Ersättning ti
 ## 9. Hör ihop med
 
 * **Vilar på:** [Delegationsordning för distriktsstyrelsen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md), arbetsordningen för din kommitté
-* **Hör ihop med:** [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md), [Instruktion för distriktschef](instruktion-for-distriktschef.md)
+* **Hör ihop med:** [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md), [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittésekreterare](instruktion-for-kommittesekreterare.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md), [Instruktion för distriktschef](instruktion-for-distriktschef.md)
 * **Ersätter:** Befattningsbeskrivning för kommittéordförande (Word-dokument) och delen om ordförande i arbets- och delegationsordningarna för kommittéerna
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer), [Ansvar och roller](https://styrning.smaland.football/organisation/ansvar-och-roller)
 

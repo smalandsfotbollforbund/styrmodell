@@ -44,7 +44,7 @@ Processen startar när föreningarna nominerar och avslutas när distriktsstyrel
 | Distriktschef | Processägare. Ser till att nomineringarna samlas in och att besluten kommuniceras. |
 | Föreningarnas styrelser | Får nominera i alla kategorier. |
 | Kommittéerna | Föreslår och är jury i sina kategorier enligt [delegationsordningen](../delegationsordningar/delegationsordning-for-distriktsstyrelsen.md). För årets spelare sker det tillsammans med Sportjournalisterna i Småland. |
-| Utmärkelseutskottet | Bereder kommittéernas förslag samlat. |
+| Utmärkelseutskottet | Bereder kommittéernas förslag samlat och rapporterar till presidiet. |
 | Distriktsstyrelsen | Beslutar. |
 
 ## 4. Översikt
@@ -59,11 +59,11 @@ Processen startar när föreningarna nominerar och avslutas när distriktsstyrel
 
 | Steg | Vem | Vad görs | När | Underlag och resultat | Beslutspunkt eller kontrollpunkt |
 |---|---|---|---|---|---|
-| 1 | Kansliet | Informerar föreningarna om nomineringen | Under sommaren | Nyhet och formulär | |
+| 1 | Kansliet | Informerar föreningarna om nomineringen | Augusti | Nyhet och formulär | |
 | 2 | Föreningarnas styrelser | Nominerar till den kommitté som har förslagsrätt i kategorin | Enligt tidplanen | Nomineringar | |
 | 3 | Kommittéerna | Prövar nomineringarna mot kriterierna i [Riktlinje för årets profiler](../riktlinjer/riktlinje-for-arets-profiler.md) och lämnar ett motiverat förslag | Enligt tidplanen | Förslag till utmärkelseutskottet | |
-| 4 | Utmärkelseutskottet | Bereder förslagen samlat | Efter att förslagen kommit in | Förslag till distriktsstyrelsen | Kontrollpunkt: varje förslag har en motivering |
-| 5 | Distriktsstyrelsen | Beslutar | Enligt tidplanen | Beslut | Beslutspunkt |
+| 4 | Utmärkelseutskottet | Bereder förslagen samlat och lämnar dem till presidiet, som för dem vidare till distriktsstyrelsen | Enligt tidplanen | Förslag till distriktsstyrelsen | Kontrollpunkt: varje förslag har en motivering |
+| 5 | Distriktsstyrelsen | Beslutar | Decembersammanträdet | Beslut | Beslutspunkt |
 | 6 | Kansliet | Meddelar mottagarna och kommunicerar utnämningarna | Efter beslut | Besked och nyhet | |
 
 ## 6. Beslutspunkter

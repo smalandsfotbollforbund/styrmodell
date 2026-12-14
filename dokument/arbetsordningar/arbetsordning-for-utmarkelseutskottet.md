@@ -47,7 +47,7 @@ Kommittéerna föreslår nomineringar inom sina verksamhetsområden enligt deleg
 
 ## 3. Sammansättning
 
-Distriktsstyrelsen utser ordförande och ledamöter. Underlag saknas för sammansättning och mandatperiod.
+Distriktsstyrelsen utser utskottets ordförande och ledamöter vid det konstituerande sammanträdet.
 
 ## 4. Mötesformer
 
@@ -71,7 +71,7 @@ En ledamot som har en nära relation till en föreslagen person eller förening 
 
 ## 9. Rapportering
 
-Utmärkelseutskottet rapporterar till distriktsstyrelsen genom sina förslag och genom anmälan av delegerade beslut.
+Utmärkelseutskottet rapporterar till presidiet, som för utskottets förslag vidare till distriktsstyrelsen. Delegerade beslut anmäls vid styrelsens nästa sammanträde.
 
 ## 10. Koppling till delegation
 

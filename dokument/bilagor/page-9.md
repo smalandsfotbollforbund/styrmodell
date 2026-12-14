@@ -27,12 +27,35 @@ layout:
 
 # Om bilagor
 
-Bilagor är stödmaterial som hjälper läsaren att förstå, använda eller tillämpa styrmodellen.
+En bilaga är stödmaterial som hjälper läsaren att förstå, använda eller tillämpa ett styrdokument. En bilaga har aldrig egna normer och fattar aldrig egna beslut. Den hör alltid till ett huvuddokument.
 
-**Används för:** Organisationsschema, möteskalender, källförteckning, mallar, checklistor, ansvarstabeller och översikter.
+**Svarar på frågan:** Vad hjälper mig att använda dokumentet?
 
-**Används inte för:** Självständiga normer eller beslut.
+## Beslut och förvaltning
 
-**Risk att se upp för:** Att en bilaga börjar användas som ett styrande dokument utan att vara beslutad som sådant.
+- Beslutsbilaga: följer huvuddokumentet.
+- Stödbilaga: beslutas av dokumentägaren.
+- Förvaltas av huvuddokumentets dokumentägare.
 
-Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur).
+**Språk:** Vägledande och operativt: du-tilltal och skalan ska, bör, kan.
+
+## Så är dokumentet uppbyggt
+
+Alla dokument av den här typen har samma rubriker i samma ordning.
+
+| Rubrik | Ska innehålla | Hör inte hemma här |
+|---|---|---|
+| Titel | "Bilaga N till [Huvuddokument]: [Innehåll]" |  |
+| Syfte | Vad bilagan hjälper dig med, i en mening |  |
+| Innehåll | Tabell, checklista, mall eller bild | Regler (policy, riktlinje, reglemente). Mandat (delegationsordning). Steg som styr (processbeskrivning) |
+| Så använder du den | Två till fem rader |  |
+| Hör ihop med | Huvuddokumentet och relaterade dokument |  |
+
+## Hör inte hemma här
+
+- Egna regler, normer eller mandat: rätt dokumenttyp enligt beslutsträdet.
+- Beslut: protokoll och dokumenten ovan.
+
+## Att se upp för
+
+Hur dokumenttyperna hänger ihop förklaras i [Arkitektur för styrande dokument](https://styrning.smaland.football/styrande-dokument/arkitektur). Vad orden betyder står i [Begreppslistan](https://styrning.smaland.football/readme/begreppslista).

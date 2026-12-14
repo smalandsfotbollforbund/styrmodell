@@ -35,7 +35,7 @@ Du dokumenterar kommitténs arbete och sammanträden så att besluten går att f
 
 ## 2. Din plats i organisationen
 
-Kommittén utser dig inom sig. Du är ledamot i kommittén, så allt i [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md) gäller även dig. Du arbetar nära kommittéordföranden.
+Distriktschefen utser dig. Du är adjungerad i kommittén, vilket betyder att du har yttrande- och förslagsrätt men inte rösträtt. Du arbetar nära kommittéordföranden.
 
 {% include "../.gitbook/includes/kommitteer-arbetsordningar.md" %}
 
@@ -48,7 +48,7 @@ Kommittén utser dig inom sig. Du är ledamot i kommittén, så allt i [Instrukt
 
 ## 4. Ditt mandat
 
-Du har samma mandat som övriga ledamöter. Rollen som sekreterare ger inget eget beslutsmandat.
+Du har inget eget beslutsmandat och ingen rösträtt i kommittén.
 
 ## 5. Vad vi förväntar oss
 
@@ -61,16 +61,16 @@ Du har samma mandat som övriga ledamöter. Rollen som sekreterare ger inget ege
 
 ## 7. Samverkan och rapportering
 
-Du samarbetar med kommittéordföranden och kommitténs handläggare. Du rapporterar till ordföranden.
+Du samarbetar med kommittéordföranden. I sekreteraruppdraget rapporterar du till ordföranden, och i ditt arbete i övrigt till distriktschefen.
 
 ## 8. Stöd och villkor
 
-Du får tillgång till protokollverktyget och stöd av kommitténs handläggare. Ersättning till kommittéernas ledamöter beslutas av distriktsstyrelsen.
+Du får tillgång till protokollverktyget och stöd av distriktschefen.
 
 ## 9. Hör ihop med
 
 * **Vilar på:** arbetsordningen för din kommitté
-* **Hör ihop med:** [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
+* **Hör ihop med:** [Instruktion för styrelsens kontaktperson](instruktion-for-styrelsens-kontaktperson.md), [Instruktion för kommittéordförande](instruktion-for-kommitteordforande.md), [Instruktion för vice kommittéordförande](instruktion-for-vice-kommitteordforande.md), [Instruktion för kommittéledamot](instruktion-for-kommitteledamot.md)
 * **Ersätter:** Delen om sekreterare i arbets- och delegationsordningarna för kommittéerna (Word-dokument)
 * **Förklaras i styrmodellen:** [Kommittéer](https://styrning.smaland.football/underliggande-organ/kommitteer), [Dokumentation och protokoll](https://styrning.smaland.football/arbetssatt/dokumentation-och-protokoll)
 

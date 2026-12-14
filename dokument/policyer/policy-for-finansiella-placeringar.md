@@ -38,7 +38,7 @@ Distriktets tillgångar ska trygga en långsiktig ekonomi och göra det möjligt
 1. Kapitalets värde bevaras över tid. Säkerhet går före avkastning, och distriktet tar inga större finansiella risker.
 2. Medel placeras på ett sätt som stödjer fotbollens värdegrund och distriktets ändamål. Distriktet spekulerar inte i värdepapper, fonder, aktier eller andra riskbärande tillgångar.
 3. Medel får placeras som bankmedel hos svensk bank med statlig insättningsgaranti, på fasträntekonto (rörelsekapitalkonto) och på transaktionskonto för den löpande verksamheten.
-4. Placering i aktier, fonder, strukturerade produkter, utländsk valuta, lån, krediter eller liknande kräver beslut av distriktsstyrelsen.
+4. Andra placeringsformer, som aktier, fonder, strukturerade produkter, utländsk valuta, lån eller krediter, är inte tillåtna. Ändras placeringsformerna ska distriktsstyrelsen först ändra den här policyn.
 5. Ränteintäkter går till den ordinarie verksamheten.
 
 ## Omfattning

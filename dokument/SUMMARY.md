@@ -45,6 +45,7 @@
 * [Instruktion för kommittéordförande](instruktioner/instruktion-for-kommitteordforande.md)
 * [Instruktion för vice kommittéordförande](instruktioner/instruktion-for-vice-kommitteordforande.md)
 * [Instruktion för kommittéledamot](instruktioner/instruktion-for-kommitteledamot.md)
+* [Instruktion för styrelsens kontaktperson](instruktioner/instruktion-for-styrelsens-kontaktperson.md)
 * [Instruktion för kommittésekreterare](instruktioner/instruktion-for-kommittesekreterare.md)
 * [Instruktion för samordnare i domarkommittén](instruktioner/instruktion-for-samordnare-i-domarkommitten.md)
 
@@ -66,6 +67,8 @@
 
 ## Mallar
 
+* [Om mallar](mallar/om-mallar.md)
+* [Mall: Protokoll](mallar/protokoll.md)
 * [Mall: Styrningsrapport](mallar/styrningsrapport.md)
 
 ## Planer

@@ -2,9 +2,10 @@
 title: tidplan-arets-profiler
 ---
 
-| Vad | Senast |
+| Vad | När |
 |---|---|
-| Föreningarnas nomineringar till den kommitté som har förslagsrätt | 30 september |
-| Förslag om årets spelare till utmärkelseutskottet | 1 oktober |
-| Övriga förslag till utmärkelseutskottet | 31 oktober |
-| Distriktsstyrelsens beslut | November |
+| Kansliet informerar föreningarna om nomineringen | Augusti |
+| Föreningarnas nomineringar till den kommitté som har förslagsrätt | Senast 30 september |
+| Kommittéernas förslag till utmärkelseutskottet, i alla kategorier | Senast 31 oktober |
+| Utmärkelseutskottets förslag till presidiet | Senast tre veckor före distriktsstyrelsens decembersammanträde |
+| Distriktsstyrelsens beslut | Decembersammanträdet |
