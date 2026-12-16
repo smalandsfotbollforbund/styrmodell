@@ -14,6 +14,8 @@ En smålänning använder aldrig komplicerade ord. Vi är enkla, och därför ä
 
 ## Sex röstattribut, vart och ett med sin motpol
 
+![Röstens gärdsgård – attributen och deras motpoler](../.gitbook/assets/rostens-gardsgard.svg)
+
 Motpolerna är röstens gärdsgård: de visar var marken slutar. När en text driver mot INTE-kolumnen skrivs den om.
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><h4><strong>Rak</strong></h4></td><td><em>inte omständlig och bullrig</em></td><td>Vi säger vad vi menar på en gång. Ingen utfyllnad, inga tvetydiga formuleringar.</td></tr><tr><td><h4><strong>Jordnära</strong></h4></td><td><em>inte pompös och uppblåst</em></td><td>Vi pratar om kaffetermosar och kritlinjer. Fotbollen tillhör marken, inte luften.</td></tr><tr><td><h4><strong>Stolt</strong></h4></td><td><em>inte skrytsam och arrogant</em></td><td>Vi vet vad vi är värda men behöver inte säga det högt. Resultaten talar.</td></tr><tr><td><h4><strong>Varm</strong></h4></td><td><em>inte kall och korporativ</em></td><td>Bakom varje siffra finns ett barn som spelar för första gången och en veteran som spelar sin sista match.</td></tr><tr><td><h4><strong>Exakt</strong></h4></td><td><em>inte vag och flytande</em></td><td>Datum, tider, platser, alltid med. Precision är respekt.</td></tr><tr><td><h4><strong>Envis</strong></h4></td><td><em>inte kompromissande &#x26; flat</em></td><td>När vi tror på något säger vi det klart. Kvalitet är inte ett val, det är ett krav.</td></tr></tbody></table>

@@ -47,5 +47,5 @@ Den visuella identiteten byggs som smålänningen bygger en stenmur: av det som 
 | [Märket](market.md)                                                     | Emblemet, lejonet och profillejonet. Beslutstabellen.    |
 | [Grafiska element](grafiska-element.md)                                 | Stenmurslinjen, planlinjen och de andra verktygen.       |
 | [Bildspråk](bildsprak.md)                                               | Vad kameran söker och hur bilden görs.                   |
-| [Komposition](/broken/pages/2xu7tnCUH86AdBECfNs5)                       | Raster, rubrikblock och mobilskärm först.                |
-| [Gör alltid och gör aldrig](/broken/pages/lbApNmwYhytLxCstBm1H)         | Snabbreferensen.                                         |
+| [Komposition](grundtanke-komposition-och-produktion.md)                 | Raster, rubrikblock och mobilskärm först.                |
+| [Rätt & fel](../ratt-and-fel.md)                                        | Snabbreferensen för gör alltid och gör aldrig.           |

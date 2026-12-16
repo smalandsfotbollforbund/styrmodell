@@ -8,6 +8,8 @@ description: Sex återkommande typer och berättarreglerna.
 
 Distriktets kommunikation söker alltid berättelsen bakom sakfrågan. Sex återkommande typer, alla med småländska människor och platser:
 
+![Berättelsetyperna: de sex återkommande berättelseformerna](../.gitbook/assets/berattelsetyper.svg)
+
 1. **Trotjänaren.** Ledaren som tränat tre generationer, domaren med fyrtio år i benen, materialförvaltaren som alla känner men ingen skrivit om.
 2. **Pionjären.** Den som gör något först, i det tysta. Föreningen som provar nytt, personen som öppnar en dörr.
 3. **Resan ut.** Talangen som lärde sig spelet på en grusplan i Småland och tog det ut i världen. Berättelsen börjar alltid hemma.

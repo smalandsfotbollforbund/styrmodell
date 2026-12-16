@@ -26,4 +26,5 @@
   * [Berättelsetyperna](berattelsen/berattelsetyperna.md)
   * [Berättelsen i bruk](berattelsen/berattelsen-i-bruk.md)
 * [Tillämpningar](tillampningar.md)
+* [Design System Snabbreferens](snabbreferens.md)
 * [Rätt & fel](ratt-and-fel.md)
