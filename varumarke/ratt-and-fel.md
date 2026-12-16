@@ -1,4 +1,7 @@
 ---
+description: >-
+  Gör alltid och gör aldrig på en sida, vanliga misstag med rättelsen och
+  sista kollen före publicering.
 icon: '8'
 layout:
   width: default
