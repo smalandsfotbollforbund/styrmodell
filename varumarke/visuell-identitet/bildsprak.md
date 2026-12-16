@@ -10,7 +10,7 @@ description: >-
 
 Bilderna är dokumentära. Fotografen är en del av föreningen för dagen, aldrig en studio på besök. Vi visar fotbollen som den faktiskt ser ut i Småland: mitt i landskapet, buren av människor som gör det ideellt, i alla väder. Människorna, platserna och miljöerna i bilderna ska vara småländska. Vi visar det lokala, aldrig det generiska.
 
-#### Tre motivgrupper
+## Tre motivgrupper
 
 | Grupp                     | Exempel                                                                   |
 | ------------------------- | ------------------------------------------------------------------------- |
@@ -18,7 +18,7 @@ Bilderna är dokumentära. Fotografen är en del av föreningen för dagen, aldr
 | **Människan runt planen** | Den som kritar, kioskens kaffe, tränaren med pärmen, föräldern vid sargen. |
 | **Platsen**               | Planen i landskapet, skogsbrynet, dimman, strålkastarna i skymningen.     |
 
-#### Vad kameran söker
+## Vad kameran söker
 
 * **Planen i landskapet.** Grusplanen vid skogsbrynet. Dimman över sjön bakom bortre målet. Gärdsgården bortom hörnflaggan. Granridan som fond. Låt miljön ta plats. Fotbollen kan vara liten i bilden men är alltid dess centrum.
 * **Människorna bakom matchen.** Materialförvaltaren med väskorna. Kioskpersonalen som brygger. Domaren som snör skorna i bilen. Tränaren med termosen och pärmen. Den som kritar linjerna i gryningen.
@@ -26,23 +26,23 @@ Bilderna är dokumentära. Fotografen är en del av föreningen för dagen, aldr
 * **Detaljerna.** Leriga skor på betongtrappan. Nätmaskor i motljus. Kritvagnen. Sladdriga hörnflaggor. Kaffekoppen på sargen. Vantar på småspelare i oktober.
 * **Alla väder, alla säsonger, alla former.** Fotboll, futsal och beach soccer. Dimma, regn, försommarljus och första frosten. Vädret är en medspelare, inte ett hinder.
 
-#### Hur bilden görs
+## Hur bilden görs
 
 * **Ljus:** Alltid naturligt ljus eller befintligt planljus. Motljus och strålkastare i skymning är signaturlägen. Aldrig blixt, aldrig studioljus.
 * **Ton och korn:** En lätt och enhetlig bearbetning: varm, gröna och jordnära toner lyfta, lätt korn. Aldrig digital överskärpa, aldrig HDR-effekter, aldrig kyliga eller urblekta filter.
 * **Komposition:** Rak dokumentär blick. Ingen arrangerad posering. Riktiga situationer, riktiga ansikten. Vida miljöbilder varvas med täta detaljer.
 * **Äkthet:** Inga reklammodeller, ingen retusch av verkligheten. Smutsiga knän är välkomna. Så är grässtränk i hår.
 
-#### Per användning
+## Per användning
 
 * **Hjältebilder** (omslag, kampanj): planen i landskapet, dramatik i ljuset, en människa eller ett lag i miljön.
 * **Vardagsbilder** (nyheter, utbildning): människorna bakom matchen, lugnare ton, mer luft.
 * **Detaljbilder** (accent, mellanrum): föremålen som bär spelet.
 * **Aldrig:** arrangerade jubel mot kamera, stockfoton, AI-genererade människor, elitarenor som inte är våra, alkohol och tobak, andra sponsorer i närbild, en annan förenings märke som huvudmotiv, text på fotot.
 
-#### Alla ska kunna se sig själva
+## Alla ska kunna se sig själva
 
-**Visionen är för alla, överallt. Bilderna ska visa det, utan att peka på det.** Ställ frågorna på varje bildurval, inte bara på varje bild.
+**Visionen är fotboll för alla, i hela Småland och hela livet. Bilderna ska visa det, utan att peka på det.** Ställ frågorna på varje bildurval, inte bara på varje bild.
 
 {% stepper %}
 {% step %}
@@ -70,11 +70,11 @@ Vinkel, ögonblick och beskärning ska vara schyssta mot den som syns. Byt plats
 {% endstep %}
 {% endstepper %}
 
-#### När rätt bild saknas
+## När rätt bild saknas
 
 **Hellre ingen bild än fel bild.** Saknas ett riktigt foto blir ytan en rak färgyta: Smålandsröd med lejonet eller Kolsvart, med rubriken i SvFF Trim. Se [avstampet](grundtanke-komposition-och-produktion.md#avstampet-finns-det-ett-riktigt-foto).
 
-#### Format
+## Format
 
 Alla format beskärs ur samma original. Planera bilden så att motivet klarar alla fyra.
 
@@ -85,7 +85,7 @@ Alla format beskärs ur samma original. Planera bilden så att motivet klarar al
 | **16:9**  | Liggande: webb, presentation, LinkedIn        |
 | **1:1**   | Profilbild, rutnät                            |
 
-#### Bildkrav och juridik
+## Bildkrav och juridik
 
 {% hint style="danger" %}
 **Bindande:** All bildhantering följer GDPR. Bilder på minderåriga kräver alltid vårdnadshavares godkännande. Nyhetsbilder publiceras alltid med bildtext och fotograf angiven.

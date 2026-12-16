@@ -27,7 +27,7 @@ Stödfärgerna har bara en uppgift var. De används aldrig som huvudfärg.
 
 ![Stödfärgerna och deras uppgift](../.gitbook/assets/ds-stodfarger.svg)
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4><strong>Gnejsgrå</strong></h4></td><td><code>#E9ECEE</code></td><td><code>C6 M3 Y3 K0 · Cool Gray 1</code></td><td>Linjer, stenar i muren, platshållare för bild.</td><td><a href="../.gitbook/assets/farg-gnejsgra.svg">farg-gnejsgra.svg</a></td></tr><tr><td><h4><strong>Stenmursgrå</strong></h4></td><td><code>#888884</code></td><td><code>C0 M0 Y5 K55 · Cool Gray 8</code></td><td>Linjer och stenar. Inte för brödtext (3,6:1).</td><td><a href="../.gitbook/assets/farg-stenmursgra.svg">farg-stenmursgra.svg</a></td></tr><tr><td><h4><strong>Stenmursgrå djup</strong></h4></td><td><code>#666662</code></td><td><code>Endast skärm</code></td><td>Dämpad text: bildtexter, metadata (5,8:1 på vitt).</td><td><a href="../.gitbook/assets/farg-stenmursgra-djup.svg">farg-stenmursgra-djup.svg</a></td></tr><tr><td><h4><strong>Kritlinje</strong></h4></td><td><code>#F2F2F2</code></td><td><code>C0 M0 Y0 K5</code></td><td>Hårlinjer och diskreta ytor.</td><td><a href="../.gitbook/assets/farg-kritlinje.svg">farg-kritlinje.svg</a></td></tr><tr><td><h4><strong>Mossa</strong></h4></td><td><code>#D5E0D6</code></td><td><code>Endast skärm</code></td><td>Bara i illustration och i stenmuren.</td><td><a href="../.gitbook/assets/farg-mossa.svg">farg-mossa.svg</a></td></tr><tr><td><h4><strong>Varningsröd</strong></h4></td><td><code>#8C1428</code></td><td><code>C25 M100 Y65 K25 · PMS 202</code></td><td>Bara för fel i gränssnitt.</td><td><a href="../.gitbook/assets/farg-varningsrod.svg">farg-varningsrod.svg</a></td></tr><tr><td><h4><strong>Smålandsröd djup</strong></h4></td><td><code>#7A1414</code></td><td><code>Endast skärm</code></td><td>Hovring på röda knappar.</td><td><a href="../.gitbook/assets/farg-smalandsrod-djup.svg">farg-smalandsrod-djup.svg</a></td></tr><tr><td><h4><strong>Skogsgrön djup</strong></h4></td><td><code>#1F3A22</code></td><td><code>Endast skärm</code></td><td>Bakgrund i Kvällsmatch.</td><td><a href="../.gitbook/assets/farg-skogsgron-djup.svg">farg-skogsgron-djup.svg</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4><strong>Gnejsgrå</strong></h4></td><td><code>#E9ECEE · R233 G236 B238</code></td><td><code>C6 M3 Y3 K0 · Cool Gray 1</code></td><td>Linjer, stenar i muren, platshållare för bild.</td><td><a href="../.gitbook/assets/farg-gnejsgra.svg">farg-gnejsgra.svg</a></td></tr><tr><td><h4><strong>Stenmursgrå</strong></h4></td><td><code>#888884 · R136 G136 B132</code></td><td><code>C0 M0 Y5 K55 · Cool Gray 8</code></td><td>Linjer och stenar. Inte för brödtext (3,6:1).</td><td><a href="../.gitbook/assets/farg-stenmursgra.svg">farg-stenmursgra.svg</a></td></tr><tr><td><h4><strong>Stenmursgrå djup</strong></h4></td><td><code>#666662 · R102 G102 B98</code></td><td><code>Endast skärm</code></td><td>Dämpad text: bildtexter, metadata (5,8:1 på vitt).</td><td><a href="../.gitbook/assets/farg-stenmursgra-djup.svg">farg-stenmursgra-djup.svg</a></td></tr><tr><td><h4><strong>Kritlinje</strong></h4></td><td><code>#F2F2F2 · R242 G242 B242</code></td><td><code>C0 M0 Y0 K5</code></td><td>Hårlinjer och diskreta ytor.</td><td><a href="../.gitbook/assets/farg-kritlinje.svg">farg-kritlinje.svg</a></td></tr><tr><td><h4><strong>Mossa</strong></h4></td><td><code>#D5E0D6 · R213 G224 B214</code></td><td><code>Endast skärm</code></td><td>Bara i illustration och i stenmuren.</td><td><a href="../.gitbook/assets/farg-mossa.svg">farg-mossa.svg</a></td></tr><tr><td><h4><strong>Varningsröd</strong></h4></td><td><code>#8C1428 · R140 G20 B40</code></td><td><code>C25 M100 Y65 K25 · PMS 202</code></td><td>Bara för fel i gränssnitt.</td><td><a href="../.gitbook/assets/farg-varningsrod.svg">farg-varningsrod.svg</a></td></tr><tr><td><h4><strong>Smålandsröd djup</strong></h4></td><td><code>#7A1414 · R122 G20 B20</code></td><td><code>Endast skärm</code></td><td>Hovring på röda knappar.</td><td><a href="../.gitbook/assets/farg-smalandsrod-djup.svg">farg-smalandsrod-djup.svg</a></td></tr><tr><td><h4><strong>Skogsgrön djup</strong></h4></td><td><code>#1F3A22 · R31 G58 B34</code></td><td><code>Endast skärm</code></td><td>Bakgrund i Kvällsmatch.</td><td><a href="../.gitbook/assets/farg-skogsgron-djup.svg">farg-skogsgron-djup.svg</a></td></tr></tbody></table>
 
 ## Kopplingsfärg
 
@@ -79,30 +79,6 @@ Bygg alltid med rollerna, inte med hexkoderna. Då byter ytan tema av sig själv
 | Stenmursgrå djup på Linnevit         | 5,8:1    | Dämpad text               |
 | Stenmursgrå på Linnevit              | 3,6:1    | Bara linjer och ikoner    |
 
-## Diagram och tabeller
-
-**Diagram använder fem seriefärger i fast ordning. Matchgul markerar ett enda värde.** Samma ordning i alla diagram gör att den som läser årsberättelsen känner igen serierna från sida till sida.
-
-![Diagrampalett: fem seriefärger i fast ordning, toner på 75, 50 och 25 procent och Matchgul som markering](../.gitbook/assets/ds-diagram.svg)
-
-| Ordning | Färg             | HEX       | Används                                    |
-| ------- | ---------------- | --------- | ------------------------------------------ |
-| 1       | Smålandsröd      | `#A91C1C` | Huvudserien, det som berättelsen handlar om |
-| 2       | Skogsgrön        | `#2F5731` | Jämförelsen, förra året, målet             |
-| 3       | Kolsvart         | `#333333` | Tredje serien                              |
-| 4       | Stenmursgrå      | `#888884` | Övrigt, resten, genomsnittet               |
-| 5       | Torparbeige      | `#E2DBD0` | Bakgrundsserie, aldrig ensam               |
-| Markering | Matchgul       | `#FECB00` | Ett enda värde: rekordet, målet som nåddes |
-
-| Ton av Smålandsröd | 100 % `#A91C1C` | 75 % `#BE5555` | 50 % `#D48E8E` | 25 % `#EAC6C6` |
-| ------------------ | --------------- | -------------- | -------------- | -------------- |
-| **Ton av Skogsgrön** | **100 % `#2F5731`** | **75 % `#638164`** | **50 % `#97AB98`** | **25 % `#CBD5CC`** |
-
-* Fler än fem serier: dela diagrammet eller använd toner av en färg för samma kategori, till exempel flickor och pojkar i samma ålder.
-* Rutnät i Kritlinje, axlar i Kolsvart, etiketter i Stenmursgrå djup, siffror i Stag Sans.
-* Skriv värdet på stapeln eller i en tabell bredvid. Färg bär aldrig informationen ensam.
-* Tabeller: rubrikrad i Torparbeige, rader åtskilda av hårlinjer i Kritlinje, siffror högerställda.
-
 ## Färgregler
 
 {% hint style="danger" %}
@@ -111,7 +87,7 @@ Bygg alltid med rollerna, inte med hexkoderna. Då byter ytan tema av sig själv
 * Matchgul är aldrig bakgrund på block eller under brödtext. Den är glimten: ett ord, en sten, en liten etikett.
 * Rött bärs som form, aldrig bakom löptext.
 * Rött och grönt balanseras aldrig 50/50.
-* Inga toningar, inga pastellvarianter. Lejonet på röd yta är den enda transparensen (10 %). Undantag: toner av Smålandsröd och Skogsgrön i diagram.
+* Inga toningar, inga pastellvarianter. Lejonet på röd yta är den enda transparensen (10 %). Undantag: toner av Smålandsröd och Skogsgrön i [diagram](../tillampningar/tabeller-och-diagram.md).
 * Kontrast minst 4,5:1 för text och 3:1 för ramar och ikoner.
 * Varningsröd används bara för fel, Sverige-blå bara i förbundsgemensamt, Mossa bara i illustration.
 * Konvertera aldrig HEX till CMYK i layoutprogrammet. Använd värdena ovan.

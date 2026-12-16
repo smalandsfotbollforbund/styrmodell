@@ -1,13 +1,46 @@
 ---
-description: Meningen som allt annat hänger på.
+description: >-
+  Meningen som allt hänger på, hur distriktet bildades 1911 och de tre bevisen som bär berättelsen. Alltid berättade genom människor.
 ---
 
-# Genomlinjen
+# Genomlinjen och bevisen
 
-En mening som allt annat hänger på:
-
-> **Det som byggs för hand i Småland håller i generationer, och fotbollen är inget undantag.**
+**Det som byggs för hand i Småland håller i generationer, och fotbollen är inget undantag.**
 
 Genomlinjen förklarar allt: varför föreningen alltid går först (den är bygget), varför berättelserna alltid handlar om människor (de är händerna), varför vi är enkla i språket och sparsamma i formen (inget som inte har en uppgift), och varför eliten och knatten hör ihop (samma mur, olika stenar).
 
 ![Genomlinjen: stenmuren som metafor för generationers hantverk](../.gitbook/assets/genomlinjen-mur.svg)
+
+## Ursprunget
+
+**Smålands Fotbollförbund bildades den 19 mars 1911 i Nässjö. För hand, av många, för att hålla.**
+
+Fotbollen kom till Småland runt sekelskiftet, troligen först i Kalmar, Jönköping och Huskvarna, och redan 1902 spelades en match om det svenska mästerskapet i Jönköping. Den 19 mars 1911 samlades fotbollen i Nässjö och Smålands Fotbollförbund bildades, efter att sporten sedan 1907 levt under Smålands Idrottsförbund. Sätet flyttade från Jönköping till Kalmar och vidare till Huskvarna innan det landade vid södra Vättern, där kansliet funnits sedan dess.
+
+![Tidslinje 1911 – distriktets historia från Nässjö till idag](../.gitbook/assets/tidslinje-1911.svg)
+
+## Tre bevis
+
+**Småland har ofta varit först, i det tysta. Tre bevis bär genomlinjen, och de berättas alltid genom människor.**
+
+{% stepper %}
+{% step %}
+### Nykomlingen som vann
+
+1968 gjorde Östers IF det som inte skulle gå: vann Allsvenskan som nykomling, det första småländska guldet. Envishet slår resurser. Det är inte stolthet, det är karaktär.
+{% endstep %}
+
+{% step %}
+### Pionjärerna i det tysta
+
+De första tränarutbildningarna hölls 1932, i Kalmar och Jönköping. Sveriges första inomhusarena för fotboll byggdes i Jönköping 1984, och vid invigningen spelades landskamp mot USA inför omkring 4 000 åskådare. Margonia Påhlsson från Vetlanda blev 1982 den första kvinnliga domaren i Damallsvenskan. Sveriges första beachsoccerförening bildades i Vetlanda 2006. Vi bygger först och pratar sedan, om alls.
+{% endstep %}
+
+{% step %}
+### Vägen från grusplanen
+
+Harry Bild blev 1963 den första smålänningen att vinna Guldbollen. Lars-Åke Lagrell gick från ordförande i distriktet till svensk fotbolls högsta tjänsteperson. Olle Nordin från Delary blev förbundskapten för herrlandslaget. De bästa måste få vara bäst, och deras väg börjar på samma planer som alla andras. Hela Småland leder, inte bara städerna.
+{% endstep %}
+{% endstepper %}
+
+Ingen av dessa förflyttningar började med en presskonferens. De började med människor som kom lite tidigare, höll i lite längre och gjorde jobbet ordentligt. Småland skryter inte om att vara först. Vi bara är det, ibland, och resultaten talar.

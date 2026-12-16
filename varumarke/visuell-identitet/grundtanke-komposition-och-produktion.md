@@ -68,7 +68,7 @@ Varje yta börjar med samma fråga. Svaret avgör kompositionen.
 | Webb, stor bild              | Minst 1600 px bred.                                                          |
 | Färgkonvertering             | Använd CMYK- och Pantone-värdena i [Färg](farg.md). Konvertera aldrig HEX till CMYK i layoutprogrammet. |
 | Typsnitt                     | SvFF Trim och Stag Sans. Saknas de: beställ dem, ersätt dem inte.            |
-| Format                       | Se [Tillämpningar](../tillampningar.md) för alla mått och mallar.            |
+| Format                       | Se [Tillämpningar](../tillampningar/README.md) för alla mått och mallar.            |
 
 ## Tumregler
 
