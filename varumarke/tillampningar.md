@@ -1,8 +1,6 @@
 ---
 description: >-
-  Presentation, sociala medier, dokument, webb, affisch, evenemang, tabeller,
-  dräkt och profilprodukter. När identiteten möter verkligheten ska den kännas igen på
-  tre meters håll och hålla för granskning på nära håll.
+  Presentation, sociala medier, dokument, webb, affisch, evenemang, tabeller, dräkt och profilprodukter. Igenkänd på tre meters håll, hållbar på nära håll.
 icon: '7'
 layout:
   width: default
