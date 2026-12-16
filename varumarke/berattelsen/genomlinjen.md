@@ -4,8 +4,6 @@ description: Meningen som allt annat hänger på.
 
 # Genomlinjen
 
-## Genomlinjen
-
 En mening som allt annat hänger på:
 
 > **Det som byggs för hand i Småland håller i generationer, och fotbollen är inget undantag.**

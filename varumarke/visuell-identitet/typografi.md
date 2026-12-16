@@ -1,28 +1,67 @@
 ---
-description: Hur de olika teckensnitten används och i vilka sammanhang.
+description: >-
+  SvFF Trim är det man ser. Stag Sans är det man läser. Två familjer, inga fler.
+  Typrollerna, storlekarna och reglerna.
 ---
 
 # Typografi
 
-## Typografi
+**SvFF Trim är det man ser. Stag Sans är det man läser.** Systemet är låst: två familjer, ingen tredje och ingen ersättning. Typsnitten licensieras via Svenska Fotbollförbundet. Kopplingen till det nationella bärs i skriften, medan färg, element och bildspråk bär det småländska.
 
-**Typografisystemet är låst: SvFF Trim och Stag Sans. Inga andra typsnitt läggs till, någonsin.** Systemet licensieras via Svenska Fotbollförbundet, används på hemsidan och kan inte ändras. Det är en styrka: kopplingen till det nationella bärs i skriften, medan färg, element och bildspråk bär det småländska.
+{% columns %}
+{% column %}
+![Prov på SvFF Trim](../.gitbook/assets/svff-trim.jpg)
 
-![Prov på SvFF Trim: tunga versala rubrikblock med tajt radavstånd](https://1772278110-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAQUIlpkQmEm8Zp9mMG5A%2Fuploads%2FeCGIvfeiF5CJYJgpQEdR%2Fsvff-trim.jpg?alt=media\&token=9e9bf8c7-0270-4079-bf67-d30022061d4a)
+**SvFF Trim**
 
-![Prov på Stag Sans i skärningarna Book, Semibold och Book Italic](https://1772278110-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAQUIlpkQmEm8Zp9mMG5A%2Fuploads%2F6AfEVn4fBOUSlB04CQbk%2Fstag-sans.jpg?alt=media\&token=b142fcaf-a68b-4d30-9ef4-4dc547e0a96c)
+Rubriker, omslag, siffror och årtal. Alltid versaler, få ord. Ett ord får färg: Smålandsröd på ljust, Matchgul på rött, grönt eller mörkt.
+{% endcolumn %}
 
-| Roll                               | Typsnitt               | Regel                                                                                                                                                          |
-| ---------------------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Display/Hero**                   | SvFF Trim              | Finns endast i versaler och en skärning. Används stort och kraftfullt: tunga rubrikblock, tajt radavstånd, kompakt intryck. Signalerar alltid självförtroende. |
-| **Rubrik i löptext / underrubrik** | Stag Sans Semibold     | Redaktionella rubriker och underrubriker.                                                                                                                      |
-| **Etikett**                        | Stag Sans Semibold     | Versaler med spärrning. Kategorier, datum, avsändare.                                                                                                          |
-| **Brödtext**                       | Stag Sans Book         | Kort, rak, läsbar. Vid negativ text i små grader eller bristfälligt tryck ersätts Book av Medium, och Semibold av Bold.                                        |
-| **Citat och namn**                 | Stag Sans Book Italic  | Citat lyfts i Book Italic. Italic får även användas för att särskilja namn från övrig text. Inga serif-typsnitt.                                               |
-| **Kontorsmiljö**                   | Calibri (Bold/Regular) | När Trim och Stag Sans inte är installerade, enligt förbundets riktlinjer. Rubriker sätts något större för kontrast.                                           |
+{% column %}
+![Prov på Stag Sans](../.gitbook/assets/stag-sans.jpg)
+
+**Stag Sans**
+
+Allt man läser. Regular och Semibold. Gemener med stor begynnelsebokstav, aldrig spärrade versaler. Kursiv bara i citat.
+{% endcolumn %}
+{% endcolumns %}
+
+## Typrollerna
+
+![Typrollerna från omslag till bildtext](../.gitbook/assets/ds-typroller.svg)
+
+| Roll              | Typsnitt            | Storlek skärm       | Regel                                                         |
+| ----------------- | ------------------- | ------------------- | ------------------------------------------------------------- |
+| **Omslag**        | SvFF Trim           | 5,5 rem (88 px)     | Ett till fyra ord. Ett ord i färg.                            |
+| **Rubrik 1**      | SvFF Trim           | 3,75 rem (60 px)    | Högst sex ord. Radavstånd tätt.                               |
+| **Rubrik 2**      | SvFF Trim           | 2,5 rem (40 px)     | Avsnittsrubrik.                                               |
+| **Underrubrik**   | Stag Sans Semibold  | 1,25 rem (20 px)    | Gemener med stor begynnelsebokstav.                           |
+| **Rubrik 4**      | Stag Sans Semibold  | 1,0625 rem (17 px)  | Rubrik i kort och listor.                                     |
+| **Ingress**       | Stag Sans Regular   | 1,19 rem (19 px)    | Högst tre meningar.                                           |
+| **Brödtext**      | Stag Sans Regular   | 1 rem (16 px)       | Radavstånd 1,55. 55–75 tecken per rad. 11 pt i tryck.         |
+| **Liten text**    | Stag Sans Regular   | 0,875 rem (14 px)   | Fotnoter, bildkredit.                                         |
+| **Bildtext**      | Stag Sans Regular   | 0,8125 rem (13 px)  | Dämpad textfärg.                                              |
+| **Etikett**       | Stag Sans Semibold  | 0,8125 rem (13 px)  | Ingen spärrning, inga versaler.                               |
+| **Knapp**         | Stag Sans Semibold  | 1 rem (16 px)       | Verb i imperativ, högst tre ord.                              |
+| **Siffra**        | SvFF Trim           | 3,5 rem (56 px)     | Högst tre siffror per yta, alltid med förklaring under.       |
+| **Citat**         | Stag Sans Kursiv    | 1,25 rem (20 px)    | Den enda kursiven. Högst 40 ord.                              |
+| **Tröjnummer**    | SvFF Trim           | 11 rem (176 px)     | Bara som stort grafiskt tal.                                  |
+
+## Två skalor
+
+* **Dramatisk** för omslag, affischer och sociala medier: stort hopp mellan rubrik och brödtext, få ord.
+* **Avvägd** för dokument, webbsidor och presentationer med mycket text: rubrik 2 och underrubrik bär strukturen.
 
 {% hint style="warning" %}
-**Bindande:** SvFF Trim placeras aldrig i faktarutor eller ramar. Max tre skärningar per dokument. Typsnitten är licensierade. Behöver du installationsfiler kontaktar du kansliet, filerna sprids inte vidare.
+**Bindande**
+
+* Ingen tredje familj. Inga ersättningsfonter i färdigt material, inte heller Calibri eller Arial.
+* SvFF Trim bara i rubriker, omslag och siffror. Aldrig i brödtext, faktarutor eller knappar.
+* Stag Sans aldrig i spärrade versaler.
+* Kursiv bara i citat.
+* Typsnitten är licensierade. Behöver du installationsfiler kontaktar du kansliet. Filerna sprids inte vidare.
 {% endhint %}
 
-I webbmiljöer där licensfonterna inte kan laddas används tekniska ersättare som efterliknar Trim och Stag Sans. De är renderingsnödlösningar, aldrig en del av varumärket.
+{% hint style="info" %}
+I webbmiljöer där licensfonterna inte kan laddas visar webbläsaren en teknisk reserv. Den är en nödlösning för skärmen, aldrig ett val i material som produceras.
+{% endhint %}

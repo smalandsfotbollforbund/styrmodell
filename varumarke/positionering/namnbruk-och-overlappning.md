@@ -26,6 +26,8 @@ layout:
 
 # Namnbruk och överlappning
 
+**Smålands Fotbollförbund första gången, sedan distriktet eller vi. Aldrig förkortningar.**
+
 <details open>
 
 <summary><strong>Smålands Fotbollförbund</strong></summary>
@@ -90,10 +92,8 @@ Varumärket är strikt distriktets eget. Kopplingen till [Svenska Fotbollförbun
 
 #### Delad infrastruktur mellan lägena
 
-Det [typografiska systemet](../visuell-identitet/typografi.md) som innehåller teckensnittet SvFF Trim och Stag Sans med Calibri som fallbacklösning i [Microsoft Office](#user-content-fn-2)[^2]-miljö delar distriktsläget med förbundsläget. Detta styrs av förbundets typografiska riktlinjer.
+Det [typografiska systemet](../visuell-identitet/typografi.md) med teckensnitten SvFF Trim och Stag Sans delar distriktsläget med förbundsläget. Detta styrs av förbundets typografiska riktlinjer.
 
 Anledningen härleds dels till att visa på det gemensamma, samhörigheten och kopplingen mellan de två lägena, samt av tekniska anledningar för t.ex. den digitala infrastrukturen som hemsidan.
 
 [^1]: Svenska Fotbollförbundet
-
-[^2]: ex. webbaserat Outlook, SharePoint (ej lokalt installerade applikationer)

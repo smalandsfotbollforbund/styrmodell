@@ -33,19 +33,30 @@ layout:
 
 # Visuell identitet
 
-## Visuell identitet
+**Mycket vitt, få färger, stora ord och riktiga människor.** Den visuella identiteten byggs som smålänningen bygger en stenmur: av det som finns på platsen, för hand, utan dekoration. Och den står i hundra år.
 
-Den visuella identiteten byggs som smålänningen bygger en stenmur: av det som finns på platsen, för hand, utan dekoration. Och den står i hundra år.
+![Paletten med andelar: Linnevit, Torparbeige, Smålandsröd, Kolsvart, Skogsgrön och Matchgul](../.gitbook/assets/ds-palett.svg)
 
-![Primärpaletten: Smålandsröd, Skogsgrön, Torparbeige, Linnevit och Kolsvart](https://1772278110-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAQUIlpkQmEm8Zp9mMG5A%2Fuploads%2Fgit-blob-1cdc566012eeac53f94ddb34516170a27e2cad9e%2Fcolor-palette-primary.svg?alt=media)
+## Vi är, och det syns så här
 
-| Sida                                                                    | Svarar på                                                |
-| ----------------------------------------------------------------------- | -------------------------------------------------------- |
-| [Grundtanken och Bondetestet](grundtanke-komposition-och-produktion.md) | Varför identiteten ser ut som den gör.                   |
-| [Färg](farg.md)                                                         | Paletten, hexkoderna och sparsamhetsregeln 50/25/15/7/3. |
-| [Typografi](typografi.md)                                               | SvFF Trim och Stag Sans. Låst system.                    |
-| [Märket](market.md)                                                     | Emblemet, lejonet och profillejonet. Beslutstabellen.    |
-| [Grafiska element](grafiska-element.md)                                 | Stenmurslinjen, planlinjen och de andra verktygen.       |
-| [Bildspråk](bildsprak.md)                                               | Vad kameran söker och hur bilden görs.                   |
-| [Komposition](grundtanke-komposition-och-produktion.md)                 | Raster, rubrikblock och mobilskärm först.                |
-| [Rätt & fel](../ratt-and-fel.md)                                        | Snabbreferensen för gör alltid och gör aldrig.           |
+| Vi är            | Det syns i                                                                |
+| ---------------- | ------------------------------------------------------------------------- |
+| **Jordnära**     | Vitt och Torparbeige som grund. Inga toningar, skuggor eller effekter.    |
+| **Rakryggade**   | SvFF Trim stort, få ord. Rubriken säger en sak.                           |
+| **Varma**        | Riktiga människor i bild, du och vi i texten.                             |
+| **Envisa**       | Lejonet, emblemet och stenmuren som avslut. Samma sak, varje gång.        |
+
+{% hint style="info" icon="sparkles" %}
+**En glimt per yta, aldrig två.** Ett rött ord i rubriken, en gul sten i muren eller en mening med ett leende. Resten av ytan är lugn.
+{% endhint %}
+
+| Sida                                                                     | Svarar på                                                                  |
+| ------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| [Grundtanke, komposition och produktion](grundtanke-komposition-och-produktion.md) | Rastret, avstampet, mått, tillgänglighet och tryck.               |
+| [Färg](farg.md)                                                          | Paletten, andelarna, stödfärgerna, de två temana och alla koder.           |
+| [Typografi](typografi.md)                                                | SvFF Trim och Stag Sans. Typrollerna och storlekarna.                      |
+| [Märket](market.md)                                                      | Emblemet, lejonet och stenmuren. Vad som gäller var.                       |
+| [Grafiska element](grafiska-element.md)                                  | Stenmuren, glimten, kilytan, lejonet som grafik, landmärket, planlinjer.   |
+| [Bildspråk](bildsprak.md)                                                | Vad kameran söker, format och vad vi gör när rätt bild saknas.             |
+| [Tillämpningar](../tillampningar.md)                                     | Presentation, sociala medier, dokument, webb och tryck.                    |
+| [Rätt & fel](../ratt-and-fel.md)                                         | Gör alltid och gör aldrig, på en sida.                                     |
