@@ -33,7 +33,7 @@ Alla värden och grundregler samlade. Använd sidan som checklista. Bygg med rol
 
 ## Färg
 
-![Paletten med andelar](.gitbook/assets/ds-palett.svg)
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Linnevit</strong></td><td>60 %</td><td><a href=".gitbook/assets/farg-linnevit.svg">farg-linnevit.svg</a></td><td><a href="visuell-identitet/farg.md">farg.md</a></td></tr><tr><td><strong>Torparbeige</strong></td><td>15 %</td><td><a href=".gitbook/assets/farg-torparbeige.svg">farg-torparbeige.svg</a></td><td><a href="visuell-identitet/farg.md">farg.md</a></td></tr><tr><td><strong>Smålandsröd</strong></td><td>15 %</td><td><a href=".gitbook/assets/farg-smalandsrod.svg">farg-smalandsrod.svg</a></td><td><a href="visuell-identitet/farg.md">farg.md</a></td></tr><tr><td><strong>Kolsvart</strong></td><td>7 %</td><td><a href=".gitbook/assets/farg-kolsvart.svg">farg-kolsvart.svg</a></td><td><a href="visuell-identitet/farg.md">farg.md</a></td></tr><tr><td><strong>Skogsgrön</strong></td><td>Sparsamt</td><td><a href=".gitbook/assets/farg-skogsgron.svg">farg-skogsgron.svg</a></td><td><a href="visuell-identitet/farg.md">farg.md</a></td></tr><tr><td><strong>Matchgul</strong></td><td>Högst 3 %</td><td><a href=".gitbook/assets/farg-matchgul.svg">farg-matchgul.svg</a></td><td><a href="visuell-identitet/farg.md">farg.md</a></td></tr></tbody></table>
 
 | Namn                 | HEX       | RGB          | CMYK              | Pantone        | Andel / uppgift                     |
 | -------------------- | --------- | ------------ | ----------------- | -------------- | ----------------------------------- |
