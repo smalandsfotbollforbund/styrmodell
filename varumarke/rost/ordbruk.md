@@ -49,13 +49,11 @@ Ordlistan är bindande i all kommunikation i distriktets namn.
 
 | Gäller                    | Regel                                                                                                      |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Vårt namn                 | **Smålands Fotbollförbund** första gången, sedan **distriktet** eller **vi**. Aldrig SmFF, SFF eller SmålFF. |
-| I tal och berättelser     | **Smålandsfotbollen** går bra.                                                                             |
 | Webbadress                | smalandsfotbollen.se, utan www.                                                                            |
 | Mejlavsändare             | Smålands Fotbollförbund.                                                                                   |
 | Föreningar                | Exakt som föreningen själv skriver namnet: Husqvarna FF, IFK Värnamo.                                      |
 
-Mer om namnen och hur de förhåller sig till varandra finns i [Namnbruk och överlappning](../positionering/namnbruk-och-overlappning.md).
+Vårt eget namn, Smålandsfotbollen, förbundet och RF-SISU Småland står i [Namnbruk och överlappning](../positionering/namnbruk-och-overlappning.md).
 
 ## Format
 
@@ -100,20 +98,4 @@ Använd exakt så här.
 
 ## Kärnfakta
 
-Det här får användas fritt. Allt annat ska kunna beläggas.
-
-| Fakta                | Värde                                                          |
-| -------------------- | -------------------------------------------------------------- |
-| Bildat               | 19 mars 1911 i Nässjö                                          |
-| Roll                 | Svenska Fotbollförbundets regionala organ                      |
-| Område               | Kronobergs, Kalmar och Jönköpings län                          |
-| Föreningar           | 312 (2026)                                                     |
-| Verksamhet           | Fotboll, futsal och beach soccer                               |
-| Kansli               | Huskvarnavägen 56, Jönköping                                   |
-| Postadress           | Box 484, 551 16 Jönköping                                      |
-| Telefon              | 036-34 54 00                                                   |
-| Webb                 | smalandsfotbollen.se                                           |
-
-{% hint style="warning" %}
-Rangordna aldrig distriktets storlek mot andra distrikt utan verifierade siffror med källa och årtal.
-{% endhint %}
+Fakta om distriktet som får användas fritt, med kansliets adress och telefon, står i [Vilka vi är och den strategiska grunden](../positionering/vilka-vi-ar-och-den-strategiska-grunden.md). Allt annat ska kunna beläggas.

@@ -55,8 +55,9 @@ layout:
 | [Grundtanke, komposition och produktion](grundtanke-komposition-och-produktion.md) | Rastret, avstampet, mått, tillgänglighet och tryck.               |
 | [Färg](farg.md)                                                          | Paletten, andelarna, stödfärgerna, de två temana och alla koder.           |
 | [Typografi](typografi.md)                                                | SvFF Trim och Stag Sans. Typrollerna och storlekarna.                      |
-| [Märket](market.md)                                                      | Emblemet, lejonet och stenmuren. Vad som gäller var.                       |
+| [Märket](market.md)                                                      | Emblemet och lejonet. Vilket märke, storlek, friyta och placering.         |
+| [Låsningar och samprofilering](lasningar-och-samprofilering.md)          | Taglinen med emblemet, verksamhetsmärken och partner.                      |
 | [Grafiska element](grafiska-element.md)                                  | Stenmuren, glimten, kilytan, lejonet som grafik, landmärket, planlinjer.   |
 | [Bildspråk](bildsprak.md)                                                | Vad kameran söker, format och vad vi gör när rätt bild saknas.             |
-| [Tillämpningar](../tillampningar.md)                                     | Presentation, sociala medier, dokument, webb och tryck.                    |
-| [Rätt & fel](../ratt-and-fel.md)                                         | Gör alltid och gör aldrig, på en sida.                                     |
+
+Hur allt detta används i presentationer, dokument, webb och tryck står i [Tillämpningar](../tillampningar/README.md).

@@ -28,31 +28,31 @@ layout:
 
 {% stepper %}
 {% step %}
-### Tränaren med tidsbrist
+## Tränaren med tidsbrist
 
 Primär mottagare. Den som leder träningarna, går utbildningarna och möter spelarna varje vecka. När mottagaren inte är given: skriv för tränaren, en människa med ont om tid, mobilen i handen och träning klockan 18.
 {% endstep %}
 
 {% step %}
-### Den ideella organisationsledaren i föreningen
+## Den ideella organisationsledaren i föreningen
 
 Styrelser, kanslister, eldsjälar. De som håller i nyckelknippan. Föreningen först.
 {% endstep %}
 
 {% step %}
-### Spelaren som lever för sporten
+## Spelaren som lever för sporten
 
 Från barnet som knyter sina första skor till veteranen som spelar sin sista match. I fotboll, futsal och beach soccer.
 {% endstep %}
 
 {% step %}
-### Domaren som matchfunktionär
+## Domaren som matchfunktionär
 
 Matchens tredje lag. Att rekrytera, utbilda och behålla domare är ett distriktsuppdrag.
 {% endstep %}
 
 {% step %}
-### Supportrar och intressenter
+## Supportrar och intressenter
 
 Familjerna vid sidlinjen, publiken, partners, kommuner, beslutsfattare. Glöms aldrig bort, men styr inte tonvalet.
 {% endstep %}

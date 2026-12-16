@@ -21,30 +21,13 @@ Hashtaggar används inte. I stället taggas konton: föreningen det handlar om, 
 
 ## Bildformat i sociala medier
 
-Alla bilder i sociala medier byggs av fyra typer. Emblemet sitter nere till höger. Högst åtta ord i bild. En glimt per bild.
-
-![De fyra typerna: nyhet, resultat, citat och händelse](../.gitbook/assets/ds-sociala-medier.svg)
-
-| Typ          | Används till                             | Så ser den ut                                                       |
-| ------------ | ---------------------------------------- | ------------------------------------------------------------------- |
-| **Nyhet**    | Beslut, utbildningar, nya domare         | Riktigt foto överst, rubrik i SvFF Trim på vitt under, ett rött ord |
-| **Resultat** | Finaler, avgörande matcher               | Smålandsröd yta med lejonet, resultatet stort, lagen i Matchgul     |
-| **Citat**    | Röster från föreningarna                 | Torparbeige yta, rött citattecken, citat i kursiv, namn och ort     |
-| **Händelse** | Utbildningar, möten, sista anmälningsdag | Vitt, datumet stort i Smålandsröd, vad, var och när under           |
-
-| Kanal                 | Format | Pixlar      |
-| --------------------- | ------ | ----------- |
-| Instagram, Facebook   | 4:5    | 1080 × 1350 |
-| Story, Reels          | 9:16   | 1080 × 1920 |
-| LinkedIn, X           | 16:9   | 1200 × 675  |
-| Webb, nyhetsbild      | 16:9   | 1696 × 954  |
-| YouTube, skärm        | 16:9   | 1920 × 1080 |
+Bildtyperna, emblemets plats och alla mått står i [Sociala medier](../tillampningar/sociala-medier.md). Här står hur vi skriver.
 
 ## Hemsidan
 
 Hemsidan är navet. All information börjar och landar här. Fullständiga nyheter, alltid det viktigaste först. Länkar mellan innehåll för att besökaren lätt ska kunna navigera.
 
-Bilder i 16:9, helst 1696 × 954 pixlar och aldrig under 1600 pixlar breda för en stor bild. Bilden bär aldrig rubriker eller text. Rubriken står under bilden, i SvFF Trim. Saknas rätt bild publiceras nyheten utan bild.
+Bilden följer [Webb](../tillampningar/webb.md) och bär aldrig rubriker eller text. Rubriken står under bilden, i SvFF Trim. Saknas rätt bild publiceras nyheten utan bild.
 
 Allt innehåll ska SEO-anpassas och innehålla meta-data för att få genomslagskraft vid sökningar både på sidan internt och vid sökningar på ex. Google.
 

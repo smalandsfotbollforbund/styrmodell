@@ -32,40 +32,46 @@ Men distriktet definieras inte av sin organisationsform. Det definieras av vilka
 
 Varumärkets karaktär är smålänningens: en människa som kan hålla ett årsmöte, bygga en stenmur och slå en hörna. Saklig men varm. Färgstark men aldrig skrikig. Stolt men inte självgod. Vi är inte fotbollens centrum. Vi är dess ryggrad.
 
-| Kärnfakta  |                                                   |
-| ---------- | ------------------------------------------------- |
-| Bildat     | 19 mars 1911 i Nässjö                             |
-| Område     | Kronobergs, Kalmar och Jönköpings län             |
-| Föreningar | 312 (2026)                                        |
-| Idé        | Byggd för att hålla                               |
-| Vision     | För alla, överallt                                |
-| Tagline    | Hela Småland, hela livet                          |
-
 {% hint style="info" icon="book-bookmark" %}
 <sup>1</sup> [Stadgar för Smålands Fotbollförbund, 1 KAP, 1 § Uppgift](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-1-uppgift)
 {% endhint %}
 
+## Kärnfakta
+
+**Det här får användas fritt. Allt annat ska kunna beläggas.**
+
+| Fakta                | Värde                                                          |
+| -------------------- | -------------------------------------------------------------- |
+| Bildat               | 19 mars 1911 i Nässjö                                          |
+| Roll                 | Svenska Fotbollförbundets regionala organ                      |
+| Område               | Kronobergs, Kalmar och Jönköpings län                          |
+| Föreningar           | 312 (2026)                                                     |
+| Verksamhet           | Fotboll, futsal och beach soccer                               |
+| Kansli               | Huskvarnavägen 56, Jönköping                                   |
+| Postadress           | Box 484, 551 16 Jönköping                                      |
+| Telefon              | 036-34 54 00                                                   |
+| Webb                 | smalandsfotbollen.se                                           |
+
+{% hint style="warning" %}
+Rangordna aldrig distriktets storlek mot andra distrikt utan verifierade siffror med källa och årtal.
+{% endhint %}
+
 ## Idé, vision och tagline
 
-**Tre rader, tre uppgifter. Idén förklarar, visionen lovar, taglinen signerar.** De konkurrerar inte. De står på olika nivåer och används på olika ställen.
+**Tre rader, tre uppgifter. Idén förklarar, visionen visar riktningen, taglinen signerar.** De konkurrerar inte. De står på olika nivåer och används på olika ställen.
 
 | Rad                              | Uppgift                                                        | Används                                                            | Aldrig                                         |
 | -------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------- |
 | **Byggd för att hålla.**         | Idén. Varför vi gör som vi gör.                                | Huvudrad på omslag, inledning i tal, berättelsens slutsats.        | Under märket. Som kampanjrad.                  |
-| **För alla, överallt.**          | Visionen. Vad vi strävar efter och mäter oss mot.              | Strategi, verksamhetsplan, årsberättelse, tal, rekrytering.        | Ensam under märket. Den är löfte, inte signatur. |
-| **Hela Småland, hela livet.**    | Taglinen. Visionen sagd på småländska.                         | Låst med emblemet, sista bilden, vepa, sidfot, profilprodukter.    | I versaler i låsningen. Omskriven eller förkortad. |
-| **Fotboll för alla, överallt. I hela Småland, hela livet.** | Den kombinerade raden.          | Tal, årsberättelse, längre texter där båda ryms.                   | På affisch, vepa eller i låsning. Där räcker en. |
+| **Fotboll för alla – i hela Småland, hela livet, i takt med tiden.** | Visionen, ur distriktets strategi. Vad vi strävar efter och mäter oss mot. | Strategi, verksamhetsplan, årsberättelse, tal, rekrytering. | Omskriven eller förkortad. Låst med märket. |
+| **Hela Småland, hela livet.**    | Taglinen. Visionens kärna, lyft ut som signatur.               | Låst med emblemet, sista bilden, vepa, sidfot, profilprodukter.    | I versaler i låsningen. Omskriven eller förkortad. |
 
-**Så hänger de ihop.** Visionen är bred med flit. Den skulle kunna stå i vilket förbund som helst, och därför behövs taglinen. _Alla_ blir _hela livet_: knattelaget, juniorlaget, korpen och veteranserien, och lika mycket domaren, ledaren och föräldern. _Överallt_ blir _hela Småland_: tre län, stad och landsbygd, från Vättern till Östersjön. Taglinen gör löftet konkret och gör det vårt.
+**Så hänger de ihop.** Taglinen är visionens mitt. _Hela Småland_ är barnet på landsbygden med samma möjligheter som ungdomen i staden. _Hela livet_ är från första boll till sista vissla, som spelare, ledare, domare eller supporter. Visionen i sin helhet bär strategin. Taglinen bär det som ska kännas igen på tre meters håll.
 
-**En signatur per yta.** Står taglinen vid emblemet står visionen inte på samma yta. Idén får stå som rubrik på samma yta som taglinen, eftersom de gör olika saker.
-
-![Taglinen låst med emblemet: stående och liggande, i Kolsvart på vitt och Linnevit på rött](../.gitbook/assets/ds-tagline-lasning.svg)
-
-Låsningen beskrivs i [Märket](../visuell-identitet/market.md#taglinen-med-emblemet).
+**En signatur per yta.** Står taglinen låst med emblemet upprepas inte visionen på samma yta. Idén får stå som rubrik ihop med taglinen, eftersom de gör olika saker. Hur taglinen låses med emblemet står i [Låsningar och samprofilering](../visuell-identitet/lasningar-och-samprofilering.md#taglinen-med-emblemet).
 
 ## Strategisk grund
 
-Vision, mission och verksamhetsidé. Positioneringen vilar på distriktets fastställda [strategi](https://styrning.smaland.football/strategi).
+Visionen med sin beskrivning, missionen och verksamhetsidén. Positioneringen vilar på distriktets fastställda [strategi](https://styrning.smaland.football/strategi).
 
 {% include "https://app.gitbook.com/s/tDLjtUhYJqG5cjWfxJyI/~/reusable/oRqiVr69dFC1Jnki5ALr/" %}

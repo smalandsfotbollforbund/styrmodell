@@ -28,6 +28,8 @@ layout:
 
 **Smålands Fotbollförbund första gången, sedan distriktet eller vi. Aldrig förkortningar.**
 
+## Namnen
+
 <details open>
 
 <summary><strong>Smålands Fotbollförbund</strong></summary>
@@ -72,25 +74,25 @@ Som strikt undantag är det, av varumärkesägaren, godkänt att använda smalan
 Som strikt undantag är det, av varumärkesägaren, godkänt att använda smalandsfotbollen som domän med hänvisning till historia.
 {% endhint %}
 
-### Två lägen styr all kommunikation
+## Två lägen styr all kommunikation
 
 Varumärket är strikt distriktets eget. Kopplingen till [Svenska Fotbollförbundet](https://www.svenskfotboll.se/) och [RF-SISU Småland](https://rfsisu.se/smaland) är infrastruktur, aldrig identitet. Allt som hämtas från förbundet[^1] behåller sitt namn eller ges ett namn med tydlig nationell koppling, så att ursprunget alltid syns.
 
 {% columns %}
 {% column %}
-#### Distriktsläget
+### Distriktsläget
 
-[Smålandsröd](../visuell-identitet/farg.md#primarpaletten) primär, egen [röst](../rost/), egna [element](../visuell-identitet/). Detta används i de format som är möjliga att anpassa för att tydliggöra avsändaren.
+[Smålandsröd](../visuell-identitet/farg.md) primär, egen [röst](../rost/), egna [element](../visuell-identitet/). Detta används i de format som är möjliga att anpassa för att tydliggöra avsändaren.
 {% endcolumn %}
 
 {% column %}
-#### Förbundsläget
+### Förbundsläget
 
-[Förbundets](namnbruk-och-overlappning.md#forbundet) plattformar, till exempel hemsidan, där förbundets riktlinjer styr och distriktets färgpalett inte kan användas på plattformsstyrda ytor. [Sverigeblå](../visuell-identitet/farg.md#kopplingsfarg-anvands-aldrig-i-distriktslaget) reserveras för förbundskopplat material.
+Förbundets plattformar, till exempel hemsidan, där förbundets riktlinjer styr och distriktets färgpalett inte kan användas på plattformsstyrda ytor. [Sverigeblå](../visuell-identitet/farg.md) reserveras för förbundskopplat material.
 {% endcolumn %}
 {% endcolumns %}
 
-#### Delad infrastruktur mellan lägena
+### Delad infrastruktur mellan lägena
 
 Det [typografiska systemet](../visuell-identitet/typografi.md) med teckensnitten SvFF Trim och Stag Sans delar distriktsläget med förbundsläget. Detta styrs av förbundets typografiska riktlinjer.
 
