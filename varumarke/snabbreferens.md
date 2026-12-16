@@ -42,7 +42,7 @@ Alla design-tokens och grundregler samlade. Använd sidan som checklista och bes
 | **Smålandsröd**  | `#A91C1C` | R169 G28 B28      | C0 M83 Y83 K34   | Primär – kraft, kamp      |
 | **Skogsgrön**    | `#2F5731` | R47 G87 B49       | C46 M0 Y44 K66   | Stöd – natur, trygghet    |
 | **Torparbeige**  | `#E2DBD0` | R226 G219 B208    | C0 M3 Y8 K11     | Bakgrund – värme          |
-| **Linnevit**     | `#FFFFFF`  | R255 G255 B255    | C0 M0 Y0 K0      | Luft – enkelhet           |
+| **Linnevit**     | `#FFFFFF` | R255 G255 B255    | C0 M0 Y0 K0      | Luft – enkelhet           |
 | **Kolsvart**     | `#333333` | R51 G51 B51       | C0 M0 Y0 K80     | Text – kontrast           |
 
 ### Accentpaletten
