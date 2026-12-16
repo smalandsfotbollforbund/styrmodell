@@ -1,7 +1,7 @@
 ---
 description: >-
-  Presentation, sociala medier, dokument, webb, affisch, tabeller, dräkt och
-  profilprodukter. När identiteten möter verkligheten ska den kännas igen på
+  Presentation, sociala medier, dokument, webb, affisch, evenemang, tabeller,
+  dräkt och profilprodukter. När identiteten möter verkligheten ska den kännas igen på
   tre meters håll och hålla för granskning på nära håll.
 icon: '7'
 layout:
@@ -42,6 +42,22 @@ Alla tillämpningar börjar med [avstampet](visuell-identitet/grundtanke-komposi
 | LinkedIn, X                  | 16:9   | 1200 × 675 px            |
 | Webb, nyhetsbild             | 16:9   | 1696 × 954 px            |
 | Dokument och affisch         | A4, A3 | CMYK, 3 mm utfall, 300 dpi |
+| Vepa och banderoll           | 5:1, 4:1 | Vektor, CMYK, 30 mm utfall eller enligt tryckeri |
+| Rollup                       | 85 × 200 cm | CMYK, 150 dpi i fullskala |
+| Namnbricka                   | 90 × 55 mm | CMYK, 3 mm utfall |
+
+## Omslagsnivåer
+
+**Tre nivåer avgör hur fritt ett omslag får formges. Ju vanligare materialet är, desto fastare är mallen.** Den som gör en kallelse ska inte behöva formge. Den som gör årsberättelsen ska få göra något eget, inom systemet.
+
+![Tre omslagsnivåer: nivå 1 unikt, nivå 2 handbok och regelverk, nivå 3 blad och information](.gitbook/assets/ds-omslagsnivaer.svg)
+
+| Nivå | Gäller                                                                 | Så ser den ut                                                                                       |
+| ---- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| **1. Unikt**                | Årsberättelse, kampanj, jubileum, verksamhetsplan                  | Fri komposition med kilytan, lejonet eller riktigt foto. Rubrik i SvFF Trim, en glimt. Emblemet 12 % nere till höger. |
+| **2. Handbok och regelverk** | Tävlingsbestämmelser, utbildningsmaterial, handböcker             | Fast mall: Smålandsröd platta 52 % av höjden, titeln i SvFF Trim, år eller säsong i Stag Sans, stenmuren 48 px i nederkanten. Bara titeln byts. |
+| **3. Blad och information** | Inbjudan, kallelse, infoblad, protokoll                            | Vit yta, emblemet uppe till vänster, rubrik i Stag Sans Semibold, faktarad, stenmuren 12 px i nederkanten. |
+
 
 {% tabs %}
 {% tab title="Presentationer" %}
@@ -127,6 +143,26 @@ Affischen följer avstampet.
 Exempel: rubrik "HELA SMÅLAND, HELA **LIVET**", faktarad "Årsmöte 2027 · 21 mars · Nässjö".
 {% endtab %}
 
+{% tab title="Miljö och evenemang" %}
+![Dörrskylt, namnbricka och bordsskylt](.gitbook/assets/ds-skyltar.svg)
+
+**Kansliet, kursen och årsmötet är också varumärket.** Den som kliver in i ett rum vi har ordnat ska se att det är vi, utan att någon har dekorerat.
+
+| Material                | Så ser det ut                                                                                         |
+| ----------------------- | ----------------------------------------------------------------------------------------------------- |
+| **Vepa och banderoll**  | Smålandsröd eller vit. Budskapet i SvFF Trim, högst fem ord. Emblemet i högra änden, eller i båda ändar när budskapet är kort. |
+| **Rollup**              | Torparbeige eller vit. Emblemet uppe till vänster, rubriken i ögonhöjd, stenmuren i nederkanten. Ingen text under 100 cm. |
+| **Tält, flagga, podium** | Emblemet ensamt och centrerat. Ingen text.                                                          |
+| **Dörr- och vägvisningsskylt** | A4 liggande. Röd list med emblemet, rummet i Stag Sans Semibold, en rad förklaring.          |
+| **Namnbricka**          | 90 × 55 mm. Namn i Stag Sans Semibold, roll i Stag Sans Regular, emblemet nere till höger, röd list i nederkanten. |
+| **Bordsskylt**          | Torparbeige. Emblemet överst, namn och roll centrerat. Samma på båda sidor.                          |
+| **Scenvägg och fond**   | Smålandsröd med lejonet stort och svagt, emblemet centrerat eller uppe till vänster, taglinen låst med emblemet. |
+
+* Roller och rum skrivs på svenska: Domare, Domarrum, Ordförande. Aldrig engelska titlar.
+* Namn skrivs som personen skriver sitt namn. Aldrig versaler, aldrig SvFF Trim på namn.
+* Placering och storlek på märket: se [Märket](visuell-identitet/market.md#evenemang-och-stora-format).
+{% endtab %}
+
 {% tab title="Tabeller" %}
 Tabeller är funktion före form. Läsbarhet går först.
 
@@ -136,6 +172,7 @@ Tabeller är funktion före form. Läsbarhet går först.
 * Datum i tabell skrivs 2026-10-05, klockslag 18.30.
 * Hårlinjer i Kritlinje mellan raderna. Inga zebraränder i färg.
 * Matchkort: "Lör 5 okt · 18.30", lagen, resultat "2–1".
+* Diagram följer seriefärgernas fasta ordning i [Färg](visuell-identitet/farg.md#diagram-och-tabeller).
 {% endtab %}
 
 {% tab title="Matchdräkt" %}

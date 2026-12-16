@@ -81,6 +81,30 @@ Bygg alltid med rollerna, inte med hexkoderna. Då byter ytan tema av sig själv
 | Stenmursgrå djup på Linnevit         | 5,8:1    | Dämpad text               |
 | Stenmursgrå på Linnevit              | 3,6:1    | Bara linjer och ikoner    |
 
+## Diagram och tabeller
+
+**Diagram använder fem seriefärger i fast ordning. Matchgul markerar ett enda värde.** Samma ordning i alla diagram gör att den som läser årsberättelsen känner igen serierna från sida till sida.
+
+![Diagrampalett: fem seriefärger i fast ordning, toner på 75, 50 och 25 procent och Matchgul som markering](../.gitbook/assets/ds-diagram.svg)
+
+| Ordning | Färg             | HEX       | Används                                    |
+| ------- | ---------------- | --------- | ------------------------------------------ |
+| 1       | Smålandsröd      | `#A91C1C` | Huvudserien, det som berättelsen handlar om |
+| 2       | Skogsgrön        | `#2F5731` | Jämförelsen, förra året, målet             |
+| 3       | Kolsvart         | `#333333` | Tredje serien                              |
+| 4       | Stenmursgrå      | `#888884` | Övrigt, resten, genomsnittet               |
+| 5       | Torparbeige      | `#E2DBD0` | Bakgrundsserie, aldrig ensam               |
+| Markering | Matchgul       | `#FECB00` | Ett enda värde: rekordet, målet som nåddes |
+
+| Ton av Smålandsröd | 100 % `#A91C1C` | 75 % `#BE5555` | 50 % `#D48E8E` | 25 % `#EAC6C6` |
+| ------------------ | --------------- | -------------- | -------------- | -------------- |
+| **Ton av Skogsgrön** | **100 % `#2F5731`** | **75 % `#638164`** | **50 % `#97AB98`** | **25 % `#CBD5CC`** |
+
+* Fler än fem serier: dela diagrammet eller använd toner av en färg för samma kategori, till exempel flickor och pojkar i samma ålder.
+* Rutnät i Kritlinje, axlar i Kolsvart, etiketter i Stenmursgrå djup, siffror i Stag Sans.
+* Skriv värdet på stapeln eller i en tabell bredvid. Färg bär aldrig informationen ensam.
+* Tabeller: rubrikrad i Torparbeige, rader åtskilda av hårlinjer i Kritlinje, siffror högerställda.
+
 ## Färgregler
 
 {% hint style="danger" %}
@@ -89,7 +113,7 @@ Bygg alltid med rollerna, inte med hexkoderna. Då byter ytan tema av sig själv
 * Matchgul är aldrig bakgrund på block eller under brödtext. Den är glimten: ett ord, en sten, en liten etikett.
 * Rött bärs som form, aldrig bakom löptext.
 * Rött och grönt balanseras aldrig 50/50.
-* Inga toningar, inga pastellvarianter. Lejonet på röd yta är den enda transparensen (10 %).
+* Inga toningar, inga pastellvarianter. Lejonet på röd yta är den enda transparensen (10 %). Undantag: toner av Smålandsröd och Skogsgrön i diagram.
 * Kontrast minst 4,5:1 för text och 3:1 för ramar och ikoner.
 * Varningsröd används bara för fel, Sverige-blå bara i förbundsgemensamt, Mossa bara i illustration.
 * Konvertera aldrig HEX till CMYK i layoutprogrammet. Använd värdena ovan.

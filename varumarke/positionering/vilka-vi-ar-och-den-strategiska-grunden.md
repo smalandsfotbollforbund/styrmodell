@@ -38,11 +38,31 @@ Varumärkets karaktär är smålänningens: en människa som kan hålla ett års
 | Område     | Kronobergs, Kalmar och Jönköpings län             |
 | Föreningar | 312 (2026)                                        |
 | Idé        | Byggd för att hålla                               |
+| Vision     | För alla, överallt                                |
 | Tagline    | Hela Småland, hela livet                          |
 
 {% hint style="info" icon="book-bookmark" %}
 <sup>1</sup> [Stadgar för Smålands Fotbollförbund, 1 KAP, 1 § Uppgift](https://styrning.smaland.football/dokument/stadgar/stadgar-for-smalands-fotbollforbund#id-1-uppgift)
 {% endhint %}
+
+## Idé, vision och tagline
+
+**Tre rader, tre uppgifter. Idén förklarar, visionen lovar, taglinen signerar.** De konkurrerar inte. De står på olika nivåer och används på olika ställen.
+
+| Rad                              | Uppgift                                                        | Används                                                            | Aldrig                                         |
+| -------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------- |
+| **Byggd för att hålla.**         | Idén. Varför vi gör som vi gör.                                | Huvudrad på omslag, inledning i tal, berättelsens slutsats.        | Under märket. Som kampanjrad.                  |
+| **För alla, överallt.**          | Visionen. Vad vi strävar efter och mäter oss mot.              | Strategi, verksamhetsplan, årsberättelse, tal, rekrytering.        | Ensam under märket. Den är löfte, inte signatur. |
+| **Hela Småland, hela livet.**    | Taglinen. Visionen sagd på småländska.                         | Låst med emblemet, sista bilden, vepa, sidfot, profilprodukter.    | I versaler i låsningen. Omskriven eller förkortad. |
+| **Fotboll för alla, överallt. I hela Småland, hela livet.** | Den kombinerade raden.          | Tal, årsberättelse, längre texter där båda ryms.                   | På affisch, vepa eller i låsning. Där räcker en. |
+
+**Så hänger de ihop.** Visionen är bred med flit. Den skulle kunna stå i vilket förbund som helst, och därför behövs taglinen. _Alla_ blir _hela livet_: knattelaget, juniorlaget, korpen och veteranserien, och lika mycket domaren, ledaren och föräldern. _Överallt_ blir _hela Småland_: tre län, stad och landsbygd, från Vättern till Östersjön. Taglinen gör löftet konkret och gör det vårt.
+
+**En signatur per yta.** Står taglinen vid emblemet står visionen inte på samma yta. Idén får stå som rubrik på samma yta som taglinen, eftersom de gör olika saker.
+
+![Taglinen låst med emblemet: stående och liggande, i Kolsvart på vitt och Linnevit på rött](../.gitbook/assets/ds-tagline-lasning.svg)
+
+Låsningen beskrivs i [Märket](../visuell-identitet/market.md#taglinen-med-emblemet).
 
 ## Strategisk grund
 
