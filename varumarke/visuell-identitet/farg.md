@@ -1,8 +1,6 @@
 ---
 description: >-
-  Färgerna kommer ur landskapet: rött ur stugorna och hjärtat, grönt ur skogen,
-  beige ur torpet, vitt ur linnet, gult ur säden. Så här ser paletten ut, så
-  mycket får varje färg ta och så här används den.
+  Färgerna kommer ur landskapet: rött ur stugorna, grönt ur skogen, beige ur torpet, vitt ur linnet, gult ur säden. Paletten, andelarna och reglerna.
 ---
 
 # Färg

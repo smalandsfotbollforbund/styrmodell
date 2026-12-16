@@ -112,10 +112,6 @@ Lejonet med armborstet är Smålands landskapsvapen. Det tillhör hela landskape
 
 Kampanjer och projekt får en egen rubrik, ett eget foto och en egen glimt. De får aldrig ett eget märke. Behövs något mer avgör distriktschefen.
 
-## Så får märket inte användas
-
-![Otillåtet: på fotografi utan lugn yta, roterat, förvrängt, för litet eller omfärgat](../.gitbook/assets/bakgrund-inte-tillatet.svg)
-
 ## Samprofilering
 
 **I vårt material är distriktet avsändare och partnern gäst. I partnerns material är det tvärtom.** Samprofilering sker bara vid formellt samarbete och alltid med full friyta.
