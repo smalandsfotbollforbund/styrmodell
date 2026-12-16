@@ -56,6 +56,8 @@ Familjerna vid sidlinjen, publiken, partners, kommuner, beslutsfattare. Glöms a
 {% endstep %}
 {% endstepper %}
 
+![Mottagartrappan: prioritering från tränaren med tidsbrist till supportrar och intressenter](../.gitbook/assets/mottagartrappa.svg)
+
 ## Alla ingår
 
 **Smålandsfotbollen rymmer allt: knattens första träning och seriefinalen, korplaget och proffsdrömmen, veteranen och talangen på väg ut i världen.**&#x20;

@@ -63,6 +63,10 @@ Från mylla till mål
 
 <button type="button" class="button primary" data-action="ask" data-icon="message-question">Ställ din fråga till AI-agenten om vårt varumärke...</button>
 
+{% hint style="info" icon="table-cells" %}
+**Design System Snabbreferens** — Alla färgkoder, typsnitt, märkesval och grundregler samlade på [en sida](snabbreferens.md). Rätt för dig som vet vad du letar efter.
+{% endhint %}
+
 {% hint style="info" icon="flask-vial" %}
 **Använd frågeställningarna som vägledning innan publicering**
 
