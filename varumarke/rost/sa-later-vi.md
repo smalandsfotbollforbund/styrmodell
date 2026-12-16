@@ -1,49 +1,127 @@
 ---
 description: >-
-  Röstens karaktär, rytm och struktur, de sex attributen med sina motpoler och
-  exempel på hur referensrösten låter i praktiken.
+  De fem kärnorden med motpoler och exempel, ordningen i ett besked, tonlägena
+  och rytmen. Det här är röstens regelverk.
 ---
 
 # Så låter vi
 
-**Smålands Fotbollförbund låter som en smålänning som vet vad som behöver göras, men som aldrig gör sig märkvärdig. Rak. Varm. Småländsk. Vi pratar sparsamt men säger det vi menar. Vi pratar om kaffetermosar och kritlinjer, om pelargoner och träningsskor, aldrig om abstraktioner som svävar ovanför marken. Det ordnar sig inte av sig självt i Småland. Någon ordnar det. Så låter också vår röst: som den personen.**
-
-En smålänning använder aldrig komplicerade ord. Vi är enkla, och därför är språket enkelt. Glimten i ögat är tillåten, men charmen går aldrig ut över tydligheten.
+**Vi pratar som en bra ledare vid sidlinjen: kort, varmt och rakt.** Vi pratar om kaffetermosar och kritlinjer, aldrig om abstraktioner som svävar ovanför marken. Det ordnar sig inte av sig självt i Småland. Någon ordnar det. Så låter också vår röst: som den personen.
 
 <figure><img src="../.gitbook/assets/stenmurslinje.svg" alt=""><figcaption></figcaption></figure>
 
-## Sex röstattribut, vart och ett med sin motpol
+## Fem kärnord, vart och ett med sin motpol
 
-![Röstens gärdsgård – attributen och deras motpoler](../.gitbook/assets/rostens-gardsgard.svg)
+![Röstens fem kärnord och var de slår över](../.gitbook/assets/ds-rostens-karnord.svg)
 
-Motpolerna är röstens gärdsgård: de visar var marken slutar. När en text driver mot INTE-kolumnen skrivs den om.
+Varje kärnord har en motpol: det som händer när ordet dras för långt. När en text glider mot motpolen skrivs den om.
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><h4><strong>Rak</strong></h4></td><td><em>inte omständlig och bullrig</em></td><td>Vi säger vad vi menar på en gång. Ingen utfyllnad, inga tvetydiga formuleringar.</td></tr><tr><td><h4><strong>Jordnära</strong></h4></td><td><em>inte pompös och uppblåst</em></td><td>Vi pratar om kaffetermosar och kritlinjer. Fotbollen tillhör marken, inte luften.</td></tr><tr><td><h4><strong>Stolt</strong></h4></td><td><em>inte skrytsam och arrogant</em></td><td>Vi vet vad vi är värda men behöver inte säga det högt. Resultaten talar.</td></tr><tr><td><h4><strong>Varm</strong></h4></td><td><em>inte kall och korporativ</em></td><td>Bakom varje siffra finns ett barn som spelar för första gången och en veteran som spelar sin sista match.</td></tr><tr><td><h4><strong>Exakt</strong></h4></td><td><em>inte vag och flytande</em></td><td>Datum, tider, platser, alltid med. Precision är respekt.</td></tr><tr><td><h4><strong>Envis</strong></h4></td><td><em>inte kompromissande &#x26; flat</em></td><td>När vi tror på något säger vi det klart. Kvalitet är inte ett val, det är ett krav.</td></tr></tbody></table>
+| Kärnord                 | Betyder                            | Slår över i                     | Så låter det                                                                    |
+| ----------------------- | ---------------------------------- | ------------------------------- | ------------------------------------------------------------------------------- |
+| **Jordnära**            | Enkla ord som alla förstår.        | Slappt och lokalklyschigt.      | "Vi gör det enklare för ledare, så att mer tid går till spelarna."              |
+| **Trygg och tydlig**    | Raka besked, alltid med omtanke.   | Kyligt och kategoriskt.         | "Därför flyttas inte matchen. Behöver du domare till en träningsmatch ordnar vi det." |
+| **Charmig och folklig** | Glimten i ögat, aldrig byråkrat.   | Pratigt och skämtsamt.          | "Lördag 14.00 möter Husqvarna FF Vimmerby IF. Ta med kaffe, det kan ta ett tag." |
+| **Framåtriktad**        | Vi pratar om vad som går att göra. | Lovar mer än vi kan hålla.      | "Vi håller sex utbildningar i höst. Du anmäler dig från 1 september."           |
+| **Samarbetsinriktad**   | Vi säger "vi".                     | Otydligt om vem som gör vad.    | "Vi tar över tillsättningen av domare i division 6–8 från 1 mars."              |
+
+{% hint style="info" %}
+**Rak, exakt och envis** är inte egna kärnord men finns i alla fem. Rak: vi säger vad vi menar på en gång. Exakt: datum, tid och plats är alltid med, precision är respekt. Envis: när vi tror på något säger vi det klart.
+{% endhint %}
+
+## Du och vi
+
+* **Du till läsaren.** "Du anmäler laget i formuläret", aldrig "man anmäler".
+* **Vi om distriktet.** "Vi" är Smålands Fotbollförbund som helhet, aldrig en enskild handläggare eller kansliet som grupp.
+* **Säg vem som gör vad.** "Styrelsen beslutade", inte "beslutet fattades". Passiv form används inte när någon har beslutat.
+* **Förklara allt.** Tävlingsbestämmelserna, inte TB. Tillsättning av domare, inte tillsättningen. RF-SISU Småland, inte RF eller SISU.
+
+## Ordningen i ett besked
+
+Ett besked, särskilt ett nej, har alltid samma ordning. Ingen ursäkt för regeln.
+
+{% stepper %}
+{% step %}
+### Skälet först
+
+"Serien har fyra omgångar kvar och en flytt skulle slå mot tre andra lag."
+{% endstep %}
+
+{% step %}
+### Beskedet sedan
+
+"Därför flyttas inte matchen."
+{% endstep %}
+
+{% step %}
+### Alternativet sist
+
+"Behöver du domare till en träningsmatch i stället ordnar vi det."
+{% endstep %}
+{% endstepper %}
+
+{% columns %}
+{% column %}
+{% hint style="success" %}
+**Så**
+
+Serien har fyra omgångar kvar och en flytt skulle slå mot tre andra lag. Därför flyttas inte matchen. Behöver du domare till en träningsmatch i stället ordnar vi det.
+{% endhint %}
+{% endcolumn %}
+
+{% column %}
+{% hint style="danger" icon="square-xmark" %}
+**Inte så**
+
+Matchen flyttas inte. Enligt gällande tävlingsbestämmelser kan ansökan ej beviljas i detta skede.
+{% endhint %}
+{% endcolumn %}
+{% endcolumns %}
+
+## Tonlägen
+
+Karaktären är densamma. Värmen och tempot skiftar med läget.
+
+| Läge                     | Så gör vi                                                                 |
+| ------------------------ | ------------------------------------------------------------------------- |
+| **Besked**               | Skäl, besked, alternativ. Kort. Ingen ursäkt för regeln.                  |
+| **Stöd och utbildning**  | Varmare. Exempel från en riktig förening och ort: "Så gör de i Nybro."    |
+| **Firande**              | Äran till dem som gjorde jobbet. Distriktet är kulissen, aldrig hjälten.  |
+| **Rekrytering**          | Ärligt. Säg vad det kostar i tid. Lova aldrig att det är lätt.            |
+| **När vi gjort fel**     | Säg det först. Sedan vad vi gör åt det och när.                           |
 
 ## Rytm och struktur
 
-* **Korta meningar slår långa.** \
-  Punkt är röstens vanligaste skiljetecken, komma det näst vanligaste. Tankstreck undviks i största möjliga mån, två korta meningar slår en lång med streck i.
-* **Det viktigaste först.** \
-  [Mottagaren](../positionering/vem-vi-talar-till.md) ska förstå budskapet i första meningen. Gäller i alla former. Rubriken ska sammanfatta innehållet. Smålänningar har mycket "att stå i", så prioritera det viktigaste.
-* **Aktiva verb, aldrig passiva konstruktioner.** \
-  "Styrelsen beslutade", inte "beslutet fattades av styrelsen". Vi skriver som smålänningar pratar.
-* **Du-tilltal, vi-avsändare.** \
-  "Du ansöker via formuläret", aldrig "man ansöker". Vi är personliga och varma.
-* **Konkretion före abstraktion.** \
-  Nyckelknippan, kaffetermosen och kritlinjen är röstens bildspråk. Inget vag, flytande eller fluffigt. Säg som det där och använd abstrakta liknelser sparsamt.
-* **Sök berättelsen.** \
-  Bakom varje sakfråga finns en människa. Lyft personen, föreningen, platsen. Alltid småländskt: riktiga namn, riktiga orter, riktiga planer.
+* **Korta meningar.** 12–18 ord i snitt, aldrig över 30. En tanke per mening. Två korta meningar slår en lång med tankstreck.
+* **Det viktigaste först.** [Mottagaren](../positionering/vem-vi-talar-till.md) ska förstå budskapet i första meningen. Rubriken sammanfattar, högst sex ord. Ingressen är högst tre meningar.
+* **Namnge tid och plats.** "14 oktober i Växjö" slår "inom kort".
+* **Konkret före abstrakt.** Nyckelknippan, kaffetermosen och kritlinjen är röstens bildspråk.
+* **Sök berättelsen.** Bakom varje sakfråga finns en människa. Riktiga namn, riktiga orter, riktiga planer.
 * **Skriv för** [**tränaren**](../positionering/vem-vi-talar-till.md#tranaren-med-tidsbrist) när mottagaren inte är given: ont om tid, mobilen i handen, träning klockan 18.
 
-## Referensrösten är exempel på hur det kan låta
+## Aldrig
+
+* Superlativer och förstärkningsord: fantastisk, otrolig, unik, viktig, spännande.
+* Utropstecken i löptext. Versaler för betoning. Emoji. Hashtags.
+* Engelska ord när det finns svenska.
+* Förkortningen SmFF eller andra förkortningar av distriktets namn.
+* Rangordning av distriktets storlek mot andra distrikt.
+
+## Före och efter
+
+| Om vi vill säga...                                                                     | ...är det i distriktets röst                                                                       |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| "Vi implementerar digital transformation för att optimera administrationen."           | "Vi gör det enklare för ledare, så att mer tid går till spelarna."                                 |
+| "Smålands Fotbollförbund vill härmed informera om att DF under hösten…"                | "Vi håller sex utbildningar i höst, i Växjö, Kalmar och Jönköping. Du anmäler dig från 1 september." |
+| "Missa inte vårt spännande utbildningsutbud denna höst!"                               | "Höstens tränarutbildningar är öppna för anmälan. Tre orter, sex datum. Sista anmälan 5 oktober."  |
+| "Vi verkar för att främja inklusion inom verksamheten."                                | "Vi vill att alla ska känna sig välkomna, på alla planer i Småland."                               |
+| "Din förfrågan har registrerats!"                                                      | "Klart. Laget är anmält."                                                                          |
 
 {% columns %}
 {% column %}
 {% hint style="success" %}
 ## **Så här låter vi**
 
-* Lördag 14:00. Husqvarna FF möter Vimmerby IF. Ta med kaffe, det kan ta ett tag.
+* Lördag 14.00. Husqvarna FF möter Vimmerby IF. Ta med kaffe, det kan ta ett tag.
 * Föreningarna är grunden. Vi bygger tillsammans, en match i taget.
 * All fotboll börjar någonstans. Ofta med en nyckelknippa, en kaffetermos och någon som kommer lite tidigare.
 {% endhint %}
@@ -58,11 +136,3 @@ Motpolerna är röstens gärdsgård: de visar var marken slutar. När en text dr
 {% endhint %}
 {% endcolumn %}
 {% endcolumns %}
-
-#### Tre vanliga meningar, omskrivna i rösten
-
-| Om vi vill säga...                                                           | ...är det i distriktets röst                                                                      |
-| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| "Vi implementerar digital transformation för att optimera administrationen." | "Vi gör det enklare för ledare, så att mer tid kan läggas på spelarna."                           |
-| "Missa inte vårt spännande utbildningsutbud denna höst!"                     | "Höstens tränarutbildningar är öppna för anmälan. Tre orter, sex datum. Sista anmälan 5 oktober." |
-| "Vi verkar för att främja inklusion inom verksamheten."                      | "Vi vill att alla ska känna sig välkomna, på alla planer i Småland."                              |

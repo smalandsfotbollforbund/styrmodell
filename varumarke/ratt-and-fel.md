@@ -24,49 +24,68 @@ layout:
 
 # Rätt & fel
 
-## Rätt & fel
+Det här är inte förslag. Det är hur Smålands Fotbollförbund håller ihop över tid. Samma signaler, varje gång, är det som gör att man känner igen oss på tre meters håll.
 
-Det här är inte förslag. Det är hur SmFF håller ihop över tid. Som The Masters skyddar sina ritualer ska vi skydda våra signaler.
-
+{% columns %}
+{% column %}
 {% hint style="success" %}
-**Gör alltid:**
+**Gör alltid**
 
-* Använd Smålandsröd `#A91C1C` som huvudsignal
-* Låt grönt stötta, inte dominera
-* Behåll proportionsregeln 50/25/15/7/3
-* Skriv kort och rakt
-* Använd stora rubrikblock
-* Bygg tydliga raster, 12 kolumner digitalt och 6 i tryck
-* Använd lejonet med respekt
-* Låt bilder kännas äkta, riktiga föreningar och riktiga ansikten
-* Ge varje yta en tydlig uppgift
-* Behåll frizonen runt emblemet
+* Mycket vitt. Linnevit är botten.
+* Smålandsröd för handling och ett ord i rubriken.
+* En glimt per yta.
+* Rubriker i SvFF Trim, versalt, få ord.
+* Brödtext i Stag Sans, 55–75 tecken per rad.
+* Emblemet som avsändare, nere till höger eller uppe till vänster.
+* Stenmuren som avslut.
+* Riktiga människor, riktiga föreningar, riktiga orter.
+* Rak färgyta när rätt foto saknas.
+* Du och vi. Skälet först i ett besked.
+* Tid, datum och siffror i rätt format.
 {% endhint %}
+{% endcolumn %}
 
+{% column %}
 {% hint style="danger" %}
-**Gör aldrig:**
+**Gör aldrig**
 
-* Skapa nya logotyper eller varianter
-* Separera lejonet från armborstet i emblemet
-* Lägg skuggor, glöd eller effekter på märket
-* Använd flera retroeffekter samtidigt
-* Gör neon till huvuduttryck
-* Balansera rött och grönt 50/50
-* Använd generiska sportbilder eller stockfoto
-* Skriv byråkratiskt när det går att skriva mänskligt
-* Blanda SvFF Trim med ett "retro-typsnitt"
-* Använd accentfärger utan grön eller beige mellanlägg
+* Nya logotyper, varianter eller lejonmönster.
+* Emblemet mitt i, roterat, beskuret eller med effekter.
+* Skuggor, glöd, toningar.
+* Matchgul som bakgrund eller under brödtext.
+* Rött och grönt 50/50.
+* Ett tredje typsnitt eller en ersättningsfont.
+* Text på foto.
+* Stockfoton eller AI-genererade människor.
+* Två glimtar på samma yta.
+* SmFF, superlativer, utropstecken, emoji, hashtags.
+* Rangordna distriktets storlek.
 {% endhint %}
+{% endcolumn %}
+{% endcolumns %}
 
-#### Sista kollen före publicering
+## Vanliga misstag och rättelsen
+
+| Misstag                                             | Rättelse                                                      |
+| --------------------------------------------------- | ------------------------------------------------------------- |
+| Rubriken ligger på fotot                            | Rubriken under fotot, eller på kilytans röda platta           |
+| Ett rött ord och en gul etikett på samma bild       | Välj en glimt                                                 |
+| Stockfoto när eget foto saknas                      | Rak röd yta med lejonet                                       |
+| "Smålands Fotbollförbund (SmFF)"                    | Smålands Fotbollförbund, sedan distriktet eller vi            |
+| "Lördag 14:00"                                      | Lördag 14.00                                                  |
+| "Matchen flyttas inte enligt gällande bestämmelser" | Skälet, beskedet och alternativet                             |
+| Presentation i Calibri                              | Presentationsmallen med SvFF Trim och Stag Sans               |
+| Sociala bilden utan avsändare                       | Emblemet nere till höger                                      |
+
+## Sista kollen före publicering
 
 1. **Bondetestet.** Gör vi mer än nödvändigt? Är det gjort ordentligt? Förstår en lagledare det?
-2. **Rösten.** Kort, rakt, varmt. Det viktigaste först. Inga ord från [förbjudna kolumnen](rost/ordbruk.md).
+2. **Rösten.** Kort, rakt, varmt. Det viktigaste först. Inga ord från [skriv aldrig-kolumnen](rost/ordbruk.md).
 3. **Fakta.** Datum, tid, plats, namn. Kontrollerade, inte gissade.
-4. **Färg och märke.** Rätt symbol enligt [beslutstabellen](visuell-identitet/market.md). Frizon respekterad. Vardagsbalansen hållen.
-5. **Bild.** Småländsk, dokumentär, med samtycke. Minderåriga kräver vårdnadshavares godkännande.
-6. **Avsändare.** Logotyp nedre höger. Inga hashtaggar, tagga konton i stället.
+4. **Färg och märke.** Rätt märke enligt [Märket](visuell-identitet/market.md). Friyta respekterad. Andelarna hållna. En glimt.
+5. **Bild.** Riktig, med samtycke. Minderåriga kräver vårdnadshavares godkännande.
+6. **Avsändare.** Emblemet på plats. Inga hashtags, tagga konton i stället.
 
 ***
 
-> _Rött som hjärta._ _Grönt som landskap._ _Beige som mylla._ _Lejonet som kraft._
+> _Byggd för att hålla._ _Hela Småland, hela livet._

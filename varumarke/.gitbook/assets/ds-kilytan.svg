@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <rect width="1200" height="600" fill="#E9ECEE"></rect>
+  <text x="880" y="310" font-family="Arial" font-size="22" fill="#888884" text-anchor="middle">FOTO</text>
+  <path d="M0 0 H620 L380 600 H0 Z" fill="#A91C1C"></path>
+</svg>

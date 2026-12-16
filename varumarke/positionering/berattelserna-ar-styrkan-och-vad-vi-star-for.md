@@ -39,7 +39,7 @@ Varje kommunikationsinsats ska söka berättelsen och människan bakom sakfråga
 
 * **Föreningen först.** \
   All fotboll börjar någonstans. Ofta med en nyckelknippa, en kaffetermos och någon som kommer lite tidigare.
-* **Hårt arbete, inga ursäkter.** \
+* **Envist arbete, inga genvägar.** \
   Kollektiv styrka och individuell utveckling, sida vid sida. Varje lag representerar sin bygd.
 * **Delaktighet på riktigt.** \
   Smålandsfotbollen är en folkrörelse. Föreningarna äger sin fotboll, och alla ska kunna vara med och påverka.
@@ -48,7 +48,7 @@ Varje kommunikationsinsats ska söka berättelsen och människan bakom sakfråga
 * **Precision är respekt.** \
   Datum, tider, platser, alltid med. "Snart" och "i närtid" är ord som skräms bort.
 * **Vi bygger för generationer.** \
-  Fotboll som varar, i varje dal och på varje skogsglänt. Som stenmuren: byggd en gång, står i hundra år. Från mylla till mål.
+  Fotboll som varar, i varje dal och på varje skogsglänt. Som stenmuren: byggd en gång, står i hundra år. Byggd för att hålla.
 {% endhint %}
 {% endcolumn %}
 
