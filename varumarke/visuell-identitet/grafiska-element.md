@@ -6,7 +6,7 @@ description: >-
 
 # Grafiska element
 
-Elementen är verktyg, inte dekoration. **En glimt per yta, aldrig två.** Saknas en uppgift för elementet, används det inte.
+**En glimt per yta, aldrig två.** Elementen är verktyg, inte dekoration. Saknas en uppgift för elementet, används det inte.
 
 | Element                  | Uppgift                         | Var                                                   |
 | ------------------------ | ------------------------------- | ----------------------------------------------------- |

@@ -7,6 +7,8 @@ description: >-
 
 # Kanalerna
 
+**Samma röst i alla kanaler, olika form i varje.** Hemsidan är navet, och allt annat pekar dit.
+
 Tre principer styr alla kanalerna:
 
 <table data-view="cards"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><h4>Varje kanal har sin egen dialekt</h4></td><td>Samma nyhet berättas olika i varje kanal, aldrig som identisk korspostning. Rösten är densamma, formen är kanalens egen.</td></tr><tr><td><h4><strong>Berättelsen först</strong></h4></td><td>Kanalerna finns för känslomässig anknytning till distriktet och Smålandsfotbollen, inte bara för information. Visa det ingen annars får se: människorna, förberedelserna, ögonblicken runt matchen.</td></tr><tr><td><h4><strong>Matchdagens rytm</strong></h4></td><td>Före, under och efter är tre olika berättelser. Uppladdningen, ögonblicket och eftertanken har alla sin plats i flödet.</td></tr></tbody></table>

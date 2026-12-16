@@ -6,6 +6,8 @@ description: >-
 
 # Ordbruk
 
+**Enkla ord som alla förstår, och exakta tider, datum och siffror.**
+
 **Alltid:** Kort och rakt. Enkla ord. Det viktigaste först. Aktiva verb. Du-tilltal. Konkreta datum, tider och platser. Småländska människor, platser och exempel. Berättelsen bakom sakfrågan. Föreningen i centrum. Glimten i ögat när det passar.
 
 **Aldrig:** Byråkratspråk och floskler. Komplicerade ord där enkla finns. Hashtags. Utropstecken. Versaler för betoning. Emoji. Skryt. Vaghet. Passiv form när någon har beslutat. Engelska när svenska finns. Förstärkningsord (fantastisk, otrolig, unik, viktig). Ursäkter för att vi håller en standard.

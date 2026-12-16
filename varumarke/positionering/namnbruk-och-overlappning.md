@@ -26,6 +26,8 @@ layout:
 
 # Namnbruk och överlappning
 
+**Smålands Fotbollförbund första gången, sedan distriktet eller vi. Aldrig förkortningar.**
+
 <details open>
 
 <summary><strong>Smålands Fotbollförbund</strong></summary>

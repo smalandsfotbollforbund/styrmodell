@@ -24,7 +24,7 @@ layout:
 
 # Rätt & fel
 
-Det här är inte förslag. Det är hur Smålands Fotbollförbund håller ihop över tid. Samma signaler, varje gång, är det som gör att man känner igen oss på tre meters håll.
+**Det här är inte förslag.** Det är hur Smålands Fotbollförbund håller ihop över tid. Samma signaler, varje gång, är det som gör att man känner igen oss på tre meters håll.
 
 {% columns %}
 {% column %}

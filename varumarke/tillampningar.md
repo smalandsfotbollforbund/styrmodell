@@ -28,7 +28,9 @@ layout:
 
 # Tillämpningar
 
-Alla tillämpningar börjar med [avstampet](visuell-identitet/grundtanke-komposition-och-produktion.md#avstampet-finns-det-ett-riktigt-foto): finns det ett riktigt foto? Sedan gäller samma regler överallt. Emblemet som avsändare, en glimt per yta, SvFF Trim för det man ser och Stag Sans för det man läser.
+**Emblemet som avsändare, en glimt per yta, SvFF Trim för det man ser och Stag Sans för det man läser. Överallt.**
+
+Alla tillämpningar börjar med [avstampet](visuell-identitet/grundtanke-komposition-och-produktion.md#avstampet-finns-det-ett-riktigt-foto): finns det ett riktigt foto?
 
 ## Format
 

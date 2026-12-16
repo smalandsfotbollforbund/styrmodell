@@ -27,5 +27,4 @@
   * [Berättelsen i bruk](berattelsen/berattelsen-i-bruk.md)
 * [Tillämpningar](tillampningar.md)
 * [Design System Snabbreferens](snabbreferens.md)
-* [Instruktioner för AI](ai-instruktioner.md)
 * [Rätt & fel](ratt-and-fel.md)

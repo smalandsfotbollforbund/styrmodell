@@ -4,9 +4,7 @@ description: 'Färdiga texter: bio, om oss och kanalpresentation.'
 
 # Berättelsen i bruk
 
-## Berättelsen i bruk
-
-Tre korta texter i rösten, klara att använda och anpassa.
+**Tre färdiga texter i rösten, klara att använda och anpassa.**
 
 ### Kort presentation (bio)
 

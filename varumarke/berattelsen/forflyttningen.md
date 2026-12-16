@@ -4,9 +4,9 @@ description: 'Mönstret: Småland är ofta först, i det tysta.'
 
 # Förflyttningen
 
-## Förflyttningen
+**Småland har ofta varit först, i det tysta.**
 
-Distriktet har aldrig gjort sig märkvärdigt. Men läser man historien ser man ett mönster: Småland har ofta varit först, i det tysta.
+Distriktet har aldrig gjort sig märkvärdigt. Men läser man historien ser man ett mönster.
 
 Första tränarutbildningarna hölls redan 1932, i Kalmar och Jönköping. Sveriges första inomhusarena för fotboll byggdes i Jönköping 1984, och vid invigningen spelades landskamp mot USA inför omkring 4 000 åskådare. Sveriges första beachsoccerförening bildades i Vetlanda 2006. Margonia Påhlsson från Vetlanda blev 1982 den första kvinnliga domaren i Damallsvenskan, i hela Sverige. Och 1968 gjorde Östers IF det som inte skulle gå: vann Allsvenskan som nykomling, det första småländska guldet.
 

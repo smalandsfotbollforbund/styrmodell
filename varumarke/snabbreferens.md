@@ -27,7 +27,7 @@ layout:
 
 # Design System Snabbreferens
 
-Alla värden och grundregler samlade. Använd sidan som checklista. Bygg med rollerna, inte med hexkoderna.
+**Alla värden och grundregler på en sida. Bygg med rollerna, inte med hexkoderna.** Använd sidan som checklista.
 
 ***
 
@@ -182,7 +182,7 @@ Används inte: planlinjen som huvudelement, lejonmönster, åkerblock, myllatoni
 | Aldrig         | Superlativer, utropstecken, emoji, hashtags, SmFF.                     |
 | Format         | 18.30 · 5 oktober 2026 · 25 % · 1 250 kronor · F13 · 2–1               |
 
-[Så låter vi →](rost/sa-later-vi.md) · [Ordbruk →](rost/ordbruk.md) · [Instruktioner för AI →](ai-instruktioner.md)
+[Så låter vi →](rost/sa-later-vi.md) · [Ordbruk →](rost/ordbruk.md)
 
 ***
 

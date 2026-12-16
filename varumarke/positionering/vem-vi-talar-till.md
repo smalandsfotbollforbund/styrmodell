@@ -24,6 +24,8 @@ layout:
 
 # Vem vi talar till
 
+**Är mottagaren inte given skriver vi för tränaren med tidsbrist: mobilen i handen, träning klockan 18.**
+
 {% stepper %}
 {% step %}
 ### Tränaren med tidsbrist

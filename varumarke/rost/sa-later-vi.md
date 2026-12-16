@@ -105,6 +105,7 @@ Karaktären är densamma. Värmen och tempot skiftar med läget.
 * Engelska ord när det finns svenska.
 * Förkortningen SmFF eller andra förkortningar av distriktets namn.
 * Rangordning av distriktets storlek mot andra distrikt.
+* Påhittade namn, siffror eller citat. Saknas fakta frågar vi, vi gissar inte.
 
 ## Före och efter
 

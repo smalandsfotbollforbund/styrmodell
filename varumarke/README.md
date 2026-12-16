@@ -82,23 +82,17 @@ Meningen som varje berättelse landar i.
 
 <button type="button" class="button primary" data-action="ask" data-icon="message-question">Ställ din fråga till AI-agenten om vårt varumärke...</button>
 
-{% columns %}
-{% column %}
 {% hint style="info" icon="table-cells" %}
 **Snabbreferens**
 
 Alla färgkoder, teman, typroller, mått och komponenter på [en sida](snabbreferens.md). För dig som vet vad du letar efter.
 {% endhint %}
-{% endcolumn %}
 
-{% column %}
-{% hint style="info" icon="robot" %}
-**Instruktioner för AI**
+{% hint style="info" icon="layer-group" %}
+**Så är manualen byggd**
 
-Färdiga instruktioner att klistra in i Copilot, ChatGPT eller Claude när en AI ska skriva eller formge åt oss. [Instruktioner för AI](ai-instruktioner.md).
+Varje sida börjar med regeln i en fet mening. Sedan kommer bilden som visar den, värdena i tabeller och till sist exempel på rätt och fel. Samma ordning överallt, så att den som skummar får känslan och den som söker får exakta värden. Därför kan också AI-assistenter läsa manualen direkt och skriva och formge efter den.
 {% endhint %}
-{% endcolumn %}
-{% endcolumns %}
 
 {% hint style="info" icon="flask-vial" %}
 **Bondetestet före varje publicering**

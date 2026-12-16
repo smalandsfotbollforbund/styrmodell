@@ -33,7 +33,7 @@ layout:
 
 # Visuell identitet
 
-Den visuella identiteten byggs som smålänningen bygger en stenmur: av det som finns på platsen, för hand, utan dekoration. Och den står i hundra år. Mycket vitt, få färger, stora ord och riktiga människor.
+**Mycket vitt, få färger, stora ord och riktiga människor.** Den visuella identiteten byggs som smålänningen bygger en stenmur: av det som finns på platsen, för hand, utan dekoration. Och den står i hundra år.
 
 ![Paletten med andelar: Linnevit, Torparbeige, Smålandsröd, Kolsvart, Skogsgrön och Matchgul](../.gitbook/assets/ds-palett.svg)
 
