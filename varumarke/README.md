@@ -45,7 +45,15 @@ Smålänningen bröt sten ur marken och byggde murar av den. Fotbollen i Smålan
 
 **Byggd för att hålla.**
 
-Det vi står på. Används som huvudrad, inte som slogan under märket.
+Varför vi gör som vi gör. Huvudrad och berättelse, aldrig under märket.
+{% endcolumn %}
+
+{% column %}
+<sub>**Vision**</sub>
+
+**För alla, överallt.**
+
+Vad vi strävar efter. Strategi, årsberättelse och tal.
 {% endcolumn %}
 
 {% column %}
@@ -53,17 +61,15 @@ Det vi står på. Används som huvudrad, inte som slogan under märket.
 
 **Hela Småland, hela livet.**
 
-Kärnan i visionen: fotboll för alla, i hela Småland, hela livet, i takt med tiden.
-{% endcolumn %}
-
-{% column %}
-<sub>**Genomlinjen**</sub>
-
-**Det som byggs för hand i Småland håller i generationer, och fotbollen är inget undantag.**
-
-Meningen som varje berättelse landar i.
+Visionen sagd på småländska. Signaturen vid emblemet.
 {% endcolumn %}
 {% endcolumns %}
+
+> _Det som byggs för hand i Småland håller i generationer, och fotbollen är inget undantag._
+>
+> Genomlinjen. Meningen som varje berättelse landar i.
+
+Visionen och taglinen säger samma sak på två nivåer. **Alla** blir **hela livet**: från knattelaget till veteranserien, som spelare, domare, ledare och förälder. **Överallt** blir **hela Småland**: från Vättern till Östersjön, i staden och på landsbygden. I tal och längre texter får de gå ihop: _Fotboll för alla, överallt. I hela Småland, hela livet._ Se [Idé, vision och tagline](positionering/vilka-vi-ar-och-den-strategiska-grunden.md).
 
 ## Varumärket på en sida
 
@@ -112,7 +118,29 @@ Tre frågor som avgör om något går i linje med det småländska: sparsamt, or
 **Grund:** Designsystemet för Smålands Fotbollförbund, version december 2026. Manualen och designsystemet säger samma sak. Gör de inte det gäller designsystemet tills manualen är rättad.
 
 **Manualen är bindande.** Reglerna är beslut, inte förslag. Exempel är markerade som exempel. Är du osäker frågar du distriktschefen före publicering, inte efter.
+
+**Senast uppdaterad:** 16 december 2026.
 {% endhint %}
+
+{% hint style="success" icon="phone" %}
+**Frågor om varumärket**
+
+Kansliet, Smålands Fotbollförbund · Huskvarnavägen 56, Jönköping · 036-34 54 00 · [smalandsfotbollen.se](https://www.smalandsfotbollen.se)
+
+Märkesfiler, mallar och typsnitt beställs från kansliet. Gör aldrig egna versioner.
+{% endhint %}
+
+<details>
+
+<summary>Versionshistorik</summary>
+
+| Datum            | Ändring                                                                                                   |
+| ---------------- | --------------------------------------------------------------------------------------------------------- |
+| 16 december 2026 | Vision och tagline i hierarki. Märkets storlek 12 %, evenemangsformat, taglinen låst med emblemet, verksamhetsmärken och tre lägen för samprofilering. Diagrampalett. Bildchecklista för alla. Omslagsnivåer, miljö och evenemang. Kapitelomslag. |
+| 16 december 2026 | Manualen anpassad till designsystemet: röstens fem kärnord, idé och tagline, färgkort med koder.          |
+| 16 december 2026 | Manualen flyttad till styrmodellen och byggd om för GitBook.                                              |
+
+</details>
 
 <details>
 
@@ -124,5 +152,7 @@ Tre frågor som avgör om något går i linje med det småländska: sparsamt, or
 * **Matchgul i Pantone ostruket.** 116 U eller 109 U ska bekräftas mot tryckprov.
 * **Emblemet negativt.** Filen visar en vit cirkel och ska ritas om. Använd primärversionen, den fungerar på både vitt och rött.
 * **RF-SISU Smålands logotyp.** Saknas för samprofilering.
+* **Verksamhetsmärken.** Vilka verksamheter som får ett eget verksamhetsmärke. Domare, Utbildning, Futsal och Beach soccer är exempel tills listan är beslutad.
+* **Märkesfiler för låsningar.** Emblemet med taglinen och verksamhetsmärkena ska ritas som färdiga filer, så att ingen behöver bygga dem själv.
 
 </details>

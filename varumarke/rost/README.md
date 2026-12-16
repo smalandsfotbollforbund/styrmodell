@@ -4,13 +4,13 @@ description: >-
   och intervjuer i regnet. Det som varierar per kanal är tempo och längd, aldrig
   karaktären.
 icon: head-side-speak
-cover: ../.gitbook/assets/bakgrund-kritlinje.svg
+cover: ../.gitbook/assets/kapitel-rost.svg
 coverY: 0
 layout:
   width: default
   cover:
     visible: true
-    size: background
+    size: full
     mask: radial
   title:
     visible: true

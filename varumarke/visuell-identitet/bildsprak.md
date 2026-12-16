@@ -40,6 +40,36 @@ Bilderna är dokumentära. Fotografen är en del av föreningen för dagen, aldr
 * **Detaljbilder** (accent, mellanrum): föremålen som bär spelet.
 * **Aldrig:** arrangerade jubel mot kamera, stockfoton, AI-genererade människor, elitarenor som inte är våra, alkohol och tobak, andra sponsorer i närbild, en annan förenings märke som huvudmotiv, text på fotot.
 
+#### Alla ska kunna se sig själva
+
+**Visionen är för alla, överallt. Bilderna ska visa det, utan att peka på det.** Ställ frågorna på varje bildurval, inte bara på varje bild.
+
+{% stepper %}
+{% step %}
+### Vilka syns?
+
+Flickor och pojkar, kvinnor och män, unga och äldre, i ungefär den fördelning som finns på planerna. Olika bakgrunder, utan att någon blir symbolen för sin grupp.
+{% endstep %}
+
+{% step %}
+### Var är vi?
+
+Hela Småland: stad och landsbygd, alla tre länen, gräs, grus och konstgräs. Inte bara de största arenorna.
+{% endstep %}
+
+{% step %}
+### Vem gör något?
+
+Den som är med i bilden är aktiv: spelar, dömer, leder, kritar. Ingen står bara bredvid för att fylla ut. Domare, ledare och funktionärer räknas.
+{% endstep %}
+
+{% step %}
+### Skulle hen vilja se sig själv så här?
+
+Vinkel, ögonblick och beskärning ska vara schyssta mot den som syns. Byt plats med personen i tanken. Känns det fel, välj en annan bild.
+{% endstep %}
+{% endstepper %}
+
 #### När rätt bild saknas
 
 **Hellre ingen bild än fel bild.** Saknas ett riktigt foto blir ytan en rak färgyta: Smålandsröd med lejonet eller Kolsvart, med rubriken i SvFF Trim. Se [avstampet](grundtanke-komposition-och-produktion.md#avstampet-finns-det-ett-riktigt-foto).

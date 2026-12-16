@@ -79,6 +79,12 @@ layout:
 | "Matchen flyttas inte enligt gällande bestämmelser" | Skälet, beskedet och alternativet                             |
 | Presentation i Calibri                              | Presentationsmallen med SvFF Trim och Stag Sans               |
 | Sociala bilden utan avsändare                       | Emblemet nere till höger                                      |
+| Emblemet för litet på affischen                     | 12 % av längsta sidan                                         |
+| En egen logotyp för domarna eller ett projekt       | Verksamhetsmärket: emblemet, hårlinje och namnet              |
+| Vision och tagline under märket samtidigt           | En signatur per yta: taglinen låst med emblemet               |
+| Partnerns märke lika stort som vårt i eget material | Partnerzonen i nederkanten                                    |
+| Diagram i slumpade färger                           | Seriefärgerna i fast ordning, Matchgul för ett värde          |
+| "Referees", "Security" på skylten                   | Domare, Säkerhet. Svenska på allt vi skyltar                  |
 
 ## Sista kollen före publicering
 
@@ -91,4 +97,4 @@ layout:
 
 ***
 
-> _Byggd för att hålla._ _Hela Småland, hela livet._
+> _Byggd för att hålla._ _För alla, överallt._ _Hela Småland, hela livet._

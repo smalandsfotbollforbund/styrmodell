@@ -54,8 +54,10 @@ layout:
 | Sverige-blå          | `#005293` | 0 82 147     | C100 M54 Y4 K19   | 301            | Bara förbundsgemensamt              |
 
 {% hint style="danger" %}
-**Aldrig:** Matchgul som bakgrund på block eller under brödtext. Rött bakom löptext. Rött och grönt 50/50. Toningar och pastell. Kontrast under 4,5:1 för text. HEX konverterat till CMYK i layoutprogrammet.
+**Aldrig:** Matchgul som bakgrund på block eller under brödtext. Rött bakom löptext. Rött och grönt 50/50. Toningar och pastell, utom toner i diagram. Kontrast under 4,5:1 för text. HEX konverterat till CMYK i layoutprogrammet.
 {% endhint %}
+
+**Diagram:** seriefärger i fast ordning Smålandsröd, Skogsgrön, Kolsvart, Stenmursgrå, Torparbeige. Toner 75, 50 och 25 %. Matchgul markerar ett enda värde. [Diagram och tabeller →](visuell-identitet/farg.md#diagram-och-tabeller)
 
 ### Teman
 
@@ -129,8 +131,10 @@ layout:
 | Röd omslagsyta, resultatbild                              | Emblemet + **lejonet** stort och svagt (10 %)          |
 | Favicon, app-ikon, liten profilbild                       | **Lejonet** ensamt (`lejon-rod.svg`)                   |
 | Gravyr, brodyr, prägling                                  | Emblemet eller **lejonet enfärgat**                    |
+| Material för en verksamhet                                | **Verksamhetsmärket**: emblemet, hårlinje, namnet i Stag Sans Semibold |
+| Vepa, sista bild, sidfot med tagline                      | **Emblemet med taglinen** låst                         |
 
-Minsta storlek: emblemet 48 px / 18 mm, lejonet 32 px. Friyta: lejonets bredd. Emblemet negativt används inte (filen är trasig).
+Storlek på omslag, affisch och social bild: 12 % av längsta sidan. Minsta storlek: emblemet 48 px / 18 mm, lejonet 32 px. Friyta: lejonets bredd. Centrerat bara utan text: tält, flagga, podium. Emblemet negativt används inte (filen är trasig).
 
 [Fullständig märkesbeskrivning →](visuell-identitet/market.md)
 
@@ -181,6 +185,7 @@ Används inte: planlinjen som huvudelement, lejonmönster, åkerblock, myllatoni
 | Meningar       | 12–18 ord, aldrig över 30. Rubrik högst sex ord.                       |
 | Aldrig         | Superlativer, utropstecken, emoji, hashtags, SmFF.                     |
 | Format         | 18.30 · 5 oktober 2026 · 25 % · 1 250 kronor · F13 · 2–1               |
+| Idé · vision · tagline | Byggd för att hålla · För alla, överallt · Hela Småland, hela livet |
 
 [Så låter vi →](rost/sa-later-vi.md) · [Ordbruk →](rost/ordbruk.md)
 
@@ -192,7 +197,7 @@ Används inte: planlinjen som huvudelement, lejonmönster, åkerblock, myllatoni
 **Klar när:**
 
 * [ ] Avstampet gjort: riktigt foto, eller rak färgyta
-* [ ] Emblemet som avsändare, rätt hörn, rätt storlek, friyta hållen
+* [ ] Emblemet som avsändare, rätt hörn, 12 % på omslag, friyta hållen
 * [ ] En glimt, inte två
 * [ ] Färgandelarna hållna, Matchgul inte som bakgrund
 * [ ] SvFF Trim bara i rubrik och siffror, Stag Sans för resten
