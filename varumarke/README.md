@@ -75,32 +75,3 @@ Visionens kärna, signaturen vid emblemet.
 
 Distriktschefen äger manualen och beslutar om avvikelser. Frågor, märkesfiler och mallar: kansliet, se [Kärnfakta](positionering/vilka-vi-ar-och-den-strategiska-grunden.md). Gör aldrig egna versioner. Senast uppdaterad 16 december 2026.
 {% endhint %}
-
-<details>
-
-<summary>Versionshistorik</summary>
-
-| Datum            | Ändring                                                                                                   |
-| ---------------- | --------------------------------------------------------------------------------------------------------- |
-| 17 december 2026 | Nya sidhuvuden och kort i styrmodellens figurspråk, regler för illustrationer, sidhuvuden utan toning och tydligare sidbeskrivningar. |
-| 16 december 2026 | Visionen enligt strategin. En regel på ett ställe: Märket och Tillämpningar delade i undersidor, Snabbreferens som index med begrepp, Rätt & fel som misstag och checklista, Berättelsen samlad på tre sidor. Lugnare startsida. |
-| 16 december 2026 | Vision och tagline i hierarki. Märkets storlek 12 %, evenemangsformat, taglinen låst med emblemet, verksamhetsmärken och tre lägen för samprofilering. Diagrampalett. Bildchecklista för alla. Omslagsnivåer, miljö och evenemang. Kapitelomslag. |
-| 16 december 2026 | Manualen anpassad till designsystemet: röstens fem kärnord, idé och tagline, färgkort med koder.          |
-| 16 december 2026 | Manualen flyttad till styrmodellen och byggd om för GitBook.                                              |
-
-</details>
-
-<details>
-
-<summary>Beslut som återstår</summary>
-
-* **Fotouppdraget.** Vi saknar egna bilder i tryckkvalitet. Tills de finns: hellre ingen bild än fel bild.
-* **Rättigheter till befintliga foton.** Samtycke och fotograf är inte bekräftade. Bilderna publiceras inte förrän det är klart.
-* **Föreningsmärken och tröjsponsorer i egna bilder.** Hur mycket som får synas.
-* **Matchgul i Pantone ostruket.** 116 U eller 109 U ska bekräftas mot tryckprov.
-* **Emblemet negativt.** Filen visar en vit cirkel och ska ritas om. Använd primärversionen, den fungerar på både vitt och rött.
-* **RF-SISU Smålands logotyp.** Saknas för samprofilering.
-* **Verksamhetsmärken.** Vilka verksamheter som får ett eget verksamhetsmärke. Domare, Utbildning, Futsal och Beach soccer är exempel tills listan är beslutad.
-* **Märkesfiler för låsningar.** Emblemet med taglinen och verksamhetsmärkena ska ritas som färdiga filer, så att ingen behöver bygga dem själv.
-
-</details>
