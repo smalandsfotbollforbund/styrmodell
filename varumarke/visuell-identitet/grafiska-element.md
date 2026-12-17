@@ -1,7 +1,7 @@
 ---
 description: >-
-  Stenmuren, glimten, kilytan, lejonet som grafik och de små detaljerna.
-  Verktyg, inte dekoration.
+  Stenmuren, glimten, kilytan, lejonet som grafik, illustrationerna och de små
+  detaljerna. Verktyg, inte dekoration.
 ---
 
 # Grafiska element
@@ -15,6 +15,7 @@ description: >-
 | **Kilytan**              | Rubrik bredvid ett riktigt foto | Omslag, webbens toppbild, affisch                     |
 | **Lejonet som grafik**   | Tyngd på röd yta                | Omslag, resultatbilder, en gång per material          |
 | **Landmärket**           | Platsen                         | Illustration, ett per yta                             |
+| **Illustrationerna**     | Människor och plats utan foto   | Sidhuvuden, kortomslag, presentationer, interna dokument |
 | **Materialdetaljer**     | Fotboll i små doser             | Inuti ett element, aldrig som bakgrundsmönster        |
 
 ## Stenmuren
@@ -63,6 +64,35 @@ Lejonet stort och svagt på röd yta: 10 % opacitet, cirka 62 % av bredden, besk
 ![Landmärket: granskog och kyrkspira i en linje](../.gitbook/assets/ds-landmarket.svg)
 
 Granskog och en kyrkspira i en enkel linje. Platsen, inte fotbollen. Ett landmärke per yta, bara i illustration.
+
+## Illustrationer
+
+![Illustrationens byggstenar: människor i olika åldrar och hudtoner, gran, stuga, moln, stenmur med en gul sten, mål med boll och ett kortomslag](../.gitbook/assets/ds-illustrationer.svg)
+
+**Platta figurer i varumärkets färger: människor i hela Småland, hela livet.** Illustrationerna används där vi inte har ett riktigt foto: sidhuvuden och kort i manualen och styrmodellen, presentationer och interna dokument. Samma figurspråk överallt, så att allt ser ut att komma från samma avsändare.
+
+| Byggsten        | Så ritas den                                                                                   | Färger (hex)                                              |
+| --------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| **Människan**   | Rundat huvud, rundad tröja, raka ben, rundade skor. Inga ansiktsdrag. Armen visar gesten.     | Tröja `#A91C1C`, `#2F5731` eller `#333333`. Shorts och skor `#333333` |
+| **Hudtoner**    | Minst två olika hudtoner i varje scen                                                          | `#F0C8A0`, `#E3B08A`, `#C98F62`, `#8A5A3C`, `#6B4430`      |
+| **Hår**         | Mörkt, blont eller vitt. Vitt hår visar äldre                                                  | `#333333`, `#C9A15A`, `#E9E9E9`                           |
+| **Granen**      | Tre trianglar i två gröna och en brun stam                                                     | `#2F5731`, `#5C8260`, stam `#8A5A3C`                      |
+| **Stugan**      | Väggar i Torparbeige, tak i Smålandsröd, Kolsvart eller Skogsgrön, dörr i Kolsvart             | `#E2DBD0`, `#A91C1C`, `#333333`, `#2F5731`                |
+| **Stenmuren**   | Rundade stenar i rader, en gul sten högst                                                      | `#888884`, `#666662`, `#A3A39E`, `#B8B8B3`                |
+| **Planen**      | Grön oval med vita linjer, vitt mål, vit boll med kolsvart lapp                                | `#7FA582`, `#5C8260`, `#FFFFFF`, `#333333`                |
+| **Mark och moln** | Marken är en platt oval i Mossa. Molnen är rundade band                                     | Mark `#D5E0D6`, moln `#E9ECEE`                            |
+| **Glimten**     | **En** gul detalj per bild: stjärna, flagga, sten eller pennans ände                           | `#FECB00`                                                 |
+
+| Format         | Mått                       | Uppbyggnad                                                                                         |
+| -------------- | -------------------------- | -------------------------------------------------------------------------------------------------- |
+| **Sidhuvud**   | 2400 × 600 px (4:1)         | Ljus bakgrund. Motivet i mitten, människor, granar och stugor vid kanterna. Ljusa cirklar i avsnittets färg bakom, 9–13 % opacitet |
+| **Kortomslag** | 1600 × 900 px (16:9)        | Avsnittets färg som yta. Gnejsgrå panel med rundade hörn (radie 44 px) och mjuk skugga. Motivet i panelen |
+
+**Varje scen visar flera åldrar och hudtoner.** Barn, vuxna och äldre, flickor och pojkar. Ingen får en stereotyp roll.
+
+{% hint style="danger" %}
+**Aldrig i en illustration:** text eller siffror (texten står på sidan bredvid), fler än en gul glimt, konturer, toningar eller skuggeffekter utöver markskuggan, foto på samma yta och emblemet som figur. Lejonet får synas som det är, till exempel på en tavla, men aldrig förändras eller få kropp.
+{% endhint %}
 
 ## Materialdetaljer
 

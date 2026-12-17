@@ -1,7 +1,6 @@
 ---
 description: >-
-  Vad vi kallar oss själva och andra. Bindande för att skapa tydlighet för
-  mottagaren och konsekvent bevara de olika varumärkena.
+  Bindande regler för vad vi kallar oss själva, förbundet och föreningarna, så att mottagaren alltid vet vem som är avsändare.
 layout:
   width: default
   title:

@@ -1,8 +1,6 @@
 ---
 description: >-
-  Distriktet har flera olika kanaler för kommunikation, men varje kanal har sin
-  egna dialekt, från hemsidan till Min Fotboll. Det betyder att allt innehåll
-  publiceras inte på alla kanaler.
+  Samma röst i alla kanaler, olika form i varje. Hemsidan är navet. Regler för nyhetsbrev, Facebook, Instagram, X, YouTube, LinkedIn och Min Fotboll.
 ---
 
 # Kanalerna

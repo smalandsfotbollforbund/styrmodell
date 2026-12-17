@@ -8,7 +8,7 @@ description: >-
 
 **Vi pratar som en bra ledare vid sidlinjen: kort, varmt och rakt.** Vi pratar om kaffetermosar och kritlinjer, aldrig om abstraktioner som svävar ovanför marken. Det ordnar sig inte av sig självt i Småland. Någon ordnar det. Så låter också vår röst: som den personen.
 
-<figure><img src="../.gitbook/assets/stenmurslinje.svg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/stenmurslinje.svg" alt="Avdelare: en rad stenar ur stenmuren"><figcaption></figcaption></figure>
 
 ## Fem kärnord, vart och ett med sin motpol
 

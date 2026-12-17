@@ -2,8 +2,14 @@
 description: >-
   Så används identiteten i presentationer, sociala medier, dokument, webb, affischer, evenemang, tabeller, dräkt och profilprodukter. Alla format och mått.
 icon: pen-ruler
+cover: ../.gitbook/assets/kapitel-tillampningar.svg
+coverY: 0
 layout:
-  width: default
+  width: wide
+  cover:
+    visible: true
+    size: full
+    mask: none
   title:
     visible: true
   description:
@@ -11,7 +17,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: true
+    visible: false
   pagination:
     visible: true
   metadata:

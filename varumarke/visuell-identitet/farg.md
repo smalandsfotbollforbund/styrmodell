@@ -90,6 +90,7 @@ Bygg alltid med rollerna, inte med hexkoderna. Då byter ytan tema av sig själv
 * Inga toningar, inga pastellvarianter. Lejonet på röd yta är den enda transparensen (10 %). Undantag: toner av Smålandsröd och Skogsgrön i [diagram](../tillampningar/tabeller-och-diagram.md).
 * Kontrast minst 4,5:1 för text och 3:1 för ramar och ikoner.
 * Varningsröd används bara för fel, Sverige-blå bara i förbundsgemensamt, Mossa bara i illustration.
+* Illustrationerna har egna toner för hud, hår, gran och plan. De används bara i illustrationer och står i [Grafiska element](grafiska-element.md#illustrationer).
 * Konvertera aldrig HEX till CMYK i layoutprogrammet. Använd värdena ovan.
 {% endhint %}
 

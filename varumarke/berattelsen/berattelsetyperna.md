@@ -1,5 +1,6 @@
 ---
-description: Sex återkommande typer och berättarreglerna.
+description: >-
+  Sex berättelsetyper (trotjänaren, pionjären, resan ut, laget, platsen, ögonblicket), hur en berättelse byggs och berättarreglerna.
 ---
 
 # Berättelsetyperna

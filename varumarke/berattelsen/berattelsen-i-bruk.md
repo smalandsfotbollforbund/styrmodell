@@ -1,5 +1,6 @@
 ---
-description: 'Färdiga texter: bio, om oss och kanalpresentation.'
+description: >-
+  Tre färdiga texter i rösten: kort presentation (bio), om oss i ett längre stycke och kort kanalpresentation.
 ---
 
 # Berättelsen i bruk

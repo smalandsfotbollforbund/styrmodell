@@ -7,11 +7,11 @@ icon: head-side-speak
 cover: ../.gitbook/assets/kapitel-rost.svg
 coverY: 0
 layout:
-  width: default
+  width: wide
   cover:
     visible: true
     size: full
-    mask: radial
+    mask: none
   title:
     visible: true
   description:
@@ -19,7 +19,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: true
+    visible: false
   pagination:
     visible: true
   metadata:
@@ -38,4 +38,4 @@ layout:
 
 **Vi pratar som en bra ledare vid sidlinjen: kort, varmt och rakt.** Smålands Fotbollförbund låter som den personen som alltid kommer lite tidigare och aldrig gör sig märkvärdig.
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Så låter vi</strong></td><td>De fem kärnorden med motpoler, ordningen i ett besked, tonlägen och rytm.</td><td><a href="sa-later-vi.md">sa-later-vi.md</a></td></tr><tr><td><strong>Ordbruk</strong></td><td>Ordlistan, format för tid, datum och siffror, gränssnittstext och standardtexter.</td><td><a href="ordbruk.md">ordbruk.md</a></td></tr><tr><td><strong>Kanalerna</strong></td><td>Webb, sociala medier, nyhetsbrev och Min Fotboll. Varje kanal med sitt format.</td><td><a href="kanalerna.md">kanalerna.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Så låter vi</strong></td><td>De fem kärnorden med motpoler, ordningen i ett besked, tonlägen och rytm.</td><td><a href="../.gitbook/assets/kort-sa-later-vi.svg">kort-sa-later-vi.svg</a></td><td><a href="sa-later-vi.md">sa-later-vi.md</a></td></tr><tr><td><strong>Ordbruk</strong></td><td>Ordlistan, format för tid, datum och siffror, gränssnittstext och standardtexter.</td><td><a href="../.gitbook/assets/kort-ordbruk.svg">kort-ordbruk.svg</a></td><td><a href="ordbruk.md">ordbruk.md</a></td></tr><tr><td><strong>Kanalerna</strong></td><td>Webb, sociala medier, nyhetsbrev och Min Fotboll. Varje kanal med sitt format.</td><td><a href="../.gitbook/assets/kort-kanalerna.svg">kort-kanalerna.svg</a></td><td><a href="kanalerna.md">kanalerna.md</a></td></tr></tbody></table>

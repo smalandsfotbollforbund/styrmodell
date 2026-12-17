@@ -12,7 +12,7 @@ Varje visuellt val härleds ur Småland först, fotbollen sedan. Färgerna komme
 
 Sparsamheten är inte en ton utan en designprincip: färre varianter, färre färger per yta, inget som inte har en uppgift. Karaktären uppstår genom komposition och rytm, aldrig genom effekter eller nya typsnitt. **En glimt per yta, aldrig två.**
 
-<figure><img src="../.gitbook/assets/stenmurslinje.svg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/stenmurslinje.svg" alt="Avdelare: en rad stenar ur stenmuren"><figcaption></figcaption></figure>
 
 {% hint style="info" icon="flask-vial" %}
 **Bondetestet före varje produktion**

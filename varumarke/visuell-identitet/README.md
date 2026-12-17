@@ -6,11 +6,11 @@ icon: image-landscape
 cover: ../.gitbook/assets/kapitel-visuell-identitet.svg
 coverY: 0
 layout:
-  width: default
+  width: wide
   cover:
     visible: true
     size: full
-    mask: radial
+    mask: none
   title:
     visible: true
   description:
@@ -18,7 +18,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: true
+    visible: false
   pagination:
     visible: true
   metadata:

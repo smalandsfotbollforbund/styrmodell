@@ -1,5 +1,6 @@
 ---
-description: Mottagaren varierar med innehållet, men vid vägval finns en prioritering.
+description: >-
+  Är mottagaren inte given skriver vi för tränaren med tidsbrist. Sedan föreningsledaren, spelaren, domaren och supportrarna.
 layout:
   width: default
   title:
