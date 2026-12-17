@@ -2,7 +2,7 @@
 description: >-
   Vanliga misstag med rättelsen och länken till regeln, och den enda
   checklistan före publicering: Bondetestet först.
-icon: '8'
+icon: list-check
 layout:
   width: default
   title:
