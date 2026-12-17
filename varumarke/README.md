@@ -5,7 +5,7 @@ description: >-
 cover: .gitbook/assets/sidhuvud.svg
 coverY: 0
 layout:
-  width: default
+  width: wide
   cover:
     visible: true
     size: full
@@ -82,6 +82,7 @@ Distriktschefen äger manualen och beslutar om avvikelser. Frågor, märkesfiler
 
 | Datum            | Ändring                                                                                                   |
 | ---------------- | --------------------------------------------------------------------------------------------------------- |
+| 17 december 2026 | Nya sidhuvuden och kort i styrmodellens figurspråk, regler för illustrationer, sidhuvuden utan toning och tydligare sidbeskrivningar. |
 | 16 december 2026 | Visionen enligt strategin. En regel på ett ställe: Märket och Tillämpningar delade i undersidor, Snabbreferens som index med begrepp, Rätt & fel som misstag och checklista, Berättelsen samlad på tre sidor. Lugnare startsida. |
 | 16 december 2026 | Vision och tagline i hierarki. Märkets storlek 12 %, evenemangsformat, taglinen låst med emblemet, verksamhetsmärken och tre lägen för samprofilering. Diagrampalett. Bildchecklista för alla. Omslagsnivåer, miljö och evenemang. Kapitelomslag. |
 | 16 december 2026 | Manualen anpassad till designsystemet: röstens fem kärnord, idé och tagline, färgkort med koder.          |

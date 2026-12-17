@@ -1,5 +1,6 @@
 ---
-description: Mottagaren varierar med innehållet, men vid vägval finns en prioritering.
+description: >-
+  Är mottagaren inte given skriver vi för tränaren med tidsbrist. Sedan föreningsledaren, spelaren, domaren och supportrarna.
 layout:
   width: default
   title:
@@ -58,8 +59,7 @@ Familjerna vid sidlinjen, publiken, partners, kommuner, beslutsfattare. Glöms a
 {% endstep %}
 {% endstepper %}
 
-![Mottagartrappan: prioritering från tränaren med tidsbrist till supportrar och intressenter](../.gitbook/assets/mottagartrappa.svg)
-
+<figure><img src="../.gitbook/assets/mottagartrappa.svg" alt="Mottagartrappan: prioritering från tränaren med tidsbrist till supportrar och intressenter"><figcaption><p>1. Tränaren – primär mottagare, ont om tid, mobilen i handen, träning 18.00. 2. Föreningsledaren – de som håller i nyckelknippan, föreningen först. 3. Spelaren – från första skorna till sista matchen. 4. Domaren – matchens tredje lag. 5. Supportrar och intressenter – glöms aldrig, styr inte tonvalet. Skriv för tränaren när mottagaren inte är given.</p></figcaption></figure>
 ## Alla ingår
 
 **Smålandsfotbollen rymmer allt: knattens första träning och seriefinalen, korplaget och proffsdrömmen, veteranen och talangen på väg ut i världen.**&#x20;

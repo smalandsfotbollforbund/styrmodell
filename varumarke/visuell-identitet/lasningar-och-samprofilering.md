@@ -11,8 +11,7 @@ description: >-
 
 **Taglinen står låst med emblemet, i Stag Sans Semibold, aldrig i versaler.** Den hör hemma där ytan avslutas: vepa, sista bilden, sidfot och profilprodukter.
 
-![Taglinen låst med emblemet: stående och liggande, i Kolsvart på vitt och Linnevit på rött](../.gitbook/assets/ds-tagline-lasning.svg)
-
+<figure><img src="../.gitbook/assets/ds-tagline-lasning.svg" alt="Taglinen låst med emblemet: stående och liggande, i Kolsvart på vitt och Linnevit på rött"><figcaption><p>Taglinen är ”Hela Småland, hela livet.” Stående: taglinen centrerad under emblemet. Liggande: taglinen till vänster, avståndet lika med friytan. På röd yta: taglinen i Linnevit. Alltid Stag Sans Semibold, aldrig i versaler.</p></figcaption></figure>
 | Regel         | Värde                                                                                 |
 | ------------- | ------------------------------------------------------------------------------------- |
 | Stående       | Taglinen centrerad under emblemet. Avstånd: halva friytan. Bredd: högst emblemets bredd × 1,6. |
@@ -26,8 +25,7 @@ description: >-
 
 **Verksamheter får inga egna logotyper. De får emblemet, en hårlinje och sitt namn.** Det håller ihop distriktet och gör att ingen behöver beställa ett nytt märke.
 
-![Verksamhetsmärken: emblemet, en hårlinje och namnet i Stag Sans Semibold, till exempel Domare, Utbildning, Futsal och Beach soccer](../.gitbook/assets/ds-verksamhetsmarken.svg)
-
+<figure><img src="../.gitbook/assets/ds-verksamhetsmarken.svg" alt="Verksamhetsmärken: emblemet, en hårlinje och namnet i Stag Sans Semibold, till exempel Domare, Utbildning, Futsal och Beach soccer"><figcaption><p>Exempel: Domare, Utbildning, Futsal och Beach soccer. Emblemet, en hårlinje i Stenmursgrå och verksamhetens namn i Stag Sans Semibold. Inga egna symboler, färger eller typsnitt.</p></figcaption></figure>
 | Del         | Regel                                                                                    |
 | ----------- | ---------------------------------------------------------------------------------------- |
 | Emblemet    | Primärversionen, i full storlek för sammanhanget.                                        |
@@ -42,8 +40,7 @@ Kampanjer och projekt får en egen rubrik, ett eget foto och en egen glimt. De f
 
 **I vårt material är distriktet avsändare och partnern gäst. I partnerns material är det tvärtom.** Samprofilering sker bara vid formellt samarbete och alltid med full friyta.
 
-![Samprofilering i tre lägen: partnerzon i vårt material, delad avsändare med hårlinje och vit partnerplatta i partnerns material](../.gitbook/assets/ds-partner.svg)
-
+<figure><img src="../.gitbook/assets/ds-partner.svg" alt="Samprofilering i tre lägen: partnerzon i vårt material, delad avsändare med hårlinje och vit partnerplatta i partnerns material"><figcaption><p>1. Vårt material: partnerzon i nederkanten med raden ”I samarbete med”, partnern aldrig större än emblemet (exempel: Seriestart). 2. Delad avsändare: lika visuell vikt, en hårlinje mellan, full friyta. 3. Partnerns material: vit platta med emblemet och raden ”Officiell partner till Smålands Fotbollförbund” (exempel: Partnerns kampanj).</p></figcaption></figure>
 | Läge                     | Så gör vi                                                                                                   |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------- |
 | **1. Vårt material**     | Partnern i en partnerzon i nederkanten, under en hårlinje i Kritlinje, med raden "I samarbete med". Partnerns märke är aldrig större än emblemet. |
@@ -51,4 +48,4 @@ Kampanjer och projekt får en egen rubrik, ett eget foto och en egen glimt. De f
 | **3. Partnerns material** | Emblemet på en vit platta med raden "Officiell partner till Smålands Fotbollförbund" i Stag Sans. Plattan placeras där partnern vill, men emblemet ändras aldrig. |
 | **Flera partner**        | Lika höjd för alla, i bokstavsordning eller i avtalets ordning, på en rad. Aldrig ett partnermärke större än ett annat utan avtal. |
 
-![Samprofilering: emblemet med friyta bredvid partnerns logotyp, åtskilda av en linje](../.gitbook/assets/samprofilering.svg)
+<figure><img src="../.gitbook/assets/samprofilering.svg" alt="Samprofilering: emblemet med friyta bredvid partnerns logotyp, åtskilda av en linje"><figcaption><p>Emblemet till vänster, en linje och partnerns logotyp till höger, med full friyta runt båda.</p></figcaption></figure>

@@ -8,12 +8,11 @@ description: >-
 
 **Vi pratar som en bra ledare vid sidlinjen: kort, varmt och rakt.** Vi pratar om kaffetermosar och kritlinjer, aldrig om abstraktioner som svävar ovanför marken. Det ordnar sig inte av sig självt i Småland. Någon ordnar det. Så låter också vår röst: som den personen.
 
-<figure><img src="../.gitbook/assets/stenmurslinje.svg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/stenmurslinje.svg" alt="Avdelare: en rad stenar ur stenmuren"><figcaption></figcaption></figure>
 
 ## Fem kärnord, vart och ett med sin motpol
 
-![Röstens fem kärnord och var de slår över](../.gitbook/assets/ds-rostens-karnord.svg)
-
+<figure><img src="../.gitbook/assets/ds-rostens-karnord.svg" alt="Röstens fem kärnord och var de slår över"><figcaption><p>Så låter vi, och vad varje kärnord slår över i om det överdrivs. Jordnära: enkla ord som alla förstår – slår över i slappt och lokalklyschigt. Trygg och tydlig: raka besked, alltid med omtanke – kyligt och kategoriskt. Charmig och folklig: glimten i ögat, aldrig byråkrat – pratigt och skämtsamt. Framåtriktad: vi pratar om vad som går att göra – lovar mer än vi kan hålla. Samarbetsinriktad: vi säger vi – otydligt om vem som gör vad.</p></figcaption></figure>
 Varje kärnord har en motpol: det som händer när ordet dras för långt. När en text glider mot motpolen skrivs den om.
 
 | Kärnord                 | Betyder                            | Slår över i                     | Så låter det                                                                    |

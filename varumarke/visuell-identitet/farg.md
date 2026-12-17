@@ -7,16 +7,14 @@ description: >-
 
 **Mycket vitt, få färger.** Vitt är botten. Torparbeige värmer. Smålandsröd är handlingen och ett ord i rubriken. Skogsgrön berättar. Matchgul är glimten, och glimten är aldrig mer än en per yta.
 
-![Paletten med andelar](../.gitbook/assets/ds-palett.svg)
-
+<figure><img src="../.gitbook/assets/ds-palett.svg" alt="Paletten med andelar"><figcaption><p>Linnevit #FFFFFF, 60 %, botten. Torparbeige #E2DBD0, 15 %, den varma ytan. Smålandsröd #A91C1C, 15 %, handling och ett ord i rubriken. Kolsvart #333333, 7 %, text. Skogsgrön #2F5731, sparsamt, berättelse och historia. Matchgul #FECB00, högst 3 %, glimten.</p></figcaption></figure>
 ## Huvudpaletten
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4><strong>Linnevit</strong></h4></td><td><sup><strong>60 %. Botten.</strong> Luft och enkelhet.</sup></td><td><code>#FFFFFF</code></td><td><code>R255 G255 B255</code></td><td><code>C0 M0 Y0 K0</code></td><td><a href="../.gitbook/assets/farg-linnevit.svg">farg-linnevit.svg</a></td></tr><tr><td><h4><strong>Torparbeige</strong></h4></td><td><sup><strong>15 %. Den varma ytan.</strong> Lyfta block, citat, etiketter.</sup></td><td><code>#E2DBD0</code></td><td><code>R226 G219 B208</code></td><td><code>C0 M3 Y8 K11</code></td><td><a href="../.gitbook/assets/farg-torparbeige.svg">farg-torparbeige.svg</a></td></tr><tr><td><h4><strong>Smålandsröd</strong></h4></td><td><sup><strong>15 %. Handling.</strong> Knappar, ett ord i rubriken, omslag med lejonet.</sup></td><td><code>#A91C1C</code></td><td><code>R169 G28 B28</code></td><td><code>C22 M100 Y100 K16 · PMS 187 C/U</code></td><td><a href="../.gitbook/assets/farg-smalandsrod.svg">farg-smalandsrod.svg</a></td></tr><tr><td><h4><strong>Kolsvart</strong></h4></td><td><sup><strong>7 %. Text.</strong> Allt man läser.</sup></td><td><code>#333333</code></td><td><code>R51 G51 B51</code></td><td><code>C0 M0 Y0 K85 · PMS Black 7</code></td><td><a href="../.gitbook/assets/farg-kolsvart.svg">farg-kolsvart.svg</a></td></tr><tr><td><h4><strong>Skogsgrön</strong></h4></td><td><sup><strong>Sparsamt. Berättelse och historia.</strong> Ytor för det som har växt länge.</sup></td><td><code>#2F5731</code></td><td><code>R47 G87 B49</code></td><td><code>C79 M42 Y82 K42 · PMS 5535</code></td><td><a href="../.gitbook/assets/farg-skogsgron.svg">farg-skogsgron.svg</a></td></tr><tr><td><h4><strong>Matchgul</strong></h4></td><td><sup><strong>Högst 3 %. Glimten.</strong> Ett ord på rött eller grönt, en sten i muren, en etikett.</sup></td><td><code>#FECB00</code></td><td><code>R254 G203 B0</code></td><td><code>C0 M14 Y100 K0 · PMS 116 C</code></td><td><a href="../.gitbook/assets/farg-matchgul.svg">farg-matchgul.svg</a></td></tr></tbody></table>
 
 ## Andelarna
 
-![Andelarna i en vanlig yta](../.gitbook/assets/ds-fargproportioner.svg)
-
+<figure><img src="../.gitbook/assets/ds-fargproportioner.svg" alt="Andelarna i en vanlig yta"><figcaption><p>Linnevit 60 %, Torparbeige 15 %, Smålandsröd 15 %, Kolsvart 7 %. Kolsvart 7 % är text. Matchgul högst 3 % är glimten. Skogsgrön används sparsamt, för berättelse och historia. Affisch och kampanj får gå längre i rött. Vardagen gör det inte.</p></figcaption></figure>
 **60 % Linnevit · 15 % Torparbeige · 15 % Smålandsröd · 7 % Kolsvart · Skogsgrön sparsamt · Matchgul högst 3 %.**
 
 Andelarna gäller över ett helt material, inte varje enskild yta. Ett omslag kan vara helt rött med lejonet. Då är resten av materialet vitt.
@@ -25,8 +23,7 @@ Andelarna gäller över ett helt material, inte varje enskild yta. Ett omslag ka
 
 Stödfärgerna har bara en uppgift var. De används aldrig som huvudfärg.
 
-![Stödfärgerna och deras uppgift](../.gitbook/assets/ds-stodfarger.svg)
-
+<figure><img src="../.gitbook/assets/ds-stodfarger.svg" alt="Stödfärgerna och deras uppgift"><figcaption><p>Gnejsgrå #E9ECEE: linjer och stenar. Stenmursgrå #888884: ramar och ikoner. Stenmursgrå djup #666662: dämpad text. Kritlinje #F2F2F2: hårlinjer. Mossa #D5E0D6: bara illustration. Varningsröd #8C1428: bara fel. Sverige-blå #005293: bara förbundet.</p></figcaption></figure>
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h4><strong>Gnejsgrå</strong></h4></td><td><code>#E9ECEE · R233 G236 B238</code></td><td><code>C6 M3 Y3 K0 · Cool Gray 1</code></td><td>Linjer, stenar i muren, platshållare för bild.</td><td><a href="../.gitbook/assets/farg-gnejsgra.svg">farg-gnejsgra.svg</a></td></tr><tr><td><h4><strong>Stenmursgrå</strong></h4></td><td><code>#888884 · R136 G136 B132</code></td><td><code>C0 M0 Y5 K55 · Cool Gray 8</code></td><td>Linjer och stenar. Inte för brödtext (3,6:1).</td><td><a href="../.gitbook/assets/farg-stenmursgra.svg">farg-stenmursgra.svg</a></td></tr><tr><td><h4><strong>Stenmursgrå djup</strong></h4></td><td><code>#666662 · R102 G102 B98</code></td><td><code>Endast skärm</code></td><td>Dämpad text: bildtexter, metadata (5,8:1 på vitt).</td><td><a href="../.gitbook/assets/farg-stenmursgra-djup.svg">farg-stenmursgra-djup.svg</a></td></tr><tr><td><h4><strong>Kritlinje</strong></h4></td><td><code>#F2F2F2 · R242 G242 B242</code></td><td><code>C0 M0 Y0 K5</code></td><td>Hårlinjer och diskreta ytor.</td><td><a href="../.gitbook/assets/farg-kritlinje.svg">farg-kritlinje.svg</a></td></tr><tr><td><h4><strong>Mossa</strong></h4></td><td><code>#D5E0D6 · R213 G224 B214</code></td><td><code>Endast skärm</code></td><td>Bara i illustration och i stenmuren.</td><td><a href="../.gitbook/assets/farg-mossa.svg">farg-mossa.svg</a></td></tr><tr><td><h4><strong>Varningsröd</strong></h4></td><td><code>#8C1428 · R140 G20 B40</code></td><td><code>C25 M100 Y65 K25 · PMS 202</code></td><td>Bara för fel i gränssnitt.</td><td><a href="../.gitbook/assets/farg-varningsrod.svg">farg-varningsrod.svg</a></td></tr><tr><td><h4><strong>Smålandsröd djup</strong></h4></td><td><code>#7A1414 · R122 G20 B20</code></td><td><code>Endast skärm</code></td><td>Hovring på röda knappar.</td><td><a href="../.gitbook/assets/farg-smalandsrod-djup.svg">farg-smalandsrod-djup.svg</a></td></tr><tr><td><h4><strong>Skogsgrön djup</strong></h4></td><td><code>#1F3A22 · R31 G58 B34</code></td><td><code>Endast skärm</code></td><td>Bakgrund i Kvällsmatch.</td><td><a href="../.gitbook/assets/farg-skogsgron-djup.svg">farg-skogsgron-djup.svg</a></td></tr></tbody></table>
 
 ## Kopplingsfärg
@@ -39,8 +36,7 @@ Vid samprofilering med förbundet är Matchgul bryggan: rött är distriktet, bl
 
 Samma roller, två lägen. **Dagsljus** är standard. **Kvällsmatch** är mörkt läge på skärm och för ytor som ska kännas som strålkastarljus.
 
-![Dagsljus och Kvällsmatch sida vid sida](../.gitbook/assets/ds-teman.svg)
-
+<figure><img src="../.gitbook/assets/ds-teman.svg" alt="Dagsljus och Kvällsmatch sida vid sida"><figcaption><p>Samma kort i båda temana: Dagsljus (standard) och Kvällsmatch (mörkt läge på skärm). Kortet ligger ovanpå sidan i rollerna bg-raised och text-default. Exempel: etiketten ”Anmälan är öppen”, texten ”Höstens tränarutbildningar: tre orter, sex datum. Sista anmälan 5 oktober.”, knappen ”Anmäl laget” och ”Läs villkoren”.</p></figcaption></figure>
 | Roll                      | Dagsljus                   | Kvällsmatch                 | Används till                              |
 | ------------------------- | -------------------------- | --------------------------- | ----------------------------------------- |
 | `color-bg-default`        | Linnevit `#FFFFFF`         | Skogsgrön djup `#1F3A22`    | Sidans botten                             |
@@ -90,6 +86,7 @@ Bygg alltid med rollerna, inte med hexkoderna. Då byter ytan tema av sig själv
 * Inga toningar, inga pastellvarianter. Lejonet på röd yta är den enda transparensen (10 %). Undantag: toner av Smålandsröd och Skogsgrön i [diagram](../tillampningar/tabeller-och-diagram.md).
 * Kontrast minst 4,5:1 för text och 3:1 för ramar och ikoner.
 * Varningsröd används bara för fel, Sverige-blå bara i förbundsgemensamt, Mossa bara i illustration.
+* Illustrationerna har egna toner för hud, hår, gran och plan. De används bara i illustrationer och står i [Grafiska element](grafiska-element.md#illustrationer).
 * Konvertera aldrig HEX till CMYK i layoutprogrammet. Använd värdena ovan.
 {% endhint %}
 

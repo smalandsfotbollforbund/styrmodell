@@ -1,5 +1,6 @@
 ---
-description: Vad är Smålands Fotbollförbund och vad definierar oss?
+description: >-
+  Kärnfakta om Smålands Fotbollförbund (stiftat 1911, säte i Jönköping), idén, visionen och taglinen och hur de används, samt den strategiska grunden.
 layout:
   width: default
   title:
@@ -26,7 +27,7 @@ layout:
 
 **Smålands Fotbollförbund, stiftat den 19 mars 1911 med säte i Jönköping, är fotbollens småländska samlingskraft i Kronoberg, Kalmar och Jönköping. Distriktet är en politiskt och religiöst oberoende ideell organisation som, i rollen som Svenska Fotbollförbundets regionala organ, främjar, utvecklar och administrerar fotbollens alla former: fotboll, futsal och beach soccer. Vi motverkar varje form av manipulation av tävlingar, tar avstånd från rasism och all annan diskriminering och arbetar aktivt för en dopingfri fotboll.** <sup>1</sup>
 
-<figure><img src="../.gitbook/assets/stenmurslinje.svg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/stenmurslinje.svg" alt="Avdelare: en rad stenar ur stenmuren"><figcaption></figcaption></figure>
 
 Men distriktet definieras inte av sin organisationsform. Det definieras av vilka vi kommer ifrån. Smålänningen har byggt det här landskapet med händerna: stenmurarna genom skogen, gärdsgårdarna runt åkrarna, torpen i gläntorna. Inget av det byggdes för att synas. Det byggdes för att hålla. Så byggdes också föreningsrörelsen, av människor som kom lite tidigare, stannade lite längre och aldrig gjorde sig märkvärdiga. Fotbollen i Småland är en fortsättning på samma hantverk. Kritlinjen dras med samma hand som en gång la sten.
 

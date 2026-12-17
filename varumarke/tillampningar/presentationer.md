@@ -5,8 +5,7 @@ description: >-
 
 # Presentationer
 
-![Fyra bildtyper: omslag, budskap, siffror och foto med budskap](../.gitbook/assets/ds-presentation.svg)
-
+<figure><img src="../.gitbook/assets/ds-presentation.svg" alt="Fyra bildtyper: omslag, budskap, siffror och foto med budskap"><figcaption><p>Omslag: rött, lejonet stort, till exempel ”Årsmöte 2027 – Hela Småland, hela livet”. Budskap: ett, högst två meningar, till exempel ”Föreningsstöd – Mer tid på planen, mindre i pärmen. Vi tar över domartillsättningen i division 6–8 från 1 mars.” Siffror: högst tre, alltid med årtal, till exempel ”Året i siffror: 312 föreningar (2026), 1911 bildat i Nässjö, 3 län”. Foto med budskap: foto vänster, budskap höger, till exempel ”Berättelsen – Hon kritar planen sedan 1998”.</p></figcaption></figure>
 **Fyra bildtyper räcker till nästan allt.**
 
 | Bildtyp             | Så ser den ut                                                                  |

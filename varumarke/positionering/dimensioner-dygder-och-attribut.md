@@ -1,5 +1,6 @@
 ---
-description: De tre dimensionerna, de fyra dygderna och de fem attributen.
+description: >-
+  Tre dimensioner (rötter, ryggrad, riktning), fyra dygder (envishet, sparsamhet, jordnära, stolthet) och fem attribut: rotad, envis, tillsammans, äkta, framåt.
 layout:
   width: default
   title:

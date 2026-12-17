@@ -47,6 +47,7 @@ layout:
 | låsa taglinen, göra verksamhetsmärke eller samprofilera | [Låsningar och samprofilering](visuell-identitet/lasningar-och-samprofilering.md) |
 | använda stenmuren, glimten eller kilytan    | [Grafiska element](visuell-identitet/grafiska-element.md)                                     |
 | välja eller beställa bild                   | [Bildspråk](visuell-identitet/bildsprak.md)                                                   |
+| rita en illustration eller ett sidhuvud     | [Grafiska element](visuell-identitet/grafiska-element.md#illustrationer) |
 | göra en presentation                        | [Presentationer](tillampningar/presentationer.md)                                             |
 | göra en bild till sociala medier            | [Sociala medier](tillampningar/sociala-medier.md)                                             |
 | göra ett dokument eller ett omslag          | [Dokument och omslag](tillampningar/dokument-och-omslag.md)                                   |
@@ -71,6 +72,7 @@ layout:
 | **Genomlinjen**      | Meningen som varje berättelse landar i: det som byggs för hand i Småland håller i generationer. | [Berättelsen](berattelsen/README.md)                          |
 | **Glimten**          | Den enda accenten på en yta: ett rött ord, en gul sten eller en mening med ett leende.          | [Grafiska element](visuell-identitet/grafiska-element.md)     |
 | **Idén**             | Byggd för att hålla. Varför vi gör som vi gör.                                                  | [Idé, vision och tagline](positionering/vilka-vi-ar-och-den-strategiska-grunden.md) |
+| **Illustrationen**   | Platta figurer i varumärkets färger: människor, granar, stugor, stenmur. En gul glimt per bild. | [Grafiska element](visuell-identitet/grafiska-element.md#illustrationer) |
 | **Kilytan**          | Den röda plattan med snedskuret snitt över ett riktigt foto.                                    | [Grafiska element](visuell-identitet/grafiska-element.md)     |
 | **Kvällsmatch**      | Det mörka temat, för skärm och strålkastarytor.                                                 | [Färg](visuell-identitet/farg.md)                             |
 | **Landmärket**       | Granskog och kyrkspira som illustration, ett per yta.                                           | [Grafiska element](visuell-identitet/grafiska-element.md)     |

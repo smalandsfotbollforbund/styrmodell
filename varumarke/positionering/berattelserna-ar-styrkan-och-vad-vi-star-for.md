@@ -1,7 +1,6 @@
 ---
 description: >-
-  Varför människan alltid går före sakfrågan och exempel på vad vi står för och
-  vill sända förbundskap, men också vad vi är emot och inte står för.
+  Människorna är vår största tillgång. Vad vi alltid gör och står för, och vad vi aldrig gör och är emot.
 layout:
   width: default
   title:

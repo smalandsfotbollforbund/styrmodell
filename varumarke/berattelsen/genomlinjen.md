@@ -9,16 +9,14 @@ description: >-
 
 Genomlinjen förklarar allt: varför föreningen alltid går först (den är bygget), varför berättelserna alltid handlar om människor (de är händerna), varför vi är enkla i språket och sparsamma i formen (inget som inte har en uppgift), och varför eliten och knatten hör ihop (samma mur, olika stenar).
 
-![Genomlinjen: stenmuren som metafor för generationers hantverk](../.gitbook/assets/genomlinjen-mur.svg)
-
+<figure><img src="../.gitbook/assets/genomlinjen-mur.svg" alt="Genomlinjen: stenmuren som metafor för generationers hantverk"><figcaption><p>Det som byggs för hand i Småland håller i generationer. Och fotbollen är inget undantag. Samma mur, olika stenar.</p></figcaption></figure>
 ## Ursprunget
 
 **Smålands Fotbollförbund bildades den 19 mars 1911 i Nässjö. För hand, av många, för att hålla.**
 
 Fotbollen kom till Småland runt sekelskiftet, troligen först i Kalmar, Jönköping och Huskvarna, och redan 1902 spelades en match om det svenska mästerskapet i Jönköping. Den 19 mars 1911 samlades fotbollen i Nässjö och Smålands Fotbollförbund bildades, efter att sporten sedan 1907 levt under Smålands Idrottsförbund. Sätet flyttade från Jönköping till Kalmar och vidare till Huskvarna innan det landade vid södra Vättern, där kansliet funnits sedan dess.
 
-![Tidslinje 1911 – distriktets historia från Nässjö till idag](../.gitbook/assets/tidslinje-1911.svg)
-
+<figure><img src="../.gitbook/assets/tidslinje-1911.svg" alt="Tidslinje 1911 – distriktets historia från Nässjö till idag"><figcaption><p>1902 SM-match i Jönköping. 1911 distriktet bildat i Nässjö. 1932 tränarutbildning startar. 1963 Guldbollen, Harry Bild. 1968 Östers allsvenska guld. 1982 första kvinnliga domaren. 1984 första inomhusarenan. 2006 beachsoccer, Vetlanda. Först, i det tysta: ingen av förflyttningarna började med en presskonferens.</p></figcaption></figure>
 ## Tre bevis
 
 **Småland har ofta varit först, i det tysta. Tre bevis bär genomlinjen, och de berättas alltid genom människor.**
