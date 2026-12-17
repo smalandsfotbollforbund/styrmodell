@@ -36,6 +36,7 @@ layout:
 **Mycket vitt, få färger, stora ord och riktiga människor.**
 
 <figure><img src="../.gitbook/assets/ds-palett.svg" alt="Paletten med andelar: Linnevit, Torparbeige, Smålandsröd, Kolsvart, Skogsgrön och Matchgul"><figcaption><p>Linnevit #FFFFFF, 60 %, botten. Torparbeige #E2DBD0, 15 %, den varma ytan. Smålandsröd #A91C1C, 15 %, handling och ett ord i rubriken. Kolsvart #333333, 7 %, text. Skogsgrön #2F5731, sparsamt, berättelse och historia. Matchgul #FECB00, högst 3 %, glimten.</p></figcaption></figure>
+
 ## Vi är, och det syns så här
 
 | Vi är            | Det syns i                                                                |

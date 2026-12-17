@@ -20,6 +20,7 @@ description: >-
 **Diagram använder fem seriefärger i fast ordning. Matchgul markerar ett enda värde.** Samma ordning i alla diagram gör att den som läser årsberättelsen känner igen serierna från sida till sida.
 
 <figure><img src="../.gitbook/assets/ds-diagram.svg" alt="Diagrampalett: fem seriefärger i fast ordning, toner på 75, 50 och 25 procent och Matchgul som markering"><figcaption><p>Ordning för serier: 1. Smålandsröd #A91C1C, 2. Skogsgrön #2F5731, 3. Kolsvart #333333, 4. Stenmursgrå #888884, 5. Torparbeige #E2DBD0. Toner när serierna inte räcker: 100, 75, 50 och 25 %. Matchgul markerar ett enda värde, aldrig en serie (i exemplet stapeln Rekord för åren 2024–2026). Rutnät i Kritlinje, axlar i Kolsvart, etiketter i Stenmursgrå djup. Siffran skrivs ut på stapeln eller i tabellen bredvid.</p></figcaption></figure>
+
 | Ordning | Färg             | HEX       | Används                                    |
 | ------- | ---------------- | --------- | ------------------------------------------ |
 | 1       | Smålandsröd      | `#A91C1C` | Huvudserien, det som berättelsen handlar om |

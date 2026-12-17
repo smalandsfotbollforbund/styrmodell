@@ -8,6 +8,7 @@ description: >-
 **Människan först, sakfrågan sedan.** Sex återkommande typer av berättelser, alla med småländska människor och platser.
 
 <figure><img src="../.gitbook/assets/berattelsetyper.svg" alt="Berättelsetyperna: de sex återkommande berättelseformerna"><figcaption><p>Sex berättelser, alltid en människa först. Trotjänaren: nyckeln som alltid funnits. Pionjären: först, i det tysta. Resan ut: börjar alltid hemma. Laget: större än summan. Platsen: grusplanen vid skogsbrynet. Ögonblicket: före, under och efter.</p></figcaption></figure>
+
 1. **Trotjänaren.** Ledaren som tränat tre generationer, domaren med fyrtio år i benen, materialförvaltaren som alla känner men ingen skrivit om.
 2. **Pionjären.** Den som gör något först, i det tysta. Föreningen som provar nytt, personen som öppnar en dörr.
 3. **Resan ut.** Talangen som lärde sig spelet på en grusplan i Småland och tog det ut i världen. Berättelsen börjar alltid hemma.

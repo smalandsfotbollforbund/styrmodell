@@ -10,6 +10,7 @@ description: >-
 
 {% columns %}
 {% column %}
+
 <figure><img src="../.gitbook/assets/svff-trim.jpg" alt="Prov på SvFF Trim"><figcaption><p>Teckenprov på SvFF Trim: versalerna A–Ö med Å, Ä och Ö, siffrorna 0–9 och skiljetecken.</p></figcaption></figure>
 
 **SvFF Trim**
@@ -18,6 +19,7 @@ Rubriker, omslag, siffror och årtal. Alltid versaler, få ord. Ett ord får fä
 {% endcolumn %}
 
 {% column %}
+
 <figure><img src="../.gitbook/assets/stag-sans.jpg" alt="Prov på Stag Sans"><figcaption><p>Teckenprov på Stag Sans i Semibold med kursiv och i Book: versaler och gemener A–Ö, siffrorna 0–9 och skiljetecken.</p></figcaption></figure>
 
 **Stag Sans**
@@ -29,6 +31,7 @@ Allt man läser. Regular och Semibold. Gemener med stor begynnelsebokstav, aldri
 ## Typrollerna
 
 <figure><img src="../.gitbook/assets/ds-typroller.svg" alt="Typrollerna från omslag till bildtext"><figcaption><p>Omslag: SvFF Trim 5,5 rem (Hela Småland). Rubrik: SvFF Trim 2,25–3,75 rem, högst sex ord (Byggd för att hålla). Siffra: SvFF Trim 3,5 rem (312). Underrubrik: Stag Sans Semibold 1,25 rem (Domare som kommer). Ingress: Stag Sans Regular 1,19 rem (Distriktet finns för föreningarna. Här är vad det betyder för din.). Brödtext: Stag Sans Regular 1 rem, 11 pt i tryck (Vi förklarar allt, så att en ny förälder förstår varje mening.). Citat: Stag Sans kursiv 1,25 rem, den enda kursiven (Skälet först, beskedet sedan.).</p></figcaption></figure>
+
 | Roll              | Typsnitt            | Storlek skärm       | Regel                                                         |
 | ----------------- | ------------------- | ------------------- | ------------------------------------------------------------- |
 | **Omslag**        | SvFF Trim           | 5,5 rem (88 px)     | Ett till fyra ord. Ett ord i färg.                            |

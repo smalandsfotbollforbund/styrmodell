@@ -13,6 +13,7 @@ description: >-
 ## Fem kärnord, vart och ett med sin motpol
 
 <figure><img src="../.gitbook/assets/ds-rostens-karnord.svg" alt="Röstens fem kärnord och var de slår över"><figcaption><p>Så låter vi, och vad varje kärnord slår över i om det överdrivs. Jordnära: enkla ord som alla förstår – slår över i slappt och lokalklyschigt. Trygg och tydlig: raka besked, alltid med omtanke – kyligt och kategoriskt. Charmig och folklig: glimten i ögat, aldrig byråkrat – pratigt och skämtsamt. Framåtriktad: vi pratar om vad som går att göra – lovar mer än vi kan hålla. Samarbetsinriktad: vi säger vi – otydligt om vem som gör vad.</p></figcaption></figure>
+
 Varje kärnord har en motpol: det som händer när ordet dras för långt. När en text glider mot motpolen skrivs den om.
 
 | Kärnord                 | Betyder                            | Slår över i                     | Så låter det                                                                    |
