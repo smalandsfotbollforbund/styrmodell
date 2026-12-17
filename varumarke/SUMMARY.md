@@ -24,8 +24,6 @@
   * [Berättelsetyperna](berattelsen/berattelsetyperna.md)
   * [Berättelsen i bruk](berattelsen/berattelsen-i-bruk.md)
 
-## Använda
-
 * [Tillämpningar](tillampningar/README.md)
   * [Presentationer](tillampningar/presentationer.md)
   * [Sociala medier](tillampningar/sociala-medier.md)

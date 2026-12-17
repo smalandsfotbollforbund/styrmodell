@@ -33,7 +33,7 @@ layout:
 
 # Visuell identitet
 
-**Mycket vitt, få färger, stora ord och riktiga människor.** Den visuella identiteten byggs som smålänningen bygger en stenmur: av det som finns på platsen, för hand, utan dekoration. Och den står i hundra år.
+**Mycket vitt, få färger, stora ord och riktiga människor.**
 
 ![Paletten med andelar: Linnevit, Torparbeige, Smålandsröd, Kolsvart, Skogsgrön och Matchgul](../.gitbook/assets/ds-palett.svg)
 
@@ -50,14 +50,8 @@ layout:
 **En glimt per yta, aldrig två.** Ett rött ord i rubriken, en gul sten i muren eller en mening med ett leende. Resten av ytan är lugn.
 {% endhint %}
 
-| Sida                                                                     | Svarar på                                                                  |
-| ------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
-| [Grundtanke, komposition och produktion](grundtanke-komposition-och-produktion.md) | Rastret, avstampet, mått, tillgänglighet och tryck.               |
-| [Färg](farg.md)                                                          | Paletten, andelarna, stödfärgerna, de två temana och alla koder.           |
-| [Typografi](typografi.md)                                                | SvFF Trim och Stag Sans. Typrollerna och storlekarna.                      |
-| [Märket](market.md)                                                      | Emblemet och lejonet. Vilket märke, storlek, friyta och placering.         |
-| [Låsningar och samprofilering](lasningar-och-samprofilering.md)          | Taglinen med emblemet, verksamhetsmärken och partner.                      |
-| [Grafiska element](grafiska-element.md)                                  | Stenmuren, glimten, kilytan, lejonet som grafik, landmärket, planlinjer.   |
-| [Bildspråk](bildsprak.md)                                                | Vad kameran söker, format och vad vi gör när rätt bild saknas.             |
+## Sidorna
+
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Grundtanke, komposition och produktion</strong></td><td>Avstampet, rastret, mått, tillgänglighet och tryck.</td><td><a href="../.gitbook/assets/kort-grundtanke.svg">kort-grundtanke.svg</a></td><td><a href="grundtanke-komposition-och-produktion.md">grundtanke-komposition-och-produktion.md</a></td></tr><tr><td><strong>Färg</strong></td><td>Paletten, andelarna, stödfärgerna, teman och alla koder.</td><td><a href="../.gitbook/assets/kort-farg.svg">kort-farg.svg</a></td><td><a href="farg.md">farg.md</a></td></tr><tr><td><strong>Typografi</strong></td><td>SvFF Trim och Stag Sans. Typrollerna och storlekarna.</td><td><a href="../.gitbook/assets/kort-typografi.svg">kort-typografi.svg</a></td><td><a href="typografi.md">typografi.md</a></td></tr><tr><td><strong>Märket</strong></td><td>Vilket märke, storlek, friyta och placering.</td><td><a href="../.gitbook/assets/kort-market.svg">kort-market.svg</a></td><td><a href="market.md">market.md</a></td></tr><tr><td><strong>Låsningar och samprofilering</strong></td><td>Taglinen med emblemet, verksamhetsmärken och partner.</td><td><a href="../.gitbook/assets/kort-lasningar.svg">kort-lasningar.svg</a></td><td><a href="lasningar-och-samprofilering.md">lasningar-och-samprofilering.md</a></td></tr><tr><td><strong>Grafiska element</strong></td><td>Stenmuren, glimten, kilytan, lejonet och landmärket.</td><td><a href="../.gitbook/assets/kort-grafiska-element.svg">kort-grafiska-element.svg</a></td><td><a href="grafiska-element.md">grafiska-element.md</a></td></tr><tr><td><strong>Bildspråk</strong></td><td>Vad kameran söker och vad vi gör när rätt bild saknas.</td><td><a href="../.gitbook/assets/kort-bildsprak.svg">kort-bildsprak.svg</a></td><td><a href="bildsprak.md">bildsprak.md</a></td></tr></tbody></table>
 
 Hur allt detta används i presentationer, dokument, webb och tryck står i [Tillämpningar](../tillampningar/README.md).

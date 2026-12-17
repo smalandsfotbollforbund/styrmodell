@@ -37,4 +37,3 @@ description: >-
 * Fler än fem serier: dela diagrammet eller använd toner av en färg för samma kategori, till exempel flickor och pojkar i samma ålder.
 * Rutnät i Kritlinje, axlar i Kolsvart, etiketter i Stenmursgrå djup, siffror i Stag Sans.
 * Skriv värdet på stapeln eller i en tabell bredvid. Färg bär aldrig informationen ensam.
-* Tabeller: rubrikrad i Torparbeige, rader åtskilda av hårlinjer i Kritlinje, siffror högerställda.
