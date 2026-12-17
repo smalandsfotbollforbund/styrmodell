@@ -26,8 +26,7 @@ Sparsamheten är inte en ton utan en designprincip: färre varianter, färre fä
 
 Varje yta börjar med samma fråga. Svaret avgör kompositionen.
 
-![Avstampet: med riktigt foto blir det foto och rubrik eller kilytan, utan foto blir det en rak färgyta](../.gitbook/assets/ds-avstamp.svg)
-
+<figure><img src="../.gitbook/assets/ds-avstamp.svg" alt="Avstampet: med riktigt foto blir det foto och rubrik eller kilytan, utan foto blir det en rak färgyta"><figcaption><p>Finns det ett riktigt foto? Ja: fotot först, rubriken under eller på en röd platta. Kilytan: plattan 52 % bred, snittet 22 % in, fast vinkel; under 640 px blir snittet ett rakt band. Eller Hero: fotot helt, rubriken i kortet under. Nej: rak färgyta med rubrik i SvFF Trim (exempel: Hela Småland, hela livet), Smålandsröd med lejonet stort och svagt (10 %) eller Kolsvart. Inget tredje alternativ. Saknas rätt foto är svaret ingen bild.</p></figcaption></figure>
 | Svar    | Gör så här                                                                                                                                                                 |
 | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Ja**  | Fotot först och rubriken under (Hero), eller rubriken på en röd [kilyta](grafiska-element.md#kilytan) bredvid fotot. Ingen text på själva fotot.                           |
@@ -35,8 +34,7 @@ Varje yta börjar med samma fråga. Svaret avgör kompositionen.
 
 ## Rastret
 
-![Rastret: sex kolumner med indelningarna hel, två tredjedelar, halva och tredjedel](../.gitbook/assets/ds-raster.svg)
-
+<figure><img src="../.gitbook/assets/ds-raster.svg" alt="Rastret: sex kolumner med indelningarna hel, två tredjedelar, halva och tredjedel"><figcaption><p>Indelningar: hel, två tredjedelar + tredjedel, halva + halva, tredjedelar. 6 kolumner digitalt och i tryck, container 1 180 px, spalthål 24 px, marginal 24 px på mobil och 64 px på skärm.</p></figcaption></figure>
 <table data-view="cards"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><h4><strong>Sex kolumner</strong></h4></td><td>Samma raster på skärm och i tryck. Indelningar: hel, två tredjedelar, halva, tredjedel.</td></tr><tr><td><h4><strong>Rubriker</strong></h4></td><td>Stora och versala i <a href="typografi.md">SvFF Trim</a>. Generös luft runt, trångt inom.</td></tr><tr><td><h4><strong>Mobilen först</strong></h4></td><td>All digital produktion ska fungera i mobil först. Under 640 px blir kilytan ett rakt band.</td></tr><tr><td><h4><strong>En uppgift per yta</strong></h4></td><td>Om det känns trångt, ta bort något.</td></tr><tr><td><h4><strong>Emblemet är avsändaren</strong></h4></td><td>På varje omslag, bild och dokument, <a href="market.md">nere till höger eller uppe till vänster</a>. Aldrig mitt i, aldrig i mobilens gränssnittszoner.</td></tr></tbody></table>
 
 ## Mått

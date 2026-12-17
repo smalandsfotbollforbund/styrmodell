@@ -52,8 +52,7 @@ Lejonet med armborstet är Smålands landskapsvapen. Det tillhör hela landskape
 
 **Emblemets bredd är 12 % av ytans längsta sida på omslag, affischer och sociala bilder.** På inlagor, innehållsbilder och dokumentsidor räcker minsta storlek. Samma regel i alla format ger samma tyngd överallt.
 
-![Emblemet 12 procent av längsta sidan på A4, presentation och social bild](../.gitbook/assets/ds-market-storlek.svg)
-
+<figure><img src="../.gitbook/assets/ds-market-storlek.svg" alt="Emblemet 12 procent av längsta sidan på A4, presentation och social bild"><figcaption><p>Emblemets bredd är 12 % av ytans längsta sida på omslag, affischer och sociala bilder. A4 stående, 210 × 297 mm: emblem 36 mm. Presentation 1920 × 1080: emblem 230 px. Social 4:5, 1080 × 1350: emblem 162 px. Den gula streckade ramen visar friytan.</p></figcaption></figure>
 | Regel                    | Värde                                                                                   |
 | ------------------------ | --------------------------------------------------------------------------------------- |
 | Storlek på omslag och affisch | 12 % av längsta sidan. A4: 36 mm. A3: 50 mm. Presentation 1920 px: 230 px. Social 1080 × 1350: 162 px. |

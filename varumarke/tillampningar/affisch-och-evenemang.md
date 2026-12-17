@@ -36,12 +36,10 @@ Exempel: rubrik "HELA SMÅLAND, HELA **LIVET**", faktarad "Årsmöte 2027 · 21 
 * Roller och rum skrivs på svenska: Domare, Domarrum, Ordförande. Aldrig engelska titlar.
 * Namn skrivs som personen skriver sitt namn. Aldrig versaler, aldrig SvFF Trim på namn.
 
-![Dörrskylt, namnbricka och bordsskylt](../.gitbook/assets/ds-skyltar.svg)
-
+<figure><img src="../.gitbook/assets/ds-skyltar.svg" alt="Dörrskylt, namnbricka och bordsskylt"><figcaption><p>Dörr- och vägvisningsskylt, A4 liggande, till exempel ”Domarrum – Domarna har företräde från 60 minuter före avspark”. Namnbricka 90 × 55 mm med namn och roll, till exempel Domarutbildare. Bordsskylt på årsmöte och representantskap, till exempel Ordförande. Namn i Stag Sans Semibold, roll i Stag Sans Regular. Aldrig SvFF Trim på namn, aldrig engelska titlar.</p></figcaption></figure>
 ## Märket i stora format
 
-![Vepa med emblemet i högra änden eller i båda ändar, rollup med emblemet uppe till vänster och tält eller flagga med emblemet centrerat](../.gitbook/assets/ds-market-format.svg)
-
+<figure><img src="../.gitbook/assets/ds-market-format.svg" alt="Vepa med emblemet i högra änden eller i båda ändar, rollup med emblemet uppe till vänster och tält eller flagga med emblemet centrerat"><figcaption><p>Vepa och banderoll: emblemet i högra änden, budskapet till vänster (exempel: Hela Småland, hela livet). Kort budskap som inte fyller ytan: emblemet i båda ändar (exempel: Välkommen). Rollup: emblemet uppe till vänster, i ögonhöjd (exempel: Domarkurs). Tält, flagga och podium: emblemet ensamt och centrerat. Regeln gäller fortfarande: nere till höger eller uppe till vänster, centrerat bara där emblemet står ensamt utan text. Friytan är alltid minst lejonets bredd, på långsmala format minst en emblemhöjd mot kortsidan.</p></figcaption></figure>
 | Format                     | Emblemet                                                                                   |
 | -------------------------- | ------------------------------------------------------------------------------------------ |
 | Vepa och banderoll         | I högra änden, budskapet till vänster. Minst en emblemhöjd fritt mot kortsidan.            |
