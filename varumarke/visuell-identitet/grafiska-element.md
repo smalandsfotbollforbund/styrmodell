@@ -21,6 +21,7 @@ description: >-
 ## Stenmuren
 
 <figure><img src="../.gitbook/assets/ds-stenmuren.svg" alt="Stenmuren i tre höjder: sidhuvud, avdelare och omslag"><figcaption><p>Stenmuren i tre höjder: sidhuvud med stenhöjd 4 px, avdelare och sidfot 12 px, omslag 48 px. Fogen är alltid 4 px.</p></figcaption></figure>
+
 Stenar i varierande bredd, lagda för hand men ordnade. Stenmuren avslutar: sidfoten, omslagets kant, den sista bilden i en presentation.
 
 | Mått          | Värde                                                          |
@@ -36,6 +37,7 @@ I dokument används stenmuren bara på omslaget.
 ## Glimten
 
 <figure><img src="../.gitbook/assets/ds-glimten.svg" alt="En glimt per yta: ett rött ord, en gul sten eller ett citat med en etikett"><figcaption><p>En glimt per yta, aldrig två. Välj en: ett ord i rubriken i färg (rött på ljust, Matchgul på rött, grönt eller mörkt), till exempel ”Byggd för att hålla”; en gul sten i muren (stenmuren avslutar: sidfot, omslag, sista bild); eller en gul etikett eller ett rött citattecken, till exempel etiketten ”Matchdag” eller citatet ”Vi kom lite tidigare och stannade lite längre.” Kursiv finns bara i citat. Glimten kan också vara en mening med ett leende. Resten av ytan är lugn.</p></figcaption></figure>
+
 Glimten är det enda på ytan som sticker ut. Välj en.
 
 * **Ett ord i rubriken.** Smålandsröd på ljust, Matchgul på rött, grönt eller mörkt. Bara i rubriker i SvFF Trim.
@@ -45,6 +47,7 @@ Glimten är det enda på ytan som sticker ut. Välj en.
 ## Kilytan
 
 <figure><img src="../.gitbook/assets/ds-kilytan.svg" alt="Kilytan: röd platta till vänster, snittet går in i fotot"><figcaption><p>Röd platta till vänster med rubriken, fotot till höger. Snittet går in i fotot.</p></figcaption></figure>
+
 En röd platta som skär in i ett riktigt foto. Rubriken står på plattan, aldrig på fotot.
 
 * Plattan är 52 % av bredden. Snittet går 22 % in. Vinkeln är fast.
@@ -108,6 +111,7 @@ Planlinjer och nät används inuti ett element, till exempel i en taktisk illust
 ## Ikoner
 
 <figure><img src="../.gitbook/assets/ds-ikoner.svg" alt="De 17 ikonerna"><figcaption><p>Ikon och betydelse: ball – match, träning; whistle – domare; calendar – datum; pin – plats; jersey – lag, spelare; trophy – serie, tävling; team – förening; megaphone – nyhet, besked; clock – tid; document – dokument; mail – e-post; phone – telefon; arrow-right – gå vidare; check – klart; chevron-down – fäll ut; close – stäng; menu – meny.</p></figcaption></figure>
+
 17 fyllda ikoner: boll, visselpipa, kalender, plats, tröja, pokal, lag, megafon, klocka, dokument, mejl, telefon, pil, bock, nedåtpil, stäng och meny. De färgas Kolsvart, Linnevit eller Smålandsröd. Ikonen står aldrig ensam när betydelsen inte är självklar: skriv ut ordet bredvid.
 
 {% hint style="danger" %}

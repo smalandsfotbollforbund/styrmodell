@@ -8,6 +8,7 @@ description: >-
 **Alla bilder i sociala medier byggs av fyra typer.** En glimt per bild, högst åtta ord i bild, resten i inläggstexten.
 
 <figure><img src="../.gitbook/assets/ds-sociala-medier.svg" alt="Fyra typer: nyhet, resultat, citat och händelse"><figcaption><p>Nyhet: foto och rubrik, till exempel ”Nya domare i Kalmar län”. Resultat: tävling, siffra och lag, till exempel ”Distriktsfinal F15: 2–1, IFK Värnamo mot Kalmar FF”. Citat: rött citattecken, citatet och vem som säger det, till exempel ”Jag har kritat den här planen i tjugo år.” – Lena, materialförvaltare, Nybro. Händelse: etikett, datum och vad, till exempel ”Utbildning, 14 oktober: Barntränare, Växjö, 18.30 · Anmäl dig senast 5 okt”.</p></figcaption></figure>
+
 | Typ          | Används till                             | Så ser den ut                                                       |
 | ------------ | ---------------------------------------- | ------------------------------------------------------------------- |
 | **Nyhet**    | Beslut, utbildningar, nya domare         | Riktigt foto överst, rubrik i SvFF Trim på vitt under, ett rött ord |
